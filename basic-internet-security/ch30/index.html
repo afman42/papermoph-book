@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 30: Installing TrueCrypt</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 30: Menginstal TrueCrypt">Basic Internet Security — Chapter 30: Installing TrueCrypt</title>
 <meta name="description" content="A Papermorph scroll story from chapter 30 of Basic Internet Security (FLOSS Manuals): installing TrueCrypt on Ubuntu, Mac OS X and Windows, from the downloads page to the Finish button.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch29/">← Chapter 29</a> · <a href="../ch31/">Chapter 31 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 30 — Installing TrueCrypt</p>
-  <p class="dek">One downloads page, three operating systems — and, on Ubuntu, one small terminal puzzle.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch30-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch29/" data-id-html="← Bab 29">← Chapter 29</a> · <a href="../ch31/" data-id-html="Bab 31 →">Chapter 31 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 30 — Menginstal TrueCrypt">FLOSS Manuals · Chapter 30 — Installing TrueCrypt</p>
+  <p class="dek" data-id-html="Satu halaman download, tiga sistem operasi — dan, di Ubuntu, satu teka-teki terminal kecil.">One downloads page, three operating systems — and, on Ubuntu, one small terminal puzzle.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch30-narration.mp3" data-id-src="../audio-id/ch30-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="download">
       <div class="card">
-        <p>TrueCrypt can be installed on Windows, Linux or Mac OS X. All the installation files are on one page: <b>truecrypt.org/downloads</b>.</p>
-        <p>The chapter gives complete detail for each system, starting with Ubuntu.</p>
+        <p data-id-html="TrueCrypt dapat diinstal pada Windows, Linux atau Mac OS X. Semua file instalasi ada di satu halaman: &lt;b&gt;truecrypt.org/downloads&lt;/b&gt;.">TrueCrypt can be installed on Windows, Linux or Mac OS X. All the installation files are on one page: <b>truecrypt.org/downloads</b>.</p>
+        <p data-id-html="Bab ini memberikan detail lengkap untuk setiap sistem, dimulai dengan Ubuntu.">The chapter gives complete detail for each system, starting with Ubuntu.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="ubuntu">
       <div class="card">
-        <p>TrueCrypt is <b>not in the standard Ubuntu repositories</b>. You cannot use the Ubuntu Software Center or apt-get to install it.</p>
-        <p>Instead, visit the TrueCrypt downloads page yourself.</p>
+        <p data-id-html="TrueCrypt adalah &lt;b&gt;tidak di repositori standar Ubuntu&lt;/b&gt;. Anda tidak dapat menggunakan Ubuntu Software Center atau apt-get untuk menginstalnya.">TrueCrypt is <b>not in the standard Ubuntu repositories</b>. You cannot use the Ubuntu Software Center or apt-get to install it.</p>
+        <p data-id-html="Sebagai gantinya, kunjungi sendiri halaman unduhan TrueCrypt.">Instead, visit the TrueCrypt downloads page yourself.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="package">
       <div class="card">
-        <p>Under the Linux heading, a drop-down menu offers four packages. The <b>console</b> version is for the very technical, or machines with only terminal access, like a remote server.</p>
-        <p>On a laptop, choose the easy <b>standard</b> option — then match it to your machine: 32-bit or 64-bit.</p>
+        <p data-id-html="Di bawah judul Linux, menu drop-down menawarkan empat paket. Itu &lt;b&gt;menghibur&lt;/b&gt; versi ini untuk yang sangat teknis, atau mesin dengan hanya akses terminal, seperti server jarak jauh.">Under the Linux heading, a drop-down menu offers four packages. The <b>console</b> version is for the very technical, or machines with only terminal access, like a remote server.</p>
+        <p data-id-html="Di laptop, pilih yang mudah &lt;b&gt;standar&lt;/b&gt; opsi — lalu cocokkan dengan mesin Anda: 32-bit atau 64-bit.">On a laptop, choose the easy <b>standard</b> option — then match it to your machine: 32-bit or 64-bit.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="uname">
       <div class="card">
-        <p>Ubuntu does not make the architecture easy to find. Open a terminal from Applications &gt; Accessories and type <b>uname -a</b>.</p>
-        <p class="src">If the output says <b>x86_64</b>, choose "Standard – 64-bit (x64)". If you see <b>i686</b>, choose the other standard option.</p>
+        <p data-id-html="Ubuntu tidak membuat arsitekturnya mudah ditemukan. Buka terminal dari Aplikasi &gt; Aksesori dan ketik &lt;b&gt;nama samaran -a&lt;/b&gt;.">Ubuntu does not make the architecture easy to find. Open a terminal from Applications &gt; Accessories and type <b>uname -a</b>.</p>
+        <p class="src" data-id-html="Jika outputnya mengatakan &lt;b&gt;x86_64&lt;/b&gt;, pilih &quot;Standar – 64-bit (x64)&quot;. Jika Anda melihat &lt;b&gt;i686&lt;/b&gt;, pilih opsi standar lainnya.">If the output says <b>x86_64</b>, choose "Standard – 64-bit (x64)". If you see <b>i686</b>, choose the other standard option.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="extract">
       <div class="card">
-        <p>Press Download and save the file. It arrives compressed, to make downloading faster, so it must be decompressed first.</p>
-        <p>Ubuntu makes this easy: right-click the file and choose <b>Extract Here</b>. A new file appears next to it.</p>
+        <p data-id-html="Tekan Unduh dan simpan file. Itu datang dalam bentuk terkompresi, untuk mempercepat pengunduhan, jadi harus didekompresi terlebih dahulu.">Press Download and save the file. It arrives compressed, to make downloading faster, so it must be decompressed first.</p>
+        <p data-id-html="Ubuntu mempermudahnya: klik kanan file dan pilih &lt;b&gt;Ekstrak Disini&lt;/b&gt;. File baru muncul di sebelahnya.">Ubuntu makes this easy: right-click the file and choose <b>Extract Here</b>. A new file appears next to it.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="install">
       <div class="card">
-        <p>Right-click the new file, choose Open, then <b>Run</b>. Press <b>Install TrueCrypt</b> and accept the licence terms — "I accept and agree to be bound by the license terms" (sounds serious).</p>
-        <p>Press OK, enter your password to install software, and the installer does the rest.</p>
+        <p data-id-html="Klik kanan file baru, pilih Buka, lalu &lt;b&gt;Berlari&lt;/b&gt;. Tekan &lt;b&gt;Instal TrueCrypt&lt;/b&gt; dan menerima ketentuan lisensi — &quot;Saya menerima dan setuju untuk terikat dengan ketentuan lisensi&quot; (terdengar serius).">Right-click the new file, choose Open, then <b>Run</b>. Press <b>Install TrueCrypt</b> and accept the licence terms — "I accept and agree to be bound by the license terms" (sounds serious).</p>
+        <p data-id-html="Tekan OK, masukkan kata sandi Anda untuk menginstal perangkat lunak, dan penginstal akan melakukan sisanya.">Press OK, enter your password to install software, and the installer does the rest.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="done">
       <div class="card">
-        <p>Believe it or not, you are done: TrueCrypt is installed, and you can open it from <b>Applications &gt; Accessories</b>.</p>
-        <p>Close the setup window and proceed to the chapter on using TrueCrypt.</p>
+        <p data-id-html="Percaya atau tidak, Anda sudah selesai: TrueCrypt telah terinstal, dan Anda dapat membukanya dari &lt;b&gt;Aplikasi &gt; Aksesori&lt;/b&gt;.">Believe it or not, you are done: TrueCrypt is installed, and you can open it from <b>Applications &gt; Accessories</b>.</p>
+        <p data-id-html="Tutup jendela pengaturan dan lanjutkan ke bab tentang penggunaan TrueCrypt.">Close the setup window and proceed to the chapter on using TrueCrypt.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="osx">
       <div class="card">
-        <p>On Mac OS X, press the download button under the OS X section, then open the <b>.dmg</b> file to reach the installation package.</p>
-        <p>Choose the standard installation. You could customize and deselect FUSE — but you need it, so why would you? Afterwards, find the program in your Applications folder.</p>
+        <p data-id-html="Di Mac OS X, tekan tombol unduh di bawah bagian OS X, lalu buka &lt;b&gt;.dmg&lt;/b&gt; file untuk mencapai paket instalasi.">On Mac OS X, press the download button under the OS X section, then open the <b>.dmg</b> file to reach the installation package.</p>
+        <p data-id-html="Pilih instalasi standar. Anda dapat menyesuaikan dan membatalkan pilihan FUSE — namun Anda membutuhkannya, jadi mengapa Anda harus melakukannya? Setelah itu, temukan program tersebut di folder Aplikasi Anda.">Choose the standard installation. You could customize and deselect FUSE — but you need it, so why would you? Afterwards, find the program in your Applications folder.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="windows">
       <div class="card">
-        <p>On Windows, press the download button under the Windows section and double-click the file. A licence agreement appears.</p>
-        <p>Click "I accept and agree to be bound by the license terms", then <b>Accept</b>. Leave the next screen with its defaults and press Next.</p>
+        <p data-id-html="Di Windows, tekan tombol unduh di bawah bagian Windows dan klik dua kali file tersebut. Perjanjian lisensi muncul.">On Windows, press the download button under the Windows section and double-click the file. A licence agreement appears.</p>
+        <p data-id-html="Klik &quot;Saya menerima dan setuju untuk terikat oleh persyaratan lisensi&quot;, lalu &lt;b&gt;Menerima&lt;/b&gt;. Biarkan layar berikutnya dengan defaultnya dan tekan Berikutnya.">Click "I accept and agree to be bound by the license terms", then <b>Accept</b>. Leave the next screen with its defaults and press Next.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="options">
       <div class="card">
-        <p>In the Setup Options window, the defaults are fine. If TrueCrypt is just for you, consider not selecting <b>Install for all users</b>.</p>
-        <p>You may also install it in a different folder: click Browse and choose. When you are done, click Install.</p>
+        <p data-id-html="Di jendela Opsi Pengaturan, pengaturan defaultnya baik-baik saja. Jika TrueCrypt hanya untuk Anda, pertimbangkan untuk tidak memilih &lt;b&gt;Instal untuk semua pengguna&lt;/b&gt;.">In the Setup Options window, the defaults are fine. If TrueCrypt is just for you, consider not selecting <b>Install for all users</b>.</p>
+        <p data-id-html="Anda juga dapat menginstalnya di folder lain: klik Telusuri dan pilih. Setelah selesai, klik Instal.">You may also install it in a different folder: click Browse and choose. When you are done, click Install.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="finish">
       <div class="card">
-        <p>When the installation completes, a popup verifies that it was successful. Close it and click <b>Finish</b> — all done.</p>
-        <p>Now proceed to the chapter on using TrueCrypt.</p>
+        <p data-id-html="Ketika instalasi selesai, sebuah popup memverifikasi bahwa instalasi berhasil. Tutup dan klik &lt;b&gt;Menyelesaikan&lt;/b&gt; — semuanya selesai.">When the installation completes, a popup verifies that it was successful. Close it and click <b>Finish</b> — all done.</p>
+        <p data-id-html="Sekarang lanjutkan ke bab tentang penggunaan TrueCrypt.">Now proceed to the chapter on using TrueCrypt.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 30 ("Installing TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch29/">← Chapter 29: Introduction to Securing Personal Data</a> · <a href="../ch31/">Chapter 31: Using TrueCrypt →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 30 (&quot;Menginstal TrueCrypt&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 30 ("Installing TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch29/&quot;&gt;← Bab 29: Pengantar Mengamankan Data Pribadi&lt;/a&gt; · &lt;a href=&quot;../ch31/&quot;&gt;Bab 31: Menggunakan TrueCrypt →&lt;/a&gt;"><a href="../ch29/">← Chapter 29: Introduction to Securing Personal Data</a> · <a href="../ch31/">Chapter 31: Using TrueCrypt →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

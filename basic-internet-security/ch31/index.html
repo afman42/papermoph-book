@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 31: Using TrueCrypt</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 31: Menggunakan TrueCrypt">Basic Internet Security — Chapter 31: Using TrueCrypt</title>
 <meta name="description" content="A Papermorph scroll story from chapter 31 of Basic Internet Security (FLOSS Manuals): creating a TrueCrypt container step by step, mounting it as a virtual disk, and remembering to dismount.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch30/">← Chapter 30</a> · <a href="../ch32/">Chapter 32 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 31 — Using TrueCrypt</p>
-  <p class="dek">Create a container, mount it like a disk, and remember to dismount — the full TrueCrypt routine.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch31-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch30/" data-id-html="← Bab 30">← Chapter 30</a> · <a href="../ch32/" data-id-html="Bab 32 →">Chapter 32 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 31 — Menggunakan TrueCrypt">FLOSS Manuals · Chapter 31 — Using TrueCrypt</p>
+  <p class="dek" data-id-html="Buat sebuah container, pasang seperti disk, dan ingatlah untuk turun — rutinitas lengkap TrueCrypt.">Create a container, mount it like a disk, and remember to dismount — the full TrueCrypt routine.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch31-narration.mp3" data-id-src="../audio-id/ch31-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,94 +26,96 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="launch">
       <div class="card">
-        <p>Install TrueCrypt, then launch it: double-click <b>TrueCrypt.exe</b> on Windows, open Applications &gt; Accessories &gt; TrueCrypt on Ubuntu, or find it in the Applications folder on Mac OS X.</p>
-        <p>These are the step-by-step instructions to create, mount and use a TrueCrypt volume.</p>
+        <p data-id-html="Instal TrueCrypt, lalu luncurkan: klik dua kali &lt;b&gt;TrueCrypt.exe&lt;/b&gt; di Windows, buka Applications &gt; Accessories &gt; TrueCrypt di Ubuntu, atau temukan di folder Applications di Mac OS X.">Install TrueCrypt, then launch it: double-click <b>TrueCrypt.exe</b> on Windows, open Applications &gt; Accessories &gt; TrueCrypt on Ubuntu, or find it in the Applications folder on Mac OS X.</p>
+        <p data-id-html="Ini adalah petunjuk langkah demi langkah untuk membuat, memasang, dan menggunakan volume TrueCrypt.">These are the step-by-step instructions to create, mount and use a TrueCrypt volume.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="create">
       <div class="card">
-        <p>When the main TrueCrypt window appears, click <b>Create Volume</b>.</p>
-        <p>The TrueCrypt Volume Creation Wizard opens on screen.</p>
+        <p data-id-html="Ketika jendela utama TrueCrypt muncul, klik &lt;b&gt;Buat Volume&lt;/b&gt;.">When the main TrueCrypt window appears, click <b>Create Volume</b>.</p>
+        <p data-id-html="Wizard Pembuatan Volume TrueCrypt terbuka di layar.">The TrueCrypt Volume Creation Wizard opens on screen.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="where">
       <div class="card">
-        <p>Where do you want to create the volume? It can be <b>in a file</b> — also called a container — or on a partition or drive.</p>
-        <p>This chapter follows the first option. It is selected by default: just click Next.</p>
+        <p data-id-html="Di mana Anda ingin membuat volume? Itu bisa saja &lt;b&gt;dalam sebuah file&lt;/b&gt; — juga disebut wadah — atau pada partisi atau drive.">Where do you want to create the volume? It can be <b>in a file</b> — also called a container — or on a partition or drive.</p>
+        <p data-id-html="Bab ini mengikuti opsi pertama. Ini dipilih secara default: cukup klik Berikutnya.">This chapter follows the first option. It is selected by default: just click Next.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="standard">
       <div class="card">
-        <p>Next, choose a <b>standard</b> or a <b>hidden</b> TrueCrypt volume. This walkthrough creates a standard one.</p>
-        <p>Again the option is selected by default — click Next. Hidden volumes get their own chapter.</p>
+        <p data-id-html="Selanjutnya, pilih a &lt;b&gt;standar&lt;/b&gt; atau a &lt;b&gt;tersembunyi&lt;/b&gt; Volume TrueCrypt. Panduan ini menciptakan panduan standar.">Next, choose a <b>standard</b> or a <b>hidden</b> TrueCrypt volume. This walkthrough creates a standard one.</p>
+        <p data-id-html="Sekali lagi opsi ini dipilih secara default — klik Berikutnya. Volume tersembunyi mendapatkan babnya sendiri.">Again the option is selected by default — click Next. Hidden volumes get their own chapter.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="place">
       <div class="card">
-        <p>Now specify where the volume file will be created. Click <b>Select File</b>, browse to a folder, and type a name — the example uses <b>myencryptedfile</b>. It does not exist yet; TrueCrypt will create it.</p>
-        <p>A container behaves like any normal file: it can be moved or deleted. It could live on a USB stick, too.</p>
+        <p data-id-html="Sekarang tentukan di mana file volume akan dibuat. Klik &lt;b&gt;Pilih File&lt;/b&gt;, telusuri folder, dan ketikkan nama — contoh yang digunakan &lt;b&gt;file terenkripsi saya&lt;/b&gt;. Hal ini belum ada; TrueCrypt akan membuatnya.">Now specify where the volume file will be created. Click <b>Select File</b>, browse to a folder, and type a name — the example uses <b>myencryptedfile</b>. It does not exist yet; TrueCrypt will create it.</p>
+        <p data-id-html="Sebuah container berperilaku seperti file normal lainnya: dapat dipindahkan atau dihapus. Itu juga bisa hidup di stik USB.">A container behaves like any normal file: it can be moved or deleted. It could live on a USB stick, too.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="warning">
       <div class="card">
-        <p><b>Important:</b> TrueCrypt will not encrypt any existing files. If an existing file is selected here, it will be overwritten and replaced by the new volume — its contents will be lost.</p>
-        <p>You encrypt existing files later, by moving them into the volume you are creating now.</p>
+        <p data-id-html="&lt;b&gt;Penting:&lt;/b&gt; TrueCrypt tidak akan mengenkripsi file apa pun yang ada. Jika file yang sudah ada dipilih di sini, file tersebut akan ditimpa dan diganti dengan volume baru — isinya akan hilang."><b>Important:</b> TrueCrypt will not encrypt any existing files. If an existing file is selected here, it will be overwritten and replaced by the new volume — its contents will be lost.</p>
+        <p data-id-html="Anda mengenkripsi file yang ada nanti, dengan memindahkannya ke volume yang Anda buat sekarang.">You encrypt existing files later, by moving them into the volume you are creating now.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="algorithm">
       <div class="card">
-        <p>Here you choose an <b>encryption algorithm</b> and a <b>hash algorithm</b> for the volume.</p>
-        <p>If you are not sure what to select, the TrueCrypt manual suggests the default settings. Click Next.</p>
+        <p data-id-html="Di sini Anda memilih &lt;b&gt;algoritma enkripsi&lt;/b&gt; dan sebuah &lt;b&gt;&lt;/b&gt; untuk volumenya.">Here you choose an <b>encryption algorithm</b> and a <b>hash algorithm</b> for the volume.</p>
+        <p data-id-html="Jika Anda tidak yakin apa yang harus dipilih, manual TrueCrypt menyarankan pengaturan default. Klik Berikutnya.">If you are not sure what to select, the TrueCrypt manual suggests the default settings. Click Next.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="size">
       <div class="card">
-        <p>Choose the size of your container. One megabyte would be fine, but the example enters <b>20</b>.</p>
-        <p>Type the desired size in the field, then click Next.</p>
+        <p data-id-html="Pilih ukuran wadah Anda. Satu megabyte akan baik-baik saja, tetapi contohnya masuk &lt;b&gt;20&lt;/b&gt;.">Choose the size of your container. One megabyte would be fine, but the example enters <b>20</b>.</p>
+        <p data-id-html="Ketikkan ukuran yang diinginkan pada kolom tersebut, lalu klik Next.">Type the desired size in the field, then click Next.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="password">
       <div class="card">
-        <p>This step is really important: <b>choosing a password</b>. Read carefully what the wizard says about a good password.</p>
-        <p>Choose a strong one, type it in the first field, re-type it below, and click Next.</p>
+        <p data-id-html="Langkah ini sangat penting: &lt;b&gt;memilih kata sandi&lt;/b&gt;. Bacalah dengan cermat apa yang dikatakan wizard tentang kata sandi yang baik.">This step is really important: <b>choosing a password</b>. Read carefully what the wizard says about a good password.</p>
+        <p data-id-html="Pilih yang kuat, ketik di kolom pertama, ketik ulang di bawah, dan klik Berikutnya.">Choose a strong one, type it in the first field, re-type it below, and click Next.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="random">
       <div class="card">
-        <p>Choose the format of your partition — on Ubuntu, a Linux file type or FAT; the default is fine. Then TrueCrypt generates random information: <b>move your mouse as randomly as possible</b> in the wizard window for thirty seconds to a minute.</p>
-        <p>This significantly increases the cryptographic strength of the keys. Move the mouse until you are bored — then click Format.</p>
+        <p data-id-html="Pilih format partisi Anda — di Ubuntu, jenis file Linux atau FAT; defaultnya baik-baik saja. Kemudian TrueCrypt menghasilkan informasi acak: &lt;b&gt;gerakkan mouse Anda secara acak mungkin&lt;/b&gt; di jendela wizard selama tiga puluh detik hingga satu menit.">Choose the format of your partition — on Ubuntu, a Linux file type or FAT; the default is fine. Then TrueCrypt generates random information: <b>move your mouse as randomly as possible</b> in the wizard window for thirty seconds to a minute.</p>
+        <p data-id-html="Hal ini secara signifikan meningkatkan kekuatan kriptografi kunci. Gerakkan mouse hingga Anda bosan — lalu klik Format.">This significantly increases the cryptographic strength of the keys. Move the mouse until you are bored — then click Format.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="mount">
       <div class="card">
-        <p>Well done — the volume is created. To use it, open TrueCrypt again, make sure a <b>slot</b> is chosen, click Select File, and pick your container.</p>
-        <p>Click <b>Mount</b>, type the password, and click OK. If the password is wrong, TrueCrypt tells you — just type it again.</p>
+        <p data-id-html="Bagus sekali — volume telah dibuat. Untuk menggunakannya, buka kembali TrueCrypt, pastikan a &lt;b&gt;celah&lt;/b&gt; dipilih, klik Pilih File, dan pilih wadah Anda.">Well done — the volume is created. To use it, open TrueCrypt again, make sure a <b>slot</b> is chosen, click Select File, and pick your container.</p>
+        <p data-id-html="Klik &lt;b&gt;Gunung&lt;/b&gt;, ketikkan kata sandi, dan klik OK. Jika kata sandinya salah, TrueCrypt akan memberitahu Anda — cukup ketikkan lagi.">Click <b>Mount</b>, type the password, and click OK. If the password is wrong, TrueCrypt tells you — just type it again.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="virtual">
       <div class="card">
-        <p>The container is now mounted as a <b>virtual disk</b> on your desktop. It is completely encrypted, yet behaves like a real disk.</p>
-        <p>Files you open are decrypted to RAM as you read them. You enter the password only when mounting — not for every file.</p>
+        <p data-id-html="Kontainer sekarang dipasang sebagai a &lt;b&gt;disk virtual&lt;/b&gt; di desktop Anda. Itu sepenuhnya dienkripsi, namun berperilaku seperti disk nyata.">The container is now mounted as a <b>virtual disk</b> on your desktop. It is completely encrypted, yet behaves like a real disk.</p>
+        <p data-id-html="File yang Anda buka didekripsi ke RAM saat Anda membacanya. Anda memasukkan kata sandi hanya saat pemasangan — tidak untuk setiap file.">Files you open are decrypted to RAM as you read them. You enter the password only when mounting — not for every file.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="dismount">
       <div class="card">
-        <p><b>Remember to dismount!</b> Right-click the drive and select unmount.</p>
-        <p>Turning the computer off does this automatically. Putting it to sleep does not.</p>
+        <p data-id-html="&lt;b&gt;Ingatlah untuk turun!&lt;/b&gt; Klik kanan drive dan pilih unmount."><b>Remember to dismount!</b> Right-click the drive and select unmount.</p>
+        <p data-id-html="Mematikan komputer akan melakukan hal ini secara otomatis. Menidurkannya tidak.">Turning the computer off does this automatically. Putting it to sleep does not.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 31 ("Using TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch30/">← Chapter 30: Installing TrueCrypt</a> · <a href="../ch32/">Chapter 32: Setting Up a Hidden Volume →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 31 (&quot;Menggunakan TrueCrypt&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 31 ("Using TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch30/&quot;&gt;← Bab 30: Menginstal TrueCrypt&lt;/a&gt; · &lt;a href=&quot;../ch32/&quot;&gt;Bab 32: Menyiapkan Volume Tersembunyi →&lt;/a&gt;"><a href="../ch30/">← Chapter 30: Installing TrueCrypt</a> · <a href="../ch32/">Chapter 32: Setting Up a Hidden Volume →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

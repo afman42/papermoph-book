@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 33: Securely Destroying Data</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 33: Menghancurkan Data dengan Aman">Basic Internet Security — Chapter 33: Securely Destroying Data</title>
 <meta name="description" content="A Papermorph scroll story from chapter 33 of Basic Internet Security (FLOSS Manuals): why deleting a file only removes its index entry, and how to erase data for real on Windows, Mac and Ubuntu.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch32/">← Chapter 32</a> · <a href="../ch34/">Chapter 34 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 33 — Securely Destroying Data</p>
-  <p class="dek">Pressing delete removes only the index entry. The data itself stays — until you overwrite it.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch33-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch32/" data-id-html="← Bab 32">← Chapter 32</a> · <a href="../ch34/" data-id-html="Bab 34 →">Chapter 34 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 33 — Menghancurkan Data dengan Aman">FLOSS Manuals · Chapter 33 — Securely Destroying Data</p>
+  <p class="dek" data-id-html="Menekan hapus hanya akan menghapus entri indeks. Datanya sendiri tetap ada — sampai Anda menimpanya.">Pressing delete removes only the index entry. The data itself stays — until you overwrite it.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch33-narration.mp3" data-id-src="../audio-id/ch33-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,100 +26,102 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="delete">
       <div class="card">
-        <p>Just hit the delete button and you are done? <b>No — it is not that easy.</b></p>
-        <p>To understand how to securely delete data, we first have to understand how data is stored.</p>
+        <p data-id-html="Tekan saja tombol hapus dan selesai? &lt;b&gt;Tidak — tidak semudah itu.&lt;/b&gt;">Just hit the delete button and you are done? <b>No — it is not that easy.</b></p>
+        <p data-id-html="Untuk memahami cara menghapus data dengan aman, pertama-tama kita harus memahami cara data disimpan.">To understand how to securely delete data, we first have to understand how data is stored.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="notebook">
       <div class="card">
-        <p>Imagine a small notebook with ten pages. You write in it, and one day the information on page five must be destroyed.</p>
-        <p>In the real world, you would simply take out the page and <b>burn it</b>. A hard disk allows no such thing: it holds thousands or millions of pages, and none can be removed.</p>
+        <p data-id-html="Bayangkan sebuah buku catatan kecil dengan sepuluh halaman. Anda menulis di dalamnya, dan suatu hari informasi di halaman lima harus dimusnahkan.">Imagine a small notebook with ten pages. You write in it, and one day the information on page five must be destroyed.</p>
+        <p data-id-html="Di dunia nyata, Anda cukup mengeluarkan halaman itu dan &lt;b&gt;membakarnya&lt;/b&gt;. Sebuah hard disk tidak memungkinkan hal seperti itu: ia menampung ribuan atau jutaan halaman, dan tidak ada yang dapat dihapus.">In the real world, you would simply take out the page and <b>burn it</b>. A hard disk allows no such thing: it holds thousands or millions of pages, and none can be removed.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="index">
       <div class="card">
-        <p>So use the notebook the way a hard disk works: the first page is an <b>index</b>. A piece about WikiLeaks gets a line: "see page 2". A piece about Goldman Sachs: "see page 3".</p>
-        <p>Every document lives on its own page; the index only points to it.</p>
+        <p data-id-html="Jadi gunakanlah buku catatan sebagaimana cara kerja hard disk: halaman pertama adalah sebuah &lt;b&gt;indeks&lt;/b&gt;. Sepotong tentang WikiLeaks mendapat baris: &quot;lihat halaman 2&quot;. Sepotong tentang Goldman Sachs: &quot;lihat halaman 3&quot;.">So use the notebook the way a hard disk works: the first page is an <b>index</b>. A piece about WikiLeaks gets a line: "see page 2". A piece about Goldman Sachs: "see page 3".</p>
+        <p data-id-html="Setiap dokumen ada di halamannya sendiri; indeks hanya menunjuk ke sana.">Every document lives on its own page; the index only points to it.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="reference">
       <div class="card">
-        <p>Now wipe the Goldman Sachs piece the way a hard disk does: it removes <b>only the entry on the first page</b>.</p>
-        <p>The reference is gone — but open page 3, and the piece is still there to read. That is exactly what "deleting" a file does.</p>
+        <p data-id-html="Sekarang bersihkan bagian Goldman Sachs seperti yang dilakukan hard disk: ia menghapusnya &lt;b&gt;hanya entri di halaman pertama&lt;/b&gt;.">Now wipe the Goldman Sachs piece the way a hard disk does: it removes <b>only the entry on the first page</b>.</p>
+        <p data-id-html="Referensinya hilang — tetapi buka halaman 3, dan potongannya masih ada untuk dibaca. Itulah tepatnya fungsi &quot;menghapus&quot; suatu file.">The reference is gone — but open page 3, and the piece is still there to read. That is exactly what "deleting" a file does.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="recover">
       <div class="card">
-        <p>With specialized software, the orphaned page can be <b>recovered</b> and read as if nothing happened.</p>
-        <p>A deleted file is not a destroyed file. It is a file whose address has been forgotten — by you, not by the disk.</p>
+        <p data-id-html="Dengan perangkat lunak khusus, halaman yatim piatu dapat dibuat &lt;b&gt;pulih&lt;/b&gt; dan membaca seolah-olah tidak terjadi apa-apa.">With specialized software, the orphaned page can be <b>recovered</b> and read as if nothing happened.</p>
+        <p data-id-html="File yang dihapus bukanlah file yang dimusnahkan. Ini adalah file yang alamatnya telah dilupakan — oleh Anda, bukan oleh disk.">A deleted file is not a destroyed file. It is a file whose address has been forgotten — by you, not by the disk.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="eraser">
       <div class="card">
-        <p>To securely delete data, do it in the other order: open the page, <b>erase the article itself</b>, then delete the reference in the index.</p>
-        <p>First the content, then the pointer — never the pointer alone.</p>
+        <p data-id-html="Untuk menghapus data dengan aman, lakukan dengan urutan lain: buka halaman, &lt;b&gt;menghapus artikel itu sendiri&lt;/b&gt;, lalu hapus referensi di indeks.">To securely delete data, do it in the other order: open the page, <b>erase the article itself</b>, then delete the reference in the index.</p>
+        <p data-id-html="Pertama kontennya, lalu penunjuknya — jangan hanya penunjuknya saja.">First the content, then the pointer — never the pointer alone.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="traces">
       <div class="card">
-        <p>Even erased, traces remain. Pencil pressure and leftover graphite let parts of an erased page be reconstructed.</p>
-        <p class="src">A hard disk is similar: with very specialized hardware, pieces of erased data can sometimes still be recovered.</p>
+        <p data-id-html="Meski terhapus, jejaknya tetap ada. Tekanan pensil dan sisa grafit memungkinkan bagian halaman yang terhapus dapat direkonstruksi.">Even erased, traces remain. Pencil pressure and leftover graphite let parts of an erased page be reconstructed.</p>
+        <p class="src" data-id-html="Hard disk serupa: dengan perangkat keras yang sangat khusus, potongan data yang terhapus terkadang masih dapat dipulihkan.">A hard disk is similar: with very specialized hardware, pieces of erased data can sometimes still be recovered.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="overwrite">
       <div class="card">
-        <p>For very confidential data, software <b>overwrites</b> every piece of it with random data.</p>
-        <p>Done multiple times, this makes the original data untraceable. That is the principle behind every secure-deletion tool that follows.</p>
+        <p data-id-html="Untuk data yang sangat rahasia, perangkat lunak &lt;b&gt;menimpa&lt;/b&gt; setiap bagiannya dengan data acak.">For very confidential data, software <b>overwrites</b> every piece of it with random data.</p>
+        <p data-id-html="Dilakukan berkali-kali, hal ini membuat data asli tidak dapat dilacak. Itulah prinsip di balik setiap alat penghapusan aman berikut ini.">Done multiple times, this makes the original data untraceable. That is the principle behind every secure-deletion tool that follows.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="windows">
       <div class="card">
-        <p>On Windows, the open source tool <b>File Shredder</b> does this. Its best feature: it works from within Windows itself.</p>
-        <p>Right-click a file, choose File Shredder → Secure delete files, confirm — and there your file goes.</p>
+        <p data-id-html="Di Windows, alat sumber terbuka &lt;b&gt;Penghancur File&lt;/b&gt; melakukan ini. Fitur terbaiknya: ia bekerja dari dalam Windows itu sendiri.">On Windows, the open source tool <b>File Shredder</b> does this. Its best feature: it works from within Windows itself.</p>
+        <p data-id-html="Klik kanan file, pilih Penghancur File → Hapus file aman, konfirmasi — dan begitulah file Anda.">Right-click a file, choose File Shredder → Secure delete files, confirm — and there your file goes.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="macfree">
       <div class="card">
-        <p>On Mac OS X, start by erasing the <b>free space</b> where insecurely deleted data still sits: open Disk Utility, select the drive, click Erase Free Space.</p>
-        <p>Three options trade time against security. If time is no issue, take the most secure one — and get a good coffee while the Mac crunches.</p>
+        <p data-id-html="Di Mac OS X, mulailah dengan menghapus &lt;b&gt;ruang bebas&lt;/b&gt; tempat data yang terhapus secara tidak aman masih ada: buka Disk Utility, pilih drive, klik Erase Free Space.">On Mac OS X, start by erasing the <b>free space</b> where insecurely deleted data still sits: open Disk Utility, select the drive, click Erase Free Space.</p>
+        <p data-id-html="Tiga opsi memperdagangkan waktu melawan keamanan. Jika waktu tidak menjadi masalah, ambillah cara yang paling aman — dan nikmati kopi nikmat selagi Mac bekerja.">Three options trade time against security. If time is no issue, take the most secure one — and get a good coffee while the Mac crunches.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="mactrash">
       <div class="card">
-        <p>Then make every future deletion secure: in Finder Preferences, Advanced tab, tick <b>Empty trash securely</b>.</p>
-        <p class="src">Note: secure deletion takes longer. Before erasing a big movie or music collection, you may want to untick it.</p>
+        <p data-id-html="Kemudian jadikan setiap penghapusan di masa depan aman: di Preferensi Finder, tab Tingkat Lanjut, centang &lt;b&gt;Kosongkan sampah dengan aman&lt;/b&gt;.">Then make every future deletion secure: in Finder Preferences, Advanced tab, tick <b>Empty trash securely</b>.</p>
+        <p class="src" data-id-html="Catatan: penghapusan aman membutuhkan waktu lebih lama. Sebelum menghapus koleksi film atau musik berukuran besar, Anda mungkin ingin menghapus centangnya.">Note: secure deletion takes longer. Before erasing a big movie or music collection, you may want to untick it.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="linux">
       <div class="card">
-        <p>On Ubuntu there is no graphical tool, but there are two command-line programs: <b>shred</b>, installed by default, and <b>wipe</b>, which is a little more secure and has nicer options.</p>
-        <p>Wipe can be installed through the Ubuntu Software Center or with apt-get.</p>
+        <p data-id-html="Di Ubuntu tidak ada alat grafis, tetapi ada dua program baris perintah: &lt;b&gt;sobekan&lt;/b&gt;, diinstal secara default, dan &lt;b&gt;menghapus&lt;/b&gt;, yang sedikit lebih aman dan memiliki opsi yang lebih bagus.">On Ubuntu there is no graphical tool, but there are two command-line programs: <b>shred</b>, installed by default, and <b>wipe</b>, which is a little more secure and has nicer options.</p>
+        <p data-id-html="Wipe dapat diinstal melalui Ubuntu Software Center atau dengan apt-get.">Wipe can be installed through the Ubuntu Software Center or with apt-get.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="nautilus">
       <div class="card">
-        <p>With <b>Nautilus Actions</b>, wipe becomes a right-click menu entry: create an action called "Delete file securely", set its command to wipe with parameters -rf %M, and let it appear for both files and folders.</p>
-        <p>Save, then log out and back in for the new menu entry to appear.</p>
+        <p data-id-html="Dengan &lt;b&gt;Tindakan Nautilus&lt;/b&gt;, wipe menjadi entri menu klik kanan: buat tindakan bernama &quot;Hapus file dengan aman&quot;, atur perintahnya untuk menghapus dengan parameter -rf %M, dan biarkan muncul untuk file dan folder.">With <b>Nautilus Actions</b>, wipe becomes a right-click menu entry: create an action called "Delete file securely", set its command to wipe with parameters -rf %M, and let it appear for both files and folders.</p>
+        <p data-id-html="Simpan, lalu logout dan login kembali hingga entri menu baru muncul.">Save, then log out and back in for the new menu entry to appear.</p>
       </div>
     </section>
     <section class="step" id="step-14" data-key="quiet">
       <div class="card">
-        <p>Right-click a file, choose Delete File Securely, and the wipe runs <b>quietly</b> — no feedback, no notice.</p>
-        <p>The bigger the file, the longer it takes. When the icon disappears, the data is really gone.</p>
+        <p data-id-html="Klik kanan file, pilih Hapus File dengan Aman, dan penghapusan akan berjalan &lt;b&gt;dengan tenang&lt;/b&gt; — tidak ada umpan balik, tidak ada pemberitahuan.">Right-click a file, choose Delete File Securely, and the wipe runs <b>quietly</b> — no feedback, no notice.</p>
+        <p data-id-html="Semakin besar filenya, semakin lama waktu yang dibutuhkan. Kalau iconnya hilang, berarti datanya benar-benar hilang.">The bigger the file, the longer it takes. When the icon disappears, the data is really gone.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 33 ("Securely Destroying Data") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch32/">← Chapter 32: Setting Up a Hidden Volume</a> · <a href="../ch34/">Chapter 34: Introduction Securing Remote Connection: VPN →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 33 (&quot;Menghancurkan Data dengan Aman&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 33 ("Securely Destroying Data") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch32/&quot;&gt;← Bab 32: Menyiapkan Volume Tersembunyi&lt;/a&gt; · &lt;a href=&quot;../ch34/&quot;&gt;Bab 34: Pendahuluan Mengamankan Koneksi Jarak Jauh: VPN →&lt;/a&gt;"><a href="../ch32/">← Chapter 32: Setting Up a Hidden Volume</a> · <a href="../ch34/">Chapter 34: Introduction Securing Remote Connection: VPN →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 38: Vpn On Windows</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 38: Vpn Di Windows">Basic Internet Security — Chapter 38: Vpn On Windows</title>
 <meta name="description" content="A Papermorph scroll story from chapter 38 of Basic Internet Security (FLOSS Manuals, 2011): creating an L2TP/IPSec VPN connection in Windows, wizard and properties included.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch37/">← Chapter 37</a> · <a href="../ch39/">Chapter 39 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 38 — Vpn On Windows</p>
-  <p class="dek">Windows hides its VPN behind a wizard and a properties dialog — walk through both, in the right order.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch38-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch37/" data-id-html="← Bab 37">← Chapter 37</a> · <a href="../ch39/" data-id-html="Bab 39 →">Chapter 39 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 38 — Vpn Di Windows">FLOSS Manuals · Chapter 38 — Vpn On Windows</p>
+  <p class="dek" data-id-html="Windows menyembunyikan VPN-nya di balik dialog wizard dan properti — telusuri keduanya, dalam urutan yang benar.">Windows hides its VPN behind a wizard and a properties dialog — walk through both, in the right order.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch38-narration.mp3" data-id-src="../audio-id/ch38-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="details">
       <div class="card">
-        <p>Setting up a VPN on Windows is very easy once you have your <b>account details</b> ready — credentials for an L2TP/IPSec connection from your provider.</p>
-        <p>They should contain: a username, a password, the VPN server, and a pre-shared key or machine certificate.</p>
+        <p data-id-html="Menyiapkan VPN di Windows sangat mudah setelah Anda memilikinya &lt;b&gt;detail akun&lt;/b&gt; siap — kredensial untuk koneksi L2TP/IPSec dari penyedia Anda.">Setting up a VPN on Windows is very easy once you have your <b>account details</b> ready — credentials for an L2TP/IPSec connection from your provider.</p>
+        <p data-id-html="Mereka harus berisi: nama pengguna, kata sandi, server VPN, dan kunci atau sertifikat mesin yang dibagikan sebelumnya.">They should contain: a username, a password, the VPN server, and a pre-shared key or machine certificate.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="test">
       <div class="card">
-        <p>Before getting started, be sure you have read the paragraph on <b>testing before and after</b> account setup.</p>
-        <p class="src">That way you will be able to validate whether your connection is actually working after set-up.</p>
+        <p data-id-html="Sebelum memulai, pastikan Anda telah membaca paragraf selanjutnya &lt;b&gt;pengujian sebelum dan sesudah&lt;/b&gt; pengaturan akun.">Before getting started, be sure you have read the paragraph on <b>testing before and after</b> account setup.</p>
+        <p class="src" data-id-html="Dengan begitu Anda akan dapat memvalidasi apakah koneksi Anda benar-benar berfungsi setelah pengaturan.">That way you will be able to validate whether your connection is actually working after set-up.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="center">
       <div class="card">
-        <p>Go to the <b>Network and Sharing Center</b>: click the network icon next to the system clock and choose to open it.</p>
-        <p>It shows your current network. Click <b>Connect to a network</b> to add a VPN connection.</p>
+        <p data-id-html="Pergi ke &lt;b&gt;Jaringan dan Pusat Berbagi&lt;/b&gt;: klik ikon jaringan di sebelah jam sistem dan pilih untuk membukanya.">Go to the <b>Network and Sharing Center</b>: click the network icon next to the system clock and choose to open it.</p>
+        <p data-id-html="Ini menunjukkan jaringan Anda saat ini. Klik &lt;b&gt;Hubungkan ke jaringan&lt;/b&gt; untuk menambahkan koneksi VPN.">It shows your current network. Click <b>Connect to a network</b> to add a VPN connection.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="wizard">
       <div class="card">
-        <p>The setup wizard pops up. Choose <b>connect to a workplace</b> — Microsoft’s way of naming a VPN connection.</p>
-        <p>Then choose to use your <b>Internet connection</b>, not an old-style phone line.</p>
+        <p data-id-html="Wizard pengaturan muncul. Memilih &lt;b&gt;terhubung ke tempat kerja&lt;/b&gt; — Cara Microsoft memberi nama pada koneksi VPN.">The setup wizard pops up. Choose <b>connect to a workplace</b> — Microsoft’s way of naming a VPN connection.</p>
+        <p data-id-html="Kemudian pilih untuk menggunakan milik Anda &lt;b&gt;Koneksi internet&lt;/b&gt;, bukan saluran telepon model lama.">Then choose to use your <b>Internet connection</b>, not an old-style phone line.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="address">
       <div class="card">
-        <p>Enter the server of your VPN provider — called the <b>Internet address</b> in this dialog.</p>
-        <p class="src">Check <b>“Don’t connect now; just set it up”</b>: the connection is saved automatically and extra settings stay easier to control.</p>
+        <p data-id-html="Masukkan server penyedia VPN Anda — disebut &lt;b&gt;alamat internet&lt;/b&gt; dalam dialog ini.">Enter the server of your VPN provider — called the <b>Internet address</b> in this dialog.</p>
+        <p class="src" data-id-html="Memeriksa &lt;b&gt;“Jangan terhubung sekarang; atur saja”&lt;/b&gt;: koneksi disimpan secara otomatis dan pengaturan tambahan tetap lebih mudah dikendalikan.">Check <b>“Don’t connect now; just set it up”</b>: the connection is saved automatically and extra settings stay easier to control.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="login">
       <div class="card">
-        <p>Give your username and password exactly as received from your provider, then click <b>Create</b>.</p>
-        <p>Keep them with you: if the connection fails, Windows forgets them, and you may need them later.</p>
+        <p data-id-html="Berikan nama pengguna dan kata sandi Anda persis seperti yang diterima dari penyedia Anda, lalu klik &lt;b&gt;Membuat&lt;/b&gt;.">Give your username and password exactly as received from your provider, then click <b>Create</b>.</p>
+        <p data-id-html="Simpanlah bersama Anda: jika koneksi gagal, Windows akan melupakannya, dan Anda mungkin memerlukannya nanti.">Keep them with you: if the connection fails, Windows forgets them, and you may need them later.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="menu">
       <div class="card">
-        <p>Your connection is now available: click the network icon again and the <b>name of your VPN</b> appears in the menu.</p>
-        <p>Click it to connect — a connection dialog appears.</p>
+        <p data-id-html="Koneksi Anda sekarang tersedia: klik lagi ikon jaringan dan &lt;b&gt;nama VPN Anda&lt;/b&gt; muncul di menu.">Your connection is now available: click the network icon again and the <b>name of your VPN</b> appears in the menu.</p>
+        <p data-id-html="Klik untuk menghubungkan — dialog koneksi muncul.">Click it to connect — a connection dialog appears.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="auto">
       <div class="card">
-        <p>Try to connect: Windows will try to discover all other settings automatically.</p>
-        <p class="src">Unfortunately, this does not always work. If it is not working for you, hit the <b>Properties</b> button.</p>
+        <p data-id-html="Coba sambungkan: Windows akan mencoba menemukan semua pengaturan lainnya secara otomatis.">Try to connect: Windows will try to discover all other settings automatically.</p>
+        <p class="src" data-id-html="Sayangnya, hal ini tidak selalu berhasil. Jika itu tidak berhasil untuk Anda, tekan &lt;b&gt;Properti&lt;/b&gt; tombol.">Unfortunately, this does not always work. If it is not working for you, hit the <b>Properties</b> button.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="security">
       <div class="card">
-        <p>The most important page in Properties is the <b>Security</b> tab.</p>
-        <p>There you specify the VPN type — normally <b>L2TP/IPSec</b> or PPTP. For L2TP/IPSec, also look at the Advanced settings.</p>
+        <p data-id-html="Halaman terpenting di Properties adalah &lt;b&gt;Keamanan&lt;/b&gt; tab.">The most important page in Properties is the <b>Security</b> tab.</p>
+        <p data-id-html="Di sana Anda menentukan jenis VPN — biasanya &lt;b&gt;L2TP/IPSec&lt;/b&gt; atau PPTP. Untuk L2TP/IPSec, lihat juga pengaturan Lanjutan.">There you specify the VPN type — normally <b>L2TP/IPSec</b> or PPTP. For L2TP/IPSec, also look at the Advanced settings.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="key">
       <div class="card">
-        <p>In <b>Advanced Settings</b>, specify whether you use a pre-shared key or a certificate — it depends on your provider.</p>
-        <p>If you received a pre-shared key, select that option and fill it in. Click OK here, and OK again in the previous window.</p>
+        <p data-id-html="Di dalam &lt;b&gt;Pengaturan Lanjutan&lt;/b&gt;, tentukan apakah Anda menggunakan kunci yang dibagikan sebelumnya atau sertifikat — ini bergantung pada penyedia Anda.">In <b>Advanced Settings</b>, specify whether you use a pre-shared key or a certificate — it depends on your provider.</p>
+        <p data-id-html="Jika Anda menerima kunci yang dibagikan sebelumnya, pilih opsi itu dan isi. Klik OK di sini, dan OK lagi di jendela sebelumnya.">If you received a pre-shared key, select that option and fill it in. Click OK here, and OK again in the previous window.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="online">
       <div class="card">
-        <p>Back in the connection window, try to connect now — be sure your username and password are filled out.</p>
-        <p>A connection popup appears… and you are <b>online</b>. Don’t forget to check if your VPN is working properly.</p>
+        <p data-id-html="Kembali ke jendela koneksi, coba sambungkan sekarang — pastikan nama pengguna dan kata sandi Anda diisi.">Back in the connection window, try to connect now — be sure your username and password are filled out.</p>
+        <p data-id-html="Munculan koneksi muncul… dan Anda berada &lt;b&gt;on line&lt;/b&gt;. Jangan lupa untuk memeriksa apakah VPN Anda berfungsi dengan baik.">A connection popup appears… and you are <b>online</b>. Don’t forget to check if your VPN is working properly.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 38 ("Vpn On Windows") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch37/">← Chapter 37: Vpn On Macosx</a> · <a href="../ch39/">Chapter 39: Introduction To Mobile Phone Security →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 38 (&quot;Vpn Di Windows&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt; (FLOSS Manuals Book Sprint, 2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat yang disebutkan di sini berasal dari tahun 2011.">Text: condensed and re-worded from chapter 38 ("Vpn On Windows") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch37/&quot;&gt;← Bab 37: Vpn Di Macosx&lt;/a&gt; · &lt;a href=&quot;../ch39/&quot;&gt;Bab 39: Pengantar Keamanan Ponsel →&lt;/a&gt;"><a href="../ch37/">← Chapter 37: Vpn On Macosx</a> · <a href="../ch39/">Chapter 39: Introduction To Mobile Phone Security →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

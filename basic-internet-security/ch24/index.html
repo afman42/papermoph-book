@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 24: Installing PGP on OSX</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 24: Menginstal PGP di OSX">Basic Internet Security — Chapter 24: Installing PGP on OSX</title>
 <meta name="description" content="A Papermorph scroll story from chapter 24 of Basic Internet Security (FLOSS Manuals): installing GnuPG on Mac OS X with the GPGTools bundle and adding Enigmail to Thunderbird.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch23/">← Chapter 23</a> · <a href="../ch25/">Chapter 25 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 24 — Installing PGP on OSX</p>
-  <p class="dek">On Mac OS X, one GPGTools bundle installs almost everything — with two choices to watch for.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch24-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch23/" data-id-html="← Bab 23">← Chapter 23</a> · <a href="../ch25/" data-id-html="Bab 25 →">Chapter 25 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 24 — Menginstal PGP di OSX">FLOSS Manuals · Chapter 24 — Installing PGP on OSX</p>
+  <p class="dek" data-id-html="Di Mac OS X, satu bundel GPGTools menginstal hampir semuanya — dengan dua pilihan yang harus diperhatikan.">On Mac OS X, one GPGTools bundle installs almost everything — with two choices to watch for.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch24-narration.mp3" data-id-src="../audio-id/ch24-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="need">
       <div class="card">
-        <p>The <b>GNU Privacy Guard (GnuPG)</b> enables you to send PGP encrypted or signed emails. It is necessary to install it before any encryption.</p>
-        <p>This chapter assumes the latest versions of the day: <b>OSX 10.6.7</b> and <b>Thunderbird 3.1.10</b>.</p>
+        <p data-id-html="Itu &lt;b&gt;Penjaga Privasi GNU (GnuPG)&lt;/b&gt; memungkinkan Anda mengirim email terenkripsi atau ditandatangani PGP. Penting untuk menginstalnya sebelum enkripsi apa pun.">The <b>GNU Privacy Guard (GnuPG)</b> enables you to send PGP encrypted or signed emails. It is necessary to install it before any encryption.</p>
+        <p data-id-html="Bab ini mengasumsikan versi terbaru hari ini: &lt;b&gt;OS X 10.6.7&lt;/b&gt; Dan &lt;b&gt;Thunderbird 3.1.10&lt;/b&gt;.">This chapter assumes the latest versions of the day: <b>OSX 10.6.7</b> and <b>Thunderbird 3.1.10</b>.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="mail">
       <div class="card">
-        <p>A note on OSX Mail: PGP can be used with the built-in mail program, but the manual <b>does not recommend it</b>.</p>
-        <p>That option relies on a hack — neither open nor supported by its developer, and it breaks with every update. Use <b>Mozilla Thunderbird</b> instead.</p>
+        <p data-id-html="Catatan tentang OSX Mail: PGP dapat digunakan dengan program email bawaan, tetapi manual &lt;b&gt;tidak merekomendasikannya&lt;/b&gt;.">A note on OSX Mail: PGP can be used with the built-in mail program, but the manual <b>does not recommend it</b>.</p>
+        <p data-id-html="Opsi tersebut bergantung pada peretasan — tidak terbuka atau didukung oleh pengembangnya, dan selalu rusak setiap ada pembaruan. Menggunakan &lt;b&gt;Mozilla Thunderbird&lt;/b&gt; alih-alih.">That option relies on a hack — neither open nor supported by its developer, and it breaks with every update. Use <b>Mozilla Thunderbird</b> instead.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="bundle">
       <div class="card">
-        <p>For OSX there is a <b>bundle</b> that installs everything you need in one installation.</p>
-        <p>Go to <b>gpgtools.org</b> and click the big blue disk with "Download GPGTools Installer" written under it.</p>
+        <p data-id-html="Untuk OSX ada a &lt;b&gt;bundel&lt;/b&gt; yang menginstal semua yang Anda perlukan dalam satu instalasi.">For OSX there is a <b>bundle</b> that installs everything you need in one installation.</p>
+        <p data-id-html="Pergi ke &lt;b&gt;gpgtools.org&lt;/b&gt; dan klik disk biru besar dengan tulisan &quot;Download GPGTools Installer&quot; di bawahnya.">Go to <b>gpgtools.org</b> and click the big blue disk with "Download GPGTools Installer" written under it.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="save">
       <div class="card">
-        <p>Download the software by choosing <b>Save File</b> and clicking OK in the dialogue.</p>
-        <p>The manual uses Firefox, so your screens might look a little different in another browser — the steps are the same.</p>
+        <p data-id-html="Unduh perangkat lunak dengan memilih &lt;b&gt;Simpan Berkas&lt;/b&gt; dan mengklik OK di dialog.">Download the software by choosing <b>Save File</b> and clicking OK in the dialogue.</p>
+        <p data-id-html="Panduan ini menggunakan Firefox, sehingga layar Anda mungkin terlihat sedikit berbeda di browser lain — langkah-langkahnya sama.">The manual uses Firefox, so your screens might look a little different in another browser — the steps are the same.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="dmg">
       <div class="card">
-        <p>Navigate to the folder where you normally store your downloads — mostly the desktop or the downloads folder.</p>
-        <p>Double-click the <b>.DMG file</b> to open the virtual disk, then double-click the installer icon inside it.</p>
+        <p data-id-html="Navigasikan ke folder tempat Anda biasanya menyimpan unduhan — sebagian besar di desktop atau folder unduhan.">Navigate to the folder where you normally store your downloads — mostly the desktop or the downloads folder.</p>
+        <p data-id-html="Klik dua kali &lt;b&gt;berkas .DMG&lt;/b&gt; untuk membuka disk virtual, lalu klik dua kali ikon penginstal di dalamnya.">Double-click the <b>.DMG file</b> to open the virtual disk, then double-click the installer icon inside it.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="check">
       <div class="card">
-        <p>The program checks your computer to see if it can run the software.</p>
-        <p>A Mac bought before 2006 has no Intel processor, which this software requires — the installation will fail. The manual does not cover computers over five years old.</p>
+        <p data-id-html="Program ini memeriksa komputer Anda untuk melihat apakah ia dapat menjalankan perangkat lunak.">The program checks your computer to see if it can run the software.</p>
+        <p data-id-html="Mac yang dibeli sebelum tahun 2006 tidak memiliki prosesor Intel, yang memerlukan perangkat lunak ini — instalasi akan gagal. Panduan ini tidak mencakup komputer yang berusia lebih dari lima tahun.">A Mac bought before 2006 has no Intel processor, which this software requires — the installation will fail. The manual does not cover computers over five years old.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="license">
       <div class="card">
-        <p>The installer guides you through the next steps, like accepting the license agreement.</p>
-        <p>But stop pressing all the OKs and Agrees as soon as you come to the <b>Installation Type</b> screen — the next choice matters.</p>
+        <p data-id-html="Penginstal memandu Anda melalui langkah selanjutnya, seperti menerima perjanjian lisensi.">The installer guides you through the next steps, like accepting the license agreement.</p>
+        <p data-id-html="Tapi berhentilah menekan semua OK dan Setuju begitu Anda sampai di sana &lt;b&gt;Tipe Instalasi&lt;/b&gt; layar — pilihan berikutnya penting.">But stop pressing all the OKs and Agrees as soon as you come to the <b>Installation Type</b> screen — the next choice matters.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="customize">
       <div class="card">
-        <p>Clicking <b>Customize</b> opens a screen with several options of programs and software to install.</p>
-        <p>You can click on each one to get information on what it is, what it does and why you might need it.</p>
+        <p data-id-html="Mengklik &lt;b&gt;Sesuaikan&lt;/b&gt; membuka layar dengan beberapa pilihan program dan perangkat lunak untuk diinstal.">Clicking <b>Customize</b> opens a screen with several options of programs and software to install.</p>
+        <p data-id-html="Anda dapat mengklik masing-masing untuk mendapatkan informasi tentang apa itu, apa fungsinya, dan mengapa Anda membutuhkannya.">You can click on each one to get information on what it is, what it does and why you might need it.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="gpgmail">
       <div class="card">
-        <p>You will not be needing <b>GPGMail</b> — it enables PGP on Apple Mail, which the manual advises against. Uncheck it.</p>
-        <p><b>Enigmail</b> is very important: it enables Thunderbird to use PGP. Tick it if you can; if it is greyed out, install it from within Thunderbird instead.</p>
+        <p data-id-html="Anda tidak akan membutuhkannya &lt;b&gt;GPGMail&lt;/b&gt; — ini mengaktifkan PGP di Apple Mail, yang tidak disarankan oleh manual. Hapus centang.">You will not be needing <b>GPGMail</b> — it enables PGP on Apple Mail, which the manual advises against. Uncheck it.</p>
+        <p data-id-html="&lt;b&gt;Enigmail&lt;/b&gt; sangat penting: ini memungkinkan Thunderbird menggunakan PGP. Centang jika Anda bisa; jika berwarna abu-abu, instal dari dalam Thunderbird."><b>Enigmail</b> is very important: it enables Thunderbird to use PGP. Tick it if you can; if it is greyed out, install it from within Thunderbird instead.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="password">
       <div class="card">
-        <p>After you have checked all the components you want, click <b>Install</b> to proceed.</p>
-        <p>The installer asks for your password. Enter it, and the installation runs and completes. Hooray!</p>
+        <p data-id-html="Setelah Anda memeriksa semua komponen yang Anda inginkan, klik &lt;b&gt;Memasang&lt;/b&gt; untuk melanjutkan.">After you have checked all the components you want, click <b>Install</b> to proceed.</p>
+        <p data-id-html="Pemasang meminta kata sandi Anda. Masukkan, dan instalasi berjalan dan selesai. Hore!">The installer asks for your password. Enter it, and the installation runs and completes. Hooray!</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="addons">
       <div class="card">
-        <p>If Enigmail still needs installing, open Thunderbird and select <b>Tools &gt; Add-ons</b>.</p>
-        <p>Search for Enigmail, click <b>Add to Thunderbird</b>, then click <b>Install Now</b> to download and install the extension.</p>
+        <p data-id-html="Jika Enigmail masih perlu diinstal, buka Thunderbird dan pilih &lt;b&gt;Alat &gt; Add-on&lt;/b&gt;.">If Enigmail still needs installing, open Thunderbird and select <b>Tools &gt; Add-ons</b>.</p>
+        <p data-id-html="Cari Enigmail, klik &lt;b&gt;Tambahkan ke Thunderbird&lt;/b&gt;, lalu klik &lt;b&gt;Instal Sekarang&lt;/b&gt; untuk mengunduh dan menginstal ekstensi.">Search for Enigmail, click <b>Add to Thunderbird</b>, then click <b>Install Now</b> to download and install the extension.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="restart">
       <div class="card">
-        <p>Be aware: you will have to <b>restart Thunderbird</b> to use the functionality of this extension.</p>
-        <p>With Enigmail and PGP installed, you can go on to the chapter that deals with setting up the software for use.</p>
+        <p data-id-html="Sadarilah: Anda harus melakukannya &lt;b&gt;&lt;/b&gt; untuk menggunakan fungsionalitas ekstensi ini.">Be aware: you will have to <b>restart Thunderbird</b> to use the functionality of this extension.</p>
+        <p data-id-html="Dengan Enigmail dan PGP terinstal, Anda dapat melanjutkan ke bab yang berhubungan dengan pengaturan perangkat lunak untuk digunakan.">With Enigmail and PGP installed, you can go on to the chapter that deals with setting up the software for use.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 24 ("Installing PGP on OSX") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch23/">← Chapter 23: Installing PGP on Windows</a> · <a href="../ch25/">Chapter 25: Installing PGP on Ubuntu →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 24 (&quot;Menginstal PGP di OSX&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 24 ("Installing PGP on OSX") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch23/&quot;&gt;← Bab 23: Menginstal PGP di Windows&lt;/a&gt; · &lt;a href=&quot;../ch25/&quot;&gt;Bab 25: Menginstal PGP di Ubuntu →&lt;/a&gt;"><a href="../ch23/">← Chapter 23: Installing PGP on Windows</a> · <a href="../ch25/">Chapter 25: Installing PGP on Ubuntu →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

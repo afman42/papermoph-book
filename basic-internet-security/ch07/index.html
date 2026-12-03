@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 7: Keeping Passwords Safe</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 7: Menjaga Keamanan Kata Sandi">Basic Internet Security — Chapter 7: Keeping Passwords Safe</title>
 <meta name="description" content="A Papermorph scroll story from chapter 7 of Basic Internet Security (FLOSS Manuals): passwords are keys — make them long, mixed, unique per site, and guarded against shoulders and key loggers.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch06/">← Chapter 6</a> · <a href="../ch08/">Chapter 8 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 7 — Keeping Passwords Safe</p>
-  <p class="dek">Passwords are the keys of the computer world. Keep them long, mixed, different for every site — and out of other people's sight.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch07-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch06/" data-id-html="← Bab 6">← Chapter 6</a> · <a href="../ch08/" data-id-html="Bab 8 →">Chapter 8 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 7 — Menjaga Keamanan Kata Sandi">FLOSS Manuals · Chapter 7 — Keeping Passwords Safe</p>
+  <p class="dek" data-id-html="Kata sandi adalah kunci dunia komputer. Jaga agar tetap panjang, tercampur, berbeda untuk setiap situs — dan jauh dari pandangan orang lain.">Passwords are the keys of the computer world. Keep them long, mixed, different for every site — and out of other people's sight.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch07-narration.mp3" data-id-src="../audio-id/ch07-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,76 +26,78 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="keys">
       <div class="card">
-        <p>Passwords are for the computer world what <b>keys</b> are in the physical world. Lose one, and you cannot get in; if others copy or steal it, they can enter as you.</p>
-        <p>At minimum, a good password is not easy for people to guess and not easy for computers to crack — while still easy enough for you to remember.</p>
+        <p data-id-html="Kata sandi untuk dunia komputer apa &lt;b&gt;kunci&lt;/b&gt; berada di dunia fisik. Kehilangan satu, dan Anda tidak bisa masuk; jika orang lain menyalin atau mencurinya, mereka bisa masuk sebagai Anda.">Passwords are for the computer world what <b>keys</b> are in the physical world. Lose one, and you cannot get in; if others copy or steal it, they can enter as you.</p>
+        <p data-id-html="Minimal, kata sandi yang baik tidak mudah ditebak orang lain dan tidak mudah diretas oleh komputer — namun tetap cukup mudah untuk Anda ingat.">At minimum, a good password is not easy for people to guess and not easy for computers to crack — while still easy enough for you to remember.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="guessable">
       <div class="card">
-        <p>Some passwords are <b>guessable</b> on sight: the name of your pet, a birth date, any word that appears in a dictionary, or a string of numbers only.</p>
-        <p>Computers try exactly those first. A password a person can guess is a password a machine can crack.</p>
+        <p data-id-html="Beberapa kata sandi adalah &lt;b&gt;&lt;/b&gt; terlihat: nama hewan peliharaan Anda, tanggal lahir, kata apa pun yang muncul di kamus, atau rangkaian angka saja.">Some passwords are <b>guessable</b> on sight: the name of your pet, a birth date, any word that appears in a dictionary, or a string of numbers only.</p>
+        <p data-id-html="Komputer mencoba hal tersebut terlebih dahulu. Kata sandi yang dapat ditebak oleh seseorang adalah kata sandi yang dapat dipecahkan oleh mesin.">Computers try exactly those first. A password a person can guess is a password a machine can crack.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="length">
       <div class="card">
-        <p>The key factors are <b>length and complexity</b>. Use a combination of lowercase letters, capitals, numbers and special characters.</p>
-        <p class="src">The book's floor for basic security: a minimum length of 8 characters.</p>
+        <p data-id-html="Faktor kuncinya adalah &lt;b&gt;panjang dan kompleksitas&lt;/b&gt;. Gunakan kombinasi huruf kecil, kapital, angka dan karakter khusus.">The key factors are <b>length and complexity</b>. Use a combination of lowercase letters, capitals, numbers and special characters.</p>
+        <p class="src" data-id-html="Lantai buku untuk keamanan dasar: panjang minimal 8 karakter.">The book's floor for basic security: a minimum length of 8 characters.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="damage">
       <div class="card">
-        <p>If a password leaks, <b>minimise the damage</b>: keep different passwords for different sites, so one compromised account does not open all the others.</p>
-        <p>One way: choose a few basic passwords and add a unique suffix per site.</p>
+        <p data-id-html="Jika kata sandi bocor, &lt;b&gt;meminimalkan kerusakan&lt;/b&gt;: menyimpan kata sandi yang berbeda untuk situs yang berbeda, sehingga satu akun yang disusupi tidak membuka semua akun lainnya.">If a password leaks, <b>minimise the damage</b>: keep different passwords for different sites, so one compromised account does not open all the others.</p>
+        <p data-id-html="Salah satu caranya: pilih beberapa kata sandi dasar dan tambahkan akhiran unik per situs.">One way: choose a few basic passwords and add a unique suffix per site.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="rotate">
       <div class="card">
-        <p>Change your passwords <b>from time to time</b>, at least for things you consider sensitive.</p>
-        <p>If an attacker has been inside your account without you noticing, a new password effectively blocks them out.</p>
+        <p data-id-html="Ubah kata sandi Anda &lt;b&gt;dari waktu ke waktu&lt;/b&gt;, setidaknya untuk hal-hal yang Anda anggap sensitif.">Change your passwords <b>from time to time</b>, at least for things you consider sensitive.</p>
+        <p data-id-html="Jika penyerang telah masuk ke dalam akun Anda tanpa Anda sadari, kata sandi baru secara efektif memblokir mereka.">If an attacker has been inside your account without you noticing, a new password effectively blocks them out.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="shoulder">
       <div class="card">
-        <p>Passwords can also be taken physically. In internet cafes and on other untrusted computers, <b>"over the shoulder" surveillance</b> — a person, or a camera — may watch what you type and where you browse.</p>
-        <p>Be very careful what you do in those places, and which sites you visit there.</p>
+        <p data-id-html="Kata sandi juga dapat diambil secara fisik. Di kafe internet dan komputer tidak tepercaya lainnya, &lt;b&gt;pengawasan &quot;dari balik bahu&quot;.&lt;/b&gt; — seseorang, atau kamera — mungkin memperhatikan apa yang Anda ketik dan di mana Anda menjelajah.">Passwords can also be taken physically. In internet cafes and on other untrusted computers, <b>"over the shoulder" surveillance</b> — a person, or a camera — may watch what you type and where you browse.</p>
+        <p data-id-html="Berhati-hatilah dengan apa yang Anda lakukan di tempat tersebut, dan situs mana yang Anda kunjungi di sana.">Be very careful what you do in those places, and which sites you visit there.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="keylogger">
       <div class="card">
-        <p>The second threat is the <b>key logger</b>: software or hardware that records keystrokes, hidden inside a computer or keyboard and totally invisible to you.</p>
-        <p>If you really have to use such a place, change your passwords as soon as possible afterwards.</p>
+        <p data-id-html="Ancaman kedua adalah &lt;b&gt;pencatat kunci&lt;/b&gt;: perangkat lunak atau perangkat keras yang merekam penekanan tombol, tersembunyi di dalam komputer atau keyboard dan sama sekali tidak terlihat oleh Anda.">The second threat is the <b>key logger</b>: software or hardware that records keystrokes, hidden inside a computer or keyboard and totally invisible to you.</p>
+        <p data-id-html="Jika Anda benar-benar harus menggunakan tempat seperti itu, ubah kata sandi Anda sesegera mungkin setelahnya.">If you really have to use such a place, change your passwords as soon as possible afterwards.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="sentence">
       <div class="card">
-        <p>Strong can still be memorable. Start with a <b>sentence</b> you easily remember, take the first letter of every word, then add substitutions, capitals and special characters.</p>
-        <p class="src">"this book really helps for securing my digital life!" → tbrhfsmdl → <b>TbRh4$mdL!</b> — secure, and easy to reconstruct.</p>
+        <p data-id-html="Kuat masih bisa dikenang. Mulailah dengan a &lt;b&gt;kalimat&lt;/b&gt; agar mudah diingat, ambil huruf pertama setiap kata, lalu tambahkan substitusi, huruf kapital, dan karakter khusus.">Strong can still be memorable. Start with a <b>sentence</b> you easily remember, take the first letter of every word, then add substitutions, capitals and special characters.</p>
+        <p class="src" data-id-html="&quot;Buku ini sangat membantu mengamankan kehidupan digital saya!&quot; → tbrhfsmdl → &lt;b&gt;TbRh4$mdL!&lt;/b&gt; — aman, dan mudah direkonstruksi.">"this book really helps for securing my digital life!" → tbrhfsmdl → <b>TbRh4$mdL!</b> — secure, and easy to reconstruct.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="manager">
       <div class="card">
-        <p>Or remember one strong password and let a <b>password manager</b> hold the rest. The book discusses KeePass, a free and open manager — secure given a sane master password.</p>
-        <p>For website passwords, Firefox's built-in manager is probably safe enough — but only with a master password set. Without one, saved passwords are easily retrieved.</p>
+        <p data-id-html="Atau ingat satu kata sandi yang kuat dan biarkan a &lt;b&gt;pengelola kata sandi&lt;/b&gt; tahan sisanya. Buku ini membahas KeePass, pengelola yang gratis dan terbuka — aman jika diberi kata sandi utama yang masuk akal.">Or remember one strong password and let a <b>password manager</b> hold the rest. The book discusses KeePass, a free and open manager — secure given a sane master password.</p>
+        <p data-id-html="Untuk kata sandi situs web, pengelola bawaan Firefox mungkin cukup aman — tetapi hanya jika kata sandi utama ditetapkan. Tanpanya, kata sandi yang disimpan akan mudah diambil.">For website passwords, Firefox's built-in manager is probably safe enough — but only with a master password set. Without one, saved passwords are easily retrieved.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="caveats">
       <div class="card">
-        <p>Three <b>caveats</b>. If a program never asks for its password after reopening, that password can often be retrieved from your computer by someone with access to it.</p>
-        <p>Logins sent over an insecure connection can fall into the wrong hands — and over-the-shoulder surveillance or key logging can compromise your passwords outright.</p>
+        <p data-id-html="Tiga &lt;b&gt;peringatan&lt;/b&gt;. Jika suatu program tidak pernah meminta kata sandinya setelah dibuka kembali, kata sandi tersebut sering kali dapat diambil dari komputer Anda oleh seseorang yang memiliki akses ke program tersebut.">Three <b>caveats</b>. If a program never asks for its password after reopening, that password can often be retrieved from your computer by someone with access to it.</p>
+        <p data-id-html="Login yang dikirim melalui koneksi yang tidak aman bisa jatuh ke tangan yang salah — dan pengawasan menyeluruh atau pencatatan kunci dapat langsung membahayakan kata sandi Anda.">Logins sent over an insecure connection can fall into the wrong hands — and over-the-shoulder surveillance or key logging can compromise your passwords outright.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 7 ("Keeping Passwords Safe") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch06/">← Chapter 6: Software On Usb Or Cd</a> · <a href="../ch08/">Chapter 8: Installing Keepass →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 7 (&quot;Menjaga Keamanan Kata Sandi&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 7 ("Keeping Passwords Safe") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch06/&quot;&gt;← Bab 6: Perangkat Lunak Pada Usb Atau Cd&lt;/a&gt; · &lt;a href=&quot;../ch08/&quot;&gt;Bab 8: Menginstal Keepass →&lt;/a&gt;"><a href="../ch06/">← Chapter 6: Software On Usb Or Cd</a> · <a href="../ch08/">Chapter 8: Installing Keepass →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

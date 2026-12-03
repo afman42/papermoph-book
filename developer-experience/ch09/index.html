@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Developer Experience — Developer Experience and AI</title>
+<title data-id-html="Pengalaman Pengembang — Pengalaman Pengembang dan AI">Developer Experience — Developer Experience and AI</title>
 <meta name="description" content="A Papermorph scroll story from chapter 8 of Developer Experience by Addy Osmani: trust, familiarity, and control turn AI into a trusted partner.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch08/">← Chapter 7</a> · <a href="../ch10/">Chapter 9 →</a></nav>
-  <h1>Developer Experience</h1>
-  <p class="kicker">Addy Osmani · Developer Experience and AI</p>
-  <p class="dek">AI should feel like a pair programmer, not an autocomplete bot — and that takes trust, familiarity, and control.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch08/" data-id-html="← Bab 7">← Chapter 7</a> · <a href="../ch10/" data-id-html="Bab 9 →">Chapter 9 →</a></nav>
+  <h1 data-id-html="Pengalaman Pengembang">Developer Experience</h1>
+  <p class="kicker" data-id-html="Addy Osmani · Pengalaman Pengembang dan AI">Addy Osmani · Developer Experience and AI</p>
+  <p class="dek" data-id-html="AI harus terasa seperti pemrogram berpasangan, bukan bot pelengkapan otomatis — dan itu membutuhkan kepercayaan, keakraban, dan kendali.">AI should feel like a pair programmer, not an autocomplete bot — and that takes trust, familiarity, and control.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" data-id-src="../audio-id/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="partner">
       <div class="card">
-        <p>AI and generative AI are transforming how developers build applications. Code completion, bug finding, testing, and documentation keep improving, and workflows accelerate.</p>
-        <p>But developers want AI to act as a <b>collaborator</b> — think a pair programmer — not just an autocomplete bot.</p>
+        <p data-id-html="AI dan AI generatif mengubah cara pengembang membangun aplikasi. Penyelesaian kode, penemuan bug, pengujian, dan dokumentasi terus meningkat, dan alur kerja semakin cepat.">AI and generative AI are transforming how developers build applications. Code completion, bug finding, testing, and documentation keep improving, and workflows accelerate.</p>
+        <p data-id-html="Namun pengembang ingin AI bertindak sebagai &lt;b&gt;kolaborator&lt;/b&gt; — pikirkan seorang programmer berpasangan — bukan hanya bot pelengkapan otomatis.">But developers want AI to act as a <b>collaborator</b> — think a pair programmer — not just an autocomplete bot.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="trust">
       <div class="card">
-        <p><b>Trust</b> is the foundation. It is earned over multiple successful interactions, and lost much faster.</p>
-        <p>If AI-generated code behaves unpredictably or suggests inappropriate solutions too often, developers will dismiss or disable the feature.</p>
+        <p data-id-html="&lt;b&gt;Memercayai&lt;/b&gt; adalah fondasinya. Itu diperoleh melalui beberapa interaksi yang berhasil, dan hilang lebih cepat."><b>Trust</b> is the foundation. It is earned over multiple successful interactions, and lost much faster.</p>
+        <p data-id-html="Jika kode yang dihasilkan AI berperilaku tidak terduga atau terlalu sering menyarankan solusi yang tidak tepat, pengembang akan mengabaikan atau menonaktifkan fitur tersebut.">If AI-generated code behaves unpredictably or suggests inappropriate solutions too often, developers will dismiss or disable the feature.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="relevant">
       <div class="card">
-        <p>Trustworthy suggestions are <b>contextually relevant</b> to the code being written.</p>
-        <p>Generic or overly complex recommendations erode trust quickly — relevance beats cleverness.</p>
+        <p data-id-html="Saran yang dapat dipercaya adalah &lt;b&gt;relevan secara kontekstual&lt;/b&gt; ke kode yang sedang ditulis.">Trustworthy suggestions are <b>contextually relevant</b> to the code being written.</p>
+        <p data-id-html="Rekomendasi yang umum atau terlalu rumit mengikis kepercayaan dengan cepat — relevansi mengalahkan kepintaran.">Generic or overly complex recommendations erode trust quickly — relevance beats cleverness.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="small">
       <div class="card">
-        <p>The system should avoid unprompted major changes, like rewriting code wholesale.</p>
-        <p><b>Incremental assists</b> feel more trustworthy than sudden shifts — small steps, easy to review.</p>
+        <p data-id-html="Sistem harus menghindari perubahan besar yang tidak disengaja, seperti menulis ulang kode secara massal.">The system should avoid unprompted major changes, like rewriting code wholesale.</p>
+        <p data-id-html="&lt;b&gt;Bantuan tambahan&lt;/b&gt; merasa lebih dapat dipercaya daripada perubahan mendadak — langkah kecil, mudah ditinjau."><b>Incremental assists</b> feel more trustworthy than sudden shifts — small steps, easy to review.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="explain">
       <div class="card">
-        <p>Explain relevance and provide rationale when appropriate. Transparency into the AI's reasoning helps developers calibrate appropriate trust.</p>
-        <p>Start with high precision and modest recall; expand capabilities as familiarity grows.</p>
+        <p data-id-html="Jelaskan relevansinya dan berikan alasannya jika diperlukan. Transparansi dalam alasan AI membantu pengembang mengkalibrasi kepercayaan yang sesuai.">Explain relevance and provide rationale when appropriate. Transparency into the AI's reasoning helps developers calibrate appropriate trust.</p>
+        <p data-id-html="Mulailah dengan presisi tinggi dan perolehan sederhana; memperluas kemampuan seiring dengan tumbuhnya keakraban.">Start with high precision and modest recall; expand capabilities as familiarity grows.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="reliable">
       <div class="card">
-        <p>Reliability and predictable behavior matter. Flaky or buggy features break trust.</p>
-        <p>A steady assistant developers can predict is worth more than occasional brilliance.</p>
+        <p data-id-html="Keandalan dan perilaku yang dapat diprediksi itu penting. Fitur yang tidak stabil atau bermasalah merusak kepercayaan.">Reliability and predictable behavior matter. Flaky or buggy features break trust.</p>
+        <p data-id-html="Asisten tetap yang dapat diprediksi oleh pengembang lebih berharga daripada kecemerlangan sesekali.">A steady assistant developers can predict is worth more than occasional brilliance.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="familiarity">
       <div class="card">
-        <p><b>Familiarity</b> takes time. Developers build mental models of how systems function through experience.</p>
-        <p>With sustained use, they learn the assistant's strengths and weaknesses — and how to leverage them.</p>
+        <p data-id-html="&lt;b&gt;Keakraban&lt;/b&gt; membutuhkan waktu. Pengembang membangun model mental tentang bagaimana sistem berfungsi melalui pengalaman."><b>Familiarity</b> takes time. Developers build mental models of how systems function through experience.</p>
+        <p data-id-html="Dengan penggunaan berkelanjutan, mereka mempelajari kekuatan dan kelemahan asisten — dan cara memanfaatkannya.">With sustained use, they learn the assistant's strengths and weaknesses — and how to leverage them.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="onboarding">
       <div class="card">
-        <p>Onboarding guidance and documentation should explain how best to collaborate with AI — what it can and cannot do.</p>
-        <p>Transparency into training data, and into how feedback improves suggestions, builds that understanding.</p>
+        <p data-id-html="Panduan dan dokumentasi orientasi harus menjelaskan cara terbaik untuk berkolaborasi dengan AI — apa yang bisa dan tidak bisa dilakukan.">Onboarding guidance and documentation should explain how best to collaborate with AI — what it can and cannot do.</p>
+        <p data-id-html="Transparansi dalam data pelatihan, dan bagaimana umpan balik meningkatkan saran, membangun pemahaman tersebut.">Transparency into training data, and into how feedback improves suggestions, builds that understanding.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="customize">
       <div class="card">
-        <p>Let users configure the AI to their personal preferences and workflows. Customization builds familiarity.</p>
-        <p>Plan for <b>co-learning</b>: user and AI mutually influence each other over time.</p>
+        <p data-id-html="Biarkan pengguna mengonfigurasi AI sesuai preferensi dan alur kerja pribadi mereka. Kustomisasi membangun keakraban.">Let users configure the AI to their personal preferences and workflows. Customization builds familiarity.</p>
+        <p data-id-html="Rencanakan untuk &lt;b&gt;pembelajaran bersama&lt;/b&gt;: pengguna dan AI saling mempengaruhi satu sama lain dari waktu ke waktu.">Plan for <b>co-learning</b>: user and AI mutually influence each other over time.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="control">
       <div class="card">
-        <p><b>Control</b> protects autonomy. Developers must easily accept, ignore, modify, or revert AI suggestions — mandating acceptance undermines control.</p>
-        <p>Keep manual invocation alongside automated triggers, and offer opt-in or opt-out per feature. Do not force adoption.</p>
+        <p data-id-html="&lt;b&gt;Kontrol&lt;/b&gt; melindungi otonomi. Pengembang harus dengan mudah menerima, mengabaikan, memodifikasi, atau mengembalikan saran AI — mewajibkan penerimaan akan melemahkan kontrol."><b>Control</b> protects autonomy. Developers must easily accept, ignore, modify, or revert AI suggestions — mandating acceptance undermines control.</p>
+        <p data-id-html="Pertahankan pemanggilan manual di samping pemicu otomatis, dan tawarkan keikutsertaan atau penolakan per fitur. Jangan memaksakan adopsi.">Keep manual invocation alongside automated triggers, and offer opt-in or opt-out per feature. Do not force adoption.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="equals">
       <div class="card">
-        <p>Design interactions as collaboration between equals. Avoid framing the AI as superior.</p>
-        <p>Leverage the mental models of teamwork developers already have — the concepts underpinning human collaboration should guide AI design.</p>
+        <p data-id-html="Rancang interaksi sebagai kolaborasi antara orang yang sederajat. Hindari membingkai AI sebagai superior.">Design interactions as collaboration between equals. Avoid framing the AI as superior.</p>
+        <p data-id-html="Memanfaatkan model mental yang sudah dimiliki oleh pengembang kerja tim — konsep yang mendasari kolaborasi manusia harus memandu desain AI.">Leverage the mental models of teamwork developers already have — the concepts underpinning human collaboration should guide AI design.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="augment">
       <div class="card">
-        <p>By honoring trust, familiarity, and control, AI turns from uncanny automation into a trusted partner.</p>
-        <p class="src">The chapter's closing rule: focus on assisting humans, not replacing them. Augment developers — do not automate them.</p>
+        <p data-id-html="Dengan menghormati kepercayaan, keakraban, dan kendali, AI berubah dari otomatisasi luar biasa menjadi mitra tepercaya.">By honoring trust, familiarity, and control, AI turns from uncanny automation into a trusted partner.</p>
+        <p class="src" data-id-html="Aturan penutup bab ini: fokuslah pada membantu manusia, bukan menggantikannya. Tingkatkan pengembang — jangan mengotomatiskannya.">The chapter's closing rule: focus on assisting humans, not replacing them. Augment developers — do not automate them.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 8 ("Developer Experience and AI") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch08/">← Chapter 7: DX Maturity Levels</a> · <a href="../ch10/">Chapter 9: Conclusion →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 8 (&quot;Pengalaman Pengembang dan AI&quot;) dari &lt;i&gt;Pengalaman Pengembang&lt;/i&gt; oleh Addy Osmani, dari salinan EPUB milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku.">Text: condensed and re-worded from chapter 8 ("Developer Experience and AI") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch08/&quot;&gt;← Bab 7: Tingkat Kematangan DX&lt;/a&gt; · &lt;a href=&quot;../ch10/&quot;&gt;Bab 9: Kesimpulan →&lt;/a&gt;"><a href="../ch08/">← Chapter 7: DX Maturity Levels</a> · <a href="../ch10/">Chapter 9: Conclusion →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

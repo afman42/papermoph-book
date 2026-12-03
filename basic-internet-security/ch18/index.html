@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 18: Introduction to E-Mail Safety</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 18: Pengantar Keamanan Email">Basic Internet Security — Chapter 18: Introduction to E-Mail Safety</title>
 <meta name="description" content="A Papermorph scroll story from chapter 18 of Basic Internet Security (FLOSS Manuals): why e-mail in its default configuration is not secure — forged senders, tapped servers, phishing and hostile attachments.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch17/">← Chapter 17</a> · <a href="../ch19/">Chapter 19 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 18 — Introduction to E-Mail Safety</p>
-  <p class="dek">E-mail carries our most personal words — in a default setup that trusts everyone.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch18-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch17/" data-id-html="← Bab 17">← Chapter 17</a> · <a href="../ch19/" data-id-html="Bab 19 →">Chapter 19 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 18 — Pengantar Keamanan Email">FLOSS Manuals · Chapter 18 — Introduction to E-Mail Safety</p>
+  <p class="dek" data-id-html="Email membawa kata-kata paling pribadi bagi kita — dalam pengaturan default yang memercayai semua orang.">E-mail carries our most personal words — in a default setup that trusts everyone.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch18-narration.mp3" data-id-src="../audio-id/ch18-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="personal">
       <div class="card">
-        <p>E-mail is one of the oldest forms of communication on the internet — and we use it for very <b>personal, sensitive</b> information.</p>
-        <p>So it matters to understand why e-mail, in its default configuration, is not secure, and to learn to assess the risks of sending and receiving it.</p>
+        <p data-id-html="E-mail adalah salah satu bentuk komunikasi tertua di internet — dan kami sering menggunakannya &lt;b&gt;pribadi, sensitif&lt;/b&gt; informasi.">E-mail is one of the oldest forms of communication on the internet — and we use it for very <b>personal, sensitive</b> information.</p>
+        <p data-id-html="Jadi penting untuk memahami mengapa email, dalam konfigurasi defaultnya, tidak aman, dan belajar menilai risiko pengiriman dan penerimaannya.">So it matters to understand why e-mail, in its default configuration, is not secure, and to learn to assess the risks of sending and receiving it.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="forged">
       <div class="card">
-        <p>There is <b>no sender verification</b>: you cannot trust the “From” address. Anyone can forge an e-mail by changing the identity profile of their own mail program and pretend to be someone else.</p>
-        <p>It is like ordinary mail — write anything as the return address, and it still gets delivered. Signing messages, covered in the PGP chapters, is what prevents this forgery.</p>
+        <p data-id-html="Ada &lt;b&gt;tidak ada verifikasi pengirim&lt;/b&gt;: Anda tidak dapat mempercayai alamat “Dari”. Siapa pun dapat memalsukan email dengan mengubah profil identitas program emailnya sendiri dan berpura-pura menjadi orang lain.">There is <b>no sender verification</b>: you cannot trust the “From” address. Anyone can forge an e-mail by changing the identity profile of their own mail program and pretend to be someone else.</p>
+        <p data-id-html="Ini seperti surat biasa — tulis apa saja sebagai alamat pengirim, dan surat itu tetap terkirim. Penandatanganan pesan, yang dibahas dalam bab PGP, adalah hal yang mencegah pemalsuan ini.">It is like ordinary mail — write anything as the return address, and it still gets delivered. Signing messages, covered in the PGP chapters, is what prevents this forgery.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="tapped">
       <div class="card">
-        <p>E-mail can be <b>tapped, just like a telephone</b>. A message travels across many servers before reaching its recipient — and every one of them can look into the content: subject, text and attachments.</p>
-        <p>The route is not private by default.</p>
+        <p data-id-html="Email bisa &lt;b&gt;disadap, seperti telepon&lt;/b&gt;. Sebuah pesan melintasi banyak server sebelum mencapai penerimanya — dan masing-masing server dapat melihat isinya: subjek, teks, dan lampiran.">E-mail can be <b>tapped, just like a telephone</b>. A message travels across many servers before reaching its recipient — and every one of them can look into the content: subject, text and attachments.</p>
+        <p data-id-html="Rute ini tidak bersifat pribadi secara default.">The route is not private by default.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="seized">
       <div class="card">
-        <p>Even servers run by trusted providers may have been <b>compromised</b> — by hackers, by a rogue employee, or by a government agency seizing equipment and retrieving your communication.</p>
-        <p>Trust in the infrastructure is not the same as safety.</p>
+        <p data-id-html="Bahkan server yang dijalankan oleh penyedia tepercaya mungkin saja demikian &lt;b&gt;dikompromikan&lt;/b&gt; — oleh peretas, oleh pegawai nakal, atau oleh lembaga pemerintah yang menyita peralatan dan mengambil komunikasi Anda.">Even servers run by trusted providers may have been <b>compromised</b> — by hackers, by a rogue employee, or by a government agency seizing equipment and retrieving your communication.</p>
+        <p data-id-html="Kepercayaan terhadap infrastruktur tidak sama dengan keselamatan.">Trust in the infrastructure is not the same as safety.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="levels">
       <div class="card">
-        <p>Two levels of security protect against interception: securing the <b>connection</b> to your mail server with encryption, and encrypting the <b>message itself</b> so only the recipient can understand it.</p>
-        <p>Connection security is covered in this section and the VPN chapters; message encryption in the PGP chapters.</p>
+        <p data-id-html="Dua tingkat keamanan melindungi terhadap intersepsi: mengamankan &lt;b&gt;koneksi&lt;/b&gt; ke server email Anda dengan enkripsi, dan mengenkripsi &lt;b&gt;pesan itu sendiri&lt;/b&gt; jadi hanya penerimanya yang bisa memahaminya.">Two levels of security protect against interception: securing the <b>connection</b> to your mail server with encryption, and encrypting the <b>message itself</b> so only the recipient can understand it.</p>
+        <p data-id-html="Keamanan koneksi dibahas di bagian ini dan bab VPN; enkripsi pesan di bab PGP.">Connection security is covered in this section and the VPN chapters; message encryption in the PGP chapters.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="hostile">
       <div class="card">
-        <p>Mail itself is largely hostile: more than <b>80% of traffic</b> through a typical mail server is spam, viruses or attachments meant to harm your computer.</p>
-        <p>Protection means up-to-date software — and distrust toward any e-mail that cannot be properly authenticated.</p>
+        <p data-id-html="Mail sendiri sebagian besar bersifat bermusuhan: lebih dari &lt;b&gt;80% lalu lintas&lt;/b&gt; melalui server email biasa adalah spam, virus, atau lampiran yang dimaksudkan untuk membahayakan komputer Anda.">Mail itself is largely hostile: more than <b>80% of traffic</b> through a typical mail server is spam, viruses or attachments meant to harm your computer.</p>
+        <p data-id-html="Perlindungan berarti perangkat lunak terkini — dan ketidakpercayaan terhadap email apa pun yang tidak dapat diautentikasi dengan benar.">Protection means up-to-date software — and distrust toward any e-mail that cannot be properly authenticated.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="phishing">
       <div class="card">
-        <p>Your provider, phone company or bank will <b>never</b> ask for your username or password, and never ask you to visit a website to “fix” something.</p>
-        <p>Any such request is certainly a malicious attempt to steal your account: a <b>phishing attack</b>. Reputable companies already host your data — they do not need you to send it back.</p>
+        <p data-id-html="Penyedia Anda, perusahaan telepon atau bank akan melakukannya &lt;b&gt;tidak pernah&lt;/b&gt; meminta nama pengguna atau kata sandi Anda, dan jangan pernah meminta Anda mengunjungi situs web untuk “memperbaiki” sesuatu.">Your provider, phone company or bank will <b>never</b> ask for your username or password, and never ask you to visit a website to “fix” something.</p>
+        <p data-id-html="Permintaan seperti itu tentu saja merupakan upaya jahat untuk mencuri akun Anda: a &lt;b&gt;&lt;/b&gt;. Perusahaan terkemuka sudah menyimpan data Anda — mereka tidak memerlukan Anda untuk mengirimkannya kembali.">Any such request is certainly a malicious attempt to steal your account: a <b>phishing attack</b>. Reputable companies already host your data — they do not need you to send it back.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="service">
       <div class="card">
-        <p>Beware unverified offers of a “service”: a message that looks like it is from your antivirus company, with a handy executable attached to fix your software.</p>
-        <p>Because the sender cannot be verified, discard it immediately — the attachment almost certainly contains a virus or hostile program.</p>
+        <p data-id-html="Hati-hati dengan tawaran “layanan” yang belum terverifikasi: pesan yang sepertinya berasal dari perusahaan antivirus Anda, dengan lampiran executable praktis untuk memperbaiki perangkat lunak Anda.">Beware unverified offers of a “service”: a message that looks like it is from your antivirus company, with a handy executable attached to fix your software.</p>
+        <p data-id-html="Karena pengirimnya tidak dapat diverifikasi, segera buang — lampirannya hampir pasti berisi virus atau program berbahaya.">Because the sender cannot be verified, discard it immediately — the attachment almost certainly contains a virus or hostile program.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="attachments">
       <div class="card">
-        <p>Even a friend's attachment can be hostile. Infected computers <b>hijack e-mail accounts</b> and send “a great game” to everyone in the address book. The message is not from your friend — it is from the virus.</p>
-        <p>Only open attachments when you have verified the sender, whatever the file type: viruses hide in videos, images, audio and office documents.</p>
+        <p data-id-html="Bahkan keterikatan seorang teman pun bisa menimbulkan permusuhan. Komputer yang terinfeksi &lt;b&gt;membajak akun email&lt;/b&gt; dan kirimkan &quot;permainan hebat&quot; ke semua orang di buku alamat. Pesan tersebut bukan dari teman Anda — melainkan dari virus.">Even a friend's attachment can be hostile. Infected computers <b>hijack e-mail accounts</b> and send “a great game” to everyone in the address book. The message is not from your friend — it is from the virus.</p>
+        <p data-id-html="Hanya buka lampiran ketika Anda telah memverifikasi pengirimnya, apa pun jenis filenya: virus bersembunyi di video, gambar, audio, dan dokumen kantor.">Only open attachments when you have verified the sender, whatever the file type: viruses hide in videos, images, audio and office documents.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="filters">
       <div class="card">
-        <p>Antivirus programs and spam filters help — they warn you about infected files and trojans.</p>
-        <p>But they only stop threats they already know. They cannot protect you from what is not yet in their definition files, which is why those files must stay up to date.</p>
+        <p data-id-html="Program antivirus dan filter spam membantu — program tersebut memperingatkan Anda tentang file dan trojan yang terinfeksi.">Antivirus programs and spam filters help — they warn you about infected files and trojans.</p>
+        <p data-id-html="Namun mereka hanya menghentikan ancaman yang sudah mereka ketahui. Mereka tidak dapat melindungi Anda dari apa yang belum ada dalam file definisinya, itulah sebabnya file tersebut harus selalu diperbarui.">But they only stop threats they already know. They cannot protect you from what is not yet in their definition files, which is why those files must stay up to date.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="safest">
       <div class="card">
-        <p>The safest approach to attachments is simple: <b>never open one</b> unless you are completely certain it originates from a known, trusted source.</p>
-        <p>Certainty first; curiosity later.</p>
+        <p data-id-html="Pendekatan paling aman terhadap lampiran adalah sederhana: &lt;b&gt;jangan pernah membukanya&lt;/b&gt; kecuali Anda benar-benar yakin bahwa itu berasal dari sumber yang dikenal dan tepercaya.">The safest approach to attachments is simple: <b>never open one</b> unless you are completely certain it originates from a known, trusted source.</p>
+        <p data-id-html="Kepastian terlebih dahulu; penasaran nanti.">Certainty first; curiosity later.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="malware">
       <div class="card">
-        <p>Even careful users can be infected — a friend may unknowingly send an infected document. Signs of active malware: a sudden slowdown, strange pop-ups, or complaints from your provider about abuse of your account.</p>
-        <p>If that happens: make sure your antivirus is up to date, then scan the whole system thoroughly.</p>
+        <p data-id-html="Bahkan pengguna yang berhati-hati pun bisa terinfeksi — seorang teman mungkin tanpa sadar mengirimkan dokumen yang terinfeksi. Tanda-tanda malware aktif: perlambatan mendadak, pop-up aneh, atau keluhan dari penyedia Anda tentang penyalahgunaan akun Anda.">Even careful users can be infected — a friend may unknowingly send an infected document. Signs of active malware: a sudden slowdown, strange pop-ups, or complaints from your provider about abuse of your account.</p>
+        <p data-id-html="Jika itu terjadi: pastikan antivirus Anda mutakhir, lalu pindai seluruh sistem secara menyeluruh.">If that happens: make sure your antivirus is up to date, then scan the whole system thoroughly.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 18 ("Introduction to E-Mail Safety") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch17/">← Chapter 17: What Is Tor?</a> · <a href="../ch19/">Chapter 19: Using Thunderbird →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 18 (&quot;Pengantar Keamanan Email&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 18 ("Introduction to E-Mail Safety") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch17/&quot;&gt;← Bab 17: Apa Itu Tor?&lt;/a&gt; · &lt;a href=&quot;../ch19/&quot;&gt;Bab 19: Menggunakan Thunderbird →&lt;/a&gt;"><a href="../ch17/">← Chapter 17: What Is Tor?</a> · <a href="../ch19/">Chapter 19: Using Thunderbird →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

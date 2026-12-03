@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 27: Daily PGP Usage</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 27: Penggunaan PGP Harian">Basic Internet Security — Chapter 27: Daily PGP Usage</title>
 <meta name="description" content="A Papermorph scroll story from chapter 27 of Basic Internet Security (FLOSS Manuals): living with PGP day to day — exchanging keys, signing, encrypting, verifying, revoking and backing up.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch26/">← Chapter 26</a> · <a href="../ch28/">Chapter 28 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 27 — Daily PGP Usage</p>
-  <p class="dek">Keys are made; now PGP has to survive ordinary days — dialogs, exchanges, warnings and backups.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch27-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch26/" data-id-html="← Bab 26">← Chapter 26</a> · <a href="../ch28/" data-id-html="Bab 28 →">Chapter 28 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 27 — Penggunaan PGP Harian">FLOSS Manuals · Chapter 27 — Daily PGP Usage</p>
+  <p class="dek" data-id-html="Kunci dibuat; sekarang PGP harus bertahan dalam hari-hari biasa — dialog, pertukaran, peringatan, dan pencadangan.">Keys are made; now PGP has to survive ordinary days — dialogs, exchanges, warnings and backups.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch27-narration.mp3" data-id-src="../audio-id/ch27-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,100 +26,102 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="daily">
       <div class="card">
-        <p>Thunderbird, PGP and Enigmail are set up, and your key pair is generated. This chapter is about using that secured mail in <b>daily life</b>.</p>
-        <p>It covers attachments, pass-phrases, exchanging keys, signing, encrypting, verifying — and what to do when things go wrong.</p>
+        <p data-id-html="Thunderbird, PGP dan Enigmail sudah disiapkan, dan pasangan kunci Anda dibuat. Bab ini tentang menggunakan email aman itu &lt;b&gt;kehidupan sehari-hari&lt;/b&gt;.">Thunderbird, PGP and Enigmail are set up, and your key pair is generated. This chapter is about using that secured mail in <b>daily life</b>.</p>
+        <p data-id-html="Ini mencakup lampiran, frasa sandi, pertukaran kunci, penandatanganan, enkripsi, verifikasi — dan apa yang harus dilakukan jika terjadi kesalahan.">It covers attachments, pass-phrases, exchanging keys, signing, encrypting, verifying — and what to do when things go wrong.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="attach">
       <div class="card">
-        <p>Send an encrypted mail with attachments and a dialog pops up, asking a technical question about how to encrypt them.</p>
-        <p>Take the <b>default option</b>: it combines security with the highest compatibility. Tick "Use the selected method for all future attachments", click OK, and the mail goes on its way.</p>
+        <p data-id-html="Kirim email terenkripsi dengan lampiran dan dialog muncul, menanyakan pertanyaan teknis tentang cara mengenkripsinya.">Send an encrypted mail with attachments and a dialog pops up, asking a technical question about how to encrypt them.</p>
+        <p data-id-html="Ambil &lt;b&gt;opsi bawaan&lt;/b&gt;: ini menggabungkan keamanan dengan kompatibilitas tertinggi. Centang &quot;Gunakan metode yang dipilih untuk semua lampiran di masa mendatang&quot;, klik OK, dan email akan dikirim.">Take the <b>default option</b>: it combines security with the highest compatibility. Tick "Use the selected method for all future attachments", click OK, and the mail goes on its way.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="phrase">
       <div class="card">
-        <p>For security, the <b>pass-phrase</b> to your secret key is stored only temporarily in memory. Every now and then, Thunderbird will ask for it again.</p>
-        <p>It is not your mail password — it is the pass-phrase you entered when creating your key pair. Type it, click OK.</p>
+        <p data-id-html="Untuk keamanan, itu &lt;b&gt;frase sandi&lt;/b&gt; ke kunci rahasia Anda hanya disimpan sementara di memori. Sesekali, Thunderbird akan memintanya lagi.">For security, the <b>pass-phrase</b> to your secret key is stored only temporarily in memory. Every now and then, Thunderbird will ask for it again.</p>
+        <p data-id-html="Ini bukan kata sandi email Anda — ini adalah frasa sandi yang Anda masukkan saat membuat pasangan kunci. Ketik, klik OK.">It is not your mail password — it is the pass-phrase you entered when creating your key pair. Type it, click OK.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="receive">
       <div class="card">
-        <p>Decryption of incoming mail is handled automatically by Enigmail. The only action that may be needed from you is entering the pass-phrase.</p>
-        <p>But before any encrypted correspondence can happen, you first need to <b>exchange public keys</b>.</p>
+        <p data-id-html="Dekripsi email masuk ditangani secara otomatis oleh Enigmail. Satu-satunya tindakan yang mungkin diperlukan dari Anda adalah memasukkan frasa sandi.">Decryption of incoming mail is handled automatically by Enigmail. The only action that may be needed from you is entering the pass-phrase.</p>
+        <p data-id-html="Namun sebelum korespondensi terenkripsi dapat terjadi, Anda harus melakukannya terlebih dahulu &lt;b&gt;bertukar kunci publik&lt;/b&gt;.">But before any encrypted correspondence can happen, you first need to <b>exchange public keys</b>.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="sendkey">
       <div class="card">
-        <p>The simplest way to distribute your public key: attach it to a mail, via <b>OpenPGP &gt; Attach My Public Key</b>.</p>
-        <p>For trust, inform your friend in person if possible, and ask for a reply. When you receive keys, verify through another channel — telephone, text message, VoIP. Face-to-face and phone work best.</p>
+        <p data-id-html="Cara termudah untuk mendistribusikan kunci publik Anda: lampirkan ke email, melalui &lt;b&gt;OpenPGP &gt; Lampirkan Kunci Publik Saya&lt;/b&gt;.">The simplest way to distribute your public key: attach it to a mail, via <b>OpenPGP &gt; Attach My Public Key</b>.</p>
+        <p data-id-html="Untuk kepercayaan, beri tahu teman Anda secara langsung jika memungkinkan, dan mintalah balasan. Saat Anda menerima kunci, verifikasi melalui saluran lain — telepon, pesan teks, VoIP. Tatap muka dan telepon berfungsi paling baik.">For trust, inform your friend in person if possible, and ask for a reply. When you receive keys, verify through another channel — telephone, text message, VoIP. Face-to-face and phone work best.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="import">
       <div class="card">
-        <p>A received public key shows up as an attachment ending in <b>.asc</b> (a signature file ends in .asc.sig instead). The mail may carry a yellow bar: "Unverified signature" — the sender is not known yet.</p>
-        <p>Double-click the .asc file, click <b>Import</b>, and the key joins your keyring. Now you can send that friend encrypted messages.</p>
+        <p data-id-html="Kunci publik yang diterima muncul sebagai lampiran yang diakhiri dengan &lt;b&gt;.asc&lt;/b&gt; (file tanda tangan diakhiri dengan .asc.sig sebagai gantinya). Surat tersebut mungkin memiliki bilah kuning: &quot;Tanda tangan belum diverifikasi&quot; — pengirimnya belum diketahui.">A received public key shows up as an attachment ending in <b>.asc</b> (a signature file ends in .asc.sig instead). The mail may carry a yellow bar: "Unverified signature" — the sender is not known yet.</p>
+        <p data-id-html="Klik dua kali file .asc, klik &lt;b&gt;Impor&lt;/b&gt;, dan kuncinya bergabung dengan gantungan kunci Anda. Sekarang Anda dapat mengirim pesan terenkripsi ke teman itu.">Double-click the .asc file, click <b>Import</b>, and the key joins your keyring. Now you can send that friend encrypted messages.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="trust">
       <div class="card">
-        <p>Refresh the message: the signature is now recognized, and the bar turns green. But look closely — the signature is good, yet still <b>UNTRUSTED</b>.</p>
-        <p>Decide to trust it: Details &gt; <b>Sign Sender's Key</b>, choose "I will not answer" and "Local signature (cannot be exported)". That finishes accepting the key.</p>
+        <p data-id-html="Segarkan pesan: tanda tangan kini dikenali, dan bilah berubah menjadi hijau. Tapi perhatikan baik-baik — tanda tangannya masih bagus &lt;b&gt;TIDAK DIPERCAYA&lt;/b&gt;.">Refresh the message: the signature is now recognized, and the bar turns green. But look closely — the signature is good, yet still <b>UNTRUSTED</b>.</p>
+        <p data-id-html="Putuskan untuk memercayainya: Detail &gt; &lt;b&gt;Tanda Tangani Kunci Pengirim&lt;/b&gt;, pilih &quot;Saya tidak akan menjawab&quot; dan &quot;Tanda tangan lokal (tidak dapat diekspor)&quot;. Itu selesai menerima kuncinya.">Decide to trust it: Details &gt; <b>Sign Sender's Key</b>, choose "I will not answer" and "Local signature (cannot be exported)". That finishes accepting the key.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="server">
       <div class="card">
-        <p>Another way to distribute keys: put them on a <b>public key server</b>, where anyone can check whether your address has PGP support and download your key. Upload via Key Management &gt; Upload Public Keys to Keyserver.</p>
-        <p class="src">The chapter looks up the key of Philip Zimmermann, the creator of PGP — then signs it locally, as with any imported key.</p>
+        <p data-id-html="Cara lain untuk mendistribusikan kunci: letakkan di a &lt;b&gt;&lt;/b&gt;, di mana siapa pun dapat memeriksa apakah alamat Anda memiliki dukungan PGP dan mengunduh kunci Anda. Unggah melalui Manajemen Kunci &gt; Unggah Kunci Publik ke Server Kunci.">Another way to distribute keys: put them on a <b>public key server</b>, where anyone can check whether your address has PGP support and download your key. Upload via Key Management &gt; Upload Public Keys to Keyserver.</p>
+        <p class="src" data-id-html="Bab ini mencari kunci Philip Zimmermann, pencipta PGP — lalu menandatanganinya secara lokal, seperti halnya kunci yang diimpor.">The chapter looks up the key of Philip Zimmermann, the creator of PGP — then signs it locally, as with any imported key.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="sign">
       <div class="card">
-        <p><b>Signing</b> a mail proves to recipients that you are the actual sender. Those who have your public key can verify the message is authentic.</p>
-        <p>Before sending, enable OpenPGP &gt; Sign Message. A marked sign appears; click again to disable it.</p>
+        <p data-id-html="&lt;b&gt;Penandatanganan&lt;/b&gt; sebuah email membuktikan kepada penerima bahwa Anda adalah pengirim sebenarnya. Mereka yang memiliki kunci publik Anda dapat memverifikasi keaslian pesan tersebut."><b>Signing</b> a mail proves to recipients that you are the actual sender. Those who have your public key can verify the message is authentic.</p>
+        <p data-id-html="Sebelum mengirim, aktifkan OpenPGP &gt; Tanda Tangan Pesan. Sebuah tanda yang ditandai muncul; klik lagi untuk menonaktifkannya.">Before sending, enable OpenPGP &gt; Sign Message. A marked sign appears; click again to disable it.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="encrypt">
       <div class="card">
-        <p>To send an encrypted mail, you need the recipient's public key, received and accepted. Compose the mail, then enable OpenPGP &gt; <b>Encrypt Message</b>.</p>
-        <p>Remember: the <b>subject line is not encrypted</b> — only the message body and any attachments.</p>
+        <p data-id-html="Untuk mengirim email terenkripsi, Anda memerlukan kunci publik penerima, yang diterima dan diterima. Tulis email, lalu aktifkan OpenPGP &gt; &lt;b&gt;Enkripsi Pesan&lt;/b&gt;.">To send an encrypted mail, you need the recipient's public key, received and accepted. Compose the mail, then enable OpenPGP &gt; <b>Encrypt Message</b>.</p>
+        <p data-id-html="Ingat: itu &lt;b&gt;baris subjek tidak dienkripsi&lt;/b&gt; — hanya isi pesan dan lampiran apa pun.">Remember: the <b>subject line is not encrypted</b> — only the message body and any attachments.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="rules">
       <div class="card">
-        <p>You will often want every message to a certain colleague signed and encrypted — good practice, because you may forget to enable it manually.</p>
-        <p>Set a <b>per-recipient rule</b>: in the rule editor, add the address, set Signing and Encryption to "Always", and select your secret key.</p>
+        <p data-id-html="Anda sering kali ingin setiap pesan ke kolega tertentu ditandatangani dan dienkripsi — praktik yang baik, karena Anda mungkin lupa mengaktifkannya secara manual.">You will often want every message to a certain colleague signed and encrypted — good practice, because you may forget to enable it manually.</p>
+        <p data-id-html="Tetapkan a &lt;b&gt;&lt;/b&gt;: di editor aturan, tambahkan alamat, atur Penandatanganan dan Enkripsi ke &quot;Selalu&quot;, dan pilih kunci rahasia Anda.">Set a <b>per-recipient rule</b>: in the rule editor, add the address, set Signing and Encryption to "Always", and select your secret key.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="verify">
       <div class="card">
-        <p>Decryption is automatic and transparent, but check the <b>status bar</b> above the message. Green: a valid signature. Grey: encrypted but unsigned — it could be a forgery, since anyone can encrypt to your public key.</p>
-        <p>Yellow, on a signed mail from someone whose key you have, likely means someone is sending you forged mail. Even after a revocation, Thunderbird may still show green — read the bar, not just its colour.</p>
+        <p data-id-html="Dekripsi otomatis dan transparan, tetapi periksa &lt;b&gt;bilah status&lt;/b&gt; di atas pesan. Hijau: tanda tangan yang sah. Abu-abu: terenkripsi tetapi tidak ditandatangani — ini bisa saja palsu, karena siapa pun dapat mengenkripsi kunci publik Anda.">Decryption is automatic and transparent, but check the <b>status bar</b> above the message. Green: a valid signature. Grey: encrypted but unsigned — it could be a forgery, since anyone can encrypt to your public key.</p>
+        <p data-id-html="Kuning, pada email bertanda tangan dari seseorang yang kuncinya Anda miliki, kemungkinan besar berarti seseorang mengirimi Anda email palsu. Bahkan setelah pencabutan, Thunderbird mungkin masih menunjukkan warna hijau — baca bilahnya, bukan hanya warnanya.">Yellow, on a signed mail from someone whose key you have, likely means someone is sending you forged mail. Even after a revocation, Thunderbird may still show green — read the bar, not just its colour.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="revoke">
       <div class="card">
-        <p>Secret keys get stolen; hard disks crash. Then you must tell the world the old public key is worthless — or dangerous. That is what the <b>revocation certificate</b> is for: send the file to all your friends.</p>
-        <p>Without one, contact friends personally and convince them. If a key is stolen, assume the worst: past mail may be readable too. And always accept a revocation certificate a friend sends you.</p>
+        <p data-id-html="Kunci rahasia dicuri; hard disk rusak. Maka Anda harus memberi tahu dunia bahwa kunci publik lama tidak ada gunanya — atau berbahaya. Itulah yang &lt;b&gt;sertifikat pencabutan&lt;/b&gt; adalah untuk: mengirim file ke semua teman Anda.">Secret keys get stolen; hard disks crash. Then you must tell the world the old public key is worthless — or dangerous. That is what the <b>revocation certificate</b> is for: send the file to all your friends.</p>
+        <p data-id-html="Tanpanya, hubungi teman secara pribadi dan yakinkan mereka. Jika kunci dicuri, asumsikan kemungkinan terburuknya: email sebelumnya mungkin juga dapat dibaca. Dan selalu terima sertifikat pencabutan yang dikirimkan teman kepada Anda.">Without one, contact friends personally and convince them. If a key is stolen, assume the worst: past mail may be readable too. And always accept a revocation certificate a friend sends you.</p>
       </div>
     </section>
     <section class="step" id="step-14" data-key="backup">
       <div class="card">
-        <p>Prepare for the worst: <b>back up your keys</b>. Export the key pair — secret key included — to a file, and keep it somewhere safe, like a vault or a hidden USB stick.</p>
-        <p>With a backup safe elsewhere, you can delete the keys from a laptop in danger of confiscation, making your mail unreadable — and re-import them later.</p>
+        <p data-id-html="Bersiaplah untuk yang terburuk: &lt;b&gt;buat cadangan kunci Anda&lt;/b&gt;. Ekspor pasangan kunci — termasuk kunci rahasia — ke file, dan simpan di tempat yang aman, seperti brankas atau stik USB tersembunyi.">Prepare for the worst: <b>back up your keys</b>. Export the key pair — secret key included — to a file, and keep it somewhere safe, like a vault or a hidden USB stick.</p>
+        <p data-id-html="Dengan cadangan yang aman di tempat lain, Anda dapat menghapus kunci dari laptop yang berisiko disita, sehingga email Anda tidak dapat dibaca — dan mengimpornya kembali nanti.">With a backup safe elsewhere, you can delete the keys from a laptop in danger of confiscation, making your mail unreadable — and re-import them later.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 27 ("Daily PGP Usage") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch26/">← Chapter 26: Creating Your PGP Keys</a> · <a href="../ch28/">Chapter 28: Webmail and PGP →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 27 (&quot;Penggunaan PGP Harian&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 27 ("Daily PGP Usage") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch26/&quot;&gt;← Bab 26: Membuat Kunci PGP Anda&lt;/a&gt; · &lt;a href=&quot;../ch28/&quot;&gt;Bab 28: Webmail dan PGP →&lt;/a&gt;"><a href="../ch26/">← Chapter 26: Creating Your PGP Keys</a> · <a href="../ch28/">Chapter 28: Webmail and PGP →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

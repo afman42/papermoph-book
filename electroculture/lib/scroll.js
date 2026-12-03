@@ -138,8 +138,10 @@ const isRTL = str => {
   return rtl > 0 && 2 * rtl >= words.length;
 };
 const PLACE = { start: 'left', end: 'right' };
+/*pm-i18n*/ function __pmTr(s) { try { return (window.__pmLang === 'id' && window.__pmMap && window.__pmMap[s]) || s; } catch (e) { return s; } }
 function text(str, x, y, { size = 4, font = KEYF, weight = 500, fill = C.ink, align = 'left', base = 'alphabetic', a = 1, italic = false, spacing = 0 } = {}) {
   if (a <= 0) return;
+  str = __pmTr(str);
   const rtl = isRTL(str), dir0 = ctx.direction;
   ctx.globalAlpha = a; ctx.fillStyle = fill; ctx.textAlign = PLACE[align] || align; ctx.textBaseline = base;
   ctx.direction = rtl ? 'rtl' : 'ltr';
@@ -151,6 +153,7 @@ function text(str, x, y, { size = 4, font = KEYF, weight = 500, fill = C.ink, al
 // a label on a paper chip, kept inside the canvas: a label near the edge slides in rather than losing its words
 function chip(str, x, y, { size = 3.6, fill = C.ink, bg = C.paper, align = 'left', a = 1, font = KEYF, weight = 500 } = {}) {
   if (a <= 0) return;
+  str = __pmTr(str);
   const spacing = isRTL(str) ? 0 : .06;
   ctx.font = `${weight} ${fs(size)}px ${font}`;
   if ('letterSpacing' in ctx) ctx.letterSpacing = `${spacing * fs(size)}px`;

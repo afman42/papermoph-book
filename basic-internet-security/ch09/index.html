@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 9: Encrypting Passwords With A Password Manager</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 9: Mengenkripsi Kata Sandi Dengan Pengelola Kata Sandi">Basic Internet Security — Chapter 9: Encrypting Passwords With A Password Manager</title>
 <meta name="description" content="A Papermorph scroll story from chapter 9 of Basic Internet Security (FLOSS Manuals): one encrypted file, one master password — KeePassX, KeePass and Keychain in practice.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch08/">← Chapter 8</a> · <a href="../ch10/">Chapter 10 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 9 — Encrypting Passwords With A Password Manager</p>
-  <p class="dek">One encrypted file, one master password: every other password you own, locked behind a single key.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch08/" data-id-html="← Bab 8">← Chapter 8</a> · <a href="../ch10/" data-id-html="Bab 10 →">Chapter 10 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 9 — Mengenkripsi Kata Sandi Dengan Pengelola Kata Sandi">FLOSS Manuals · Chapter 9 — Encrypting Passwords With A Password Manager</p>
+  <p class="dek" data-id-html="Satu file terenkripsi, satu kata sandi utama: setiap kata sandi lain yang Anda miliki, terkunci di balik satu kunci.">One encrypted file, one master password: every other password you own, locked behind a single key.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" data-id-src="../audio-id/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,94 +26,96 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="master">
       <div class="card">
-        <p>To encrypt passwords the book uses KeePass on Windows, KeePassX on Ubuntu, and Keychain on Mac OS X. The principle is the same: one file, encrypted with a single very secure <b>master password</b>.</p>
-        <p>It is the ultimate key to all your other keys — so don't think lightly about creating it.</p>
+        <p data-id-html="Untuk mengenkripsi kata sandi buku ini menggunakan KeePass di Windows, KeePassX di Ubuntu, dan Keychain di Mac OS X. Prinsipnya sama: satu file, dienkripsi dengan satu file yang sangat aman. &lt;b&gt;kata sandi utama&lt;/b&gt;.">To encrypt passwords the book uses KeePass on Windows, KeePassX on Ubuntu, and Keychain on Mac OS X. The principle is the same: one file, encrypted with a single very secure <b>master password</b>.</p>
+        <p data-id-html="Ini adalah kunci utama untuk semua kunci Anda yang lain — jadi jangan berpikir enteng untuk membuatnya.">It is the ultimate key to all your other keys — so don't think lightly about creating it.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="loginlock">
       <div class="card">
-        <p>A password manager built into the operating system unlocks automatically after you log in. For that reason, <b>disable "Automatically Login"</b>.</p>
-        <p>Always require a login at start-up — and, even better, set the computer to lock the screen or log out after a set time.</p>
+        <p data-id-html="Pengelola kata sandi yang terpasang pada sistem operasi akan terbuka secara otomatis setelah Anda masuk. Oleh karena itu, &lt;b&gt;nonaktifkan &quot;Masuk Otomatis&quot;&lt;/b&gt;.">A password manager built into the operating system unlocks automatically after you log in. For that reason, <b>disable "Automatically Login"</b>.</p>
+        <p data-id-html="Selalu wajibkan login saat permulaan — dan, lebih baik lagi, atur komputer untuk mengunci layar atau keluar setelah waktu yang ditentukan.">Always require a login at start-up — and, even better, set the computer to lock the screen or log out after a set time.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="newdb">
       <div class="card">
-        <p>On Ubuntu, open KeePassX from Applications → Accessories. The first time, set up a <b>new database</b> to store your passwords: File → New Database.</p>
-        <p>The database is the encrypted file everything else will live in.</p>
+        <p data-id-html="Di Ubuntu, buka KeePassX dari Aplikasi → Aksesori. Pertama kali, siapkan a &lt;b&gt;basis data baru&lt;/b&gt; untuk menyimpan kata sandi Anda: File → Database Baru.">On Ubuntu, open KeePassX from Applications → Accessories. The first time, set up a <b>new database</b> to store your passwords: File → New Database.</p>
+        <p data-id-html="Basis data adalah file terenkripsi yang akan menampung semua hal lainnya.">The database is the encrypted file everything else will live in.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="setmaster">
       <div class="card">
-        <p>You are asked to set a <b>master key</b>. Choose a strong password, press OK, then enter it again to confirm.</p>
-        <p>If the two entries match, a new, empty KeePassX database is ready to use.</p>
+        <p data-id-html="Anda diminta untuk mengatur a &lt;b&gt;kunci utama&lt;/b&gt;. Pilih kata sandi yang kuat, tekan OK, lalu masukkan lagi untuk konfirmasi.">You are asked to set a <b>master key</b>. Choose a strong password, press OK, then enter it again to confirm.</p>
+        <p data-id-html="Jika kedua entri cocok, database KeePassX yang baru dan kosong siap digunakan.">If the two entries match, a new, empty KeePassX database is ready to use.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="categories">
       <div class="card">
-        <p>The database starts with two default <b>categories</b>, "Internet" and "Email". Store passwords under them, delete categories, add sub-groups, or create new ones.</p>
-        <p>Organisation is yours; the encryption underneath stays the same.</p>
+        <p data-id-html="Basis data dimulai dengan dua default &lt;b&gt;kategori&lt;/b&gt;, &quot;Internet&quot; dan &quot;Email&quot;. Simpan kata sandi di bawahnya, hapus kategori, tambahkan subgrup, atau buat yang baru.">The database starts with two default <b>categories</b>, "Internet" and "Email". Store passwords under them, delete categories, add sub-groups, or create new ones.</p>
+        <p data-id-html="Organisasi adalah milik Anda; enkripsi di bawahnya tetap sama.">Organisation is yours; the encryption underneath stays the same.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="entry">
       <div class="card">
-        <p>To add a password, right-click a category — say Email — and choose <b>"Add New Entry..."</b>. Fill in the title and the password fields; all else is optional.</p>
-        <p>Give each entry enough detail that you can tell exactly which account it belongs to.</p>
+        <p data-id-html="Untuk menambahkan kata sandi, klik kanan kategori — ucapkan Email — dan pilih &lt;b&gt;&quot;Tambahkan Entri Baru...&quot;&lt;/b&gt;. Isi kolom judul dan kata sandi; yang lainnya adalah opsional.">To add a password, right-click a category — say Email — and choose <b>"Add New Entry..."</b>. Fill in the title and the password fields; all else is optional.</p>
+        <p data-id-html="Berikan detail yang cukup pada setiap entri sehingga Anda dapat mengetahui dengan tepat akun mana yang dimilikinya.">Give each entry enough detail that you can tell exactly which account it belongs to.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="strength">
       <div class="card">
-        <p>KeePassX gives some indication whether a password is <b>strong or weak</b>.</p>
-        <p>Try to make passwords stronger — the chapter on keeping passwords safe explains how.</p>
+        <p data-id-html="KeePassX memberikan beberapa indikasi apakah ada kata sandi &lt;b&gt;kuat atau lemah&lt;/b&gt;.">KeePassX gives some indication whether a password is <b>strong or weak</b>.</p>
+        <p data-id-html="Cobalah untuk membuat kata sandi lebih kuat — bab tentang menjaga keamanan kata sandi menjelaskan caranya.">Try to make passwords stronger — the chapter on keeping passwords safe explains how.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="reveal">
       <div class="card">
-        <p>To see a stored password, double-click its entry. Click the <b>eye icon</b> beside the password field and the stars turn into plain text.</p>
-        <p>Reading is deliberate: one entry at a time, only while the database is unlocked.</p>
+        <p data-id-html="Untuk melihat kata sandi yang disimpan, klik dua kali entri kata sandi tersebut. Klik &lt;b&gt;ikon mata&lt;/b&gt; di samping bidang kata sandi dan bintang-bintang berubah menjadi teks biasa.">To see a stored password, double-click its entry. Click the <b>eye icon</b> beside the password field and the stars turn into plain text.</p>
+        <p data-id-html="Membaca dilakukan dengan sengaja: satu entri pada satu waktu, hanya ketika database tidak terkunci.">Reading is deliberate: one entry at a time, only while the database is unlocked.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="save">
       <div class="card">
-        <p>One last thing before you celebrate: when you close KeePassX (File → Quit), it asks whether to <b>save</b> your changes. Press Yes.</p>
-        <p>The first time, you choose where the database file is stored; afterwards it saves to the same file.</p>
+        <p data-id-html="Satu hal terakhir sebelum Anda merayakannya: ketika Anda menutup KeePassX (File → Quit), ia menanyakan apakah Anda perlu menutupnya &lt;b&gt;menyimpan&lt;/b&gt; perubahan Anda. Tekan Ya.">One last thing before you celebrate: when you close KeePassX (File → Quit), it asks whether to <b>save</b> your changes. Press Yes.</p>
+        <p data-id-html="Pertama kali, Anda memilih di mana file database disimpan; setelah itu disimpan ke file yang sama.">The first time, you choose where the database file is stored; afterwards it saves to the same file.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="reopen">
       <div class="card">
-        <p>Opening KeePassX again asks for the <b>master key</b>; type it in and all your entries are there.</p>
-        <p class="src">Don't leave it open permanently — anyone who can access your computer could read your passwords. Open it when you need it, then close it again.</p>
+        <p data-id-html="Membuka KeePassX lagi meminta &lt;b&gt;kunci utama&lt;/b&gt;; ketikkan dan semua entri Anda ada di sana.">Opening KeePassX again asks for the <b>master key</b>; type it in and all your entries are there.</p>
+        <p class="src" data-id-html="Jangan biarkan terbuka secara permanen — siapa pun yang dapat mengakses komputer Anda dapat membaca kata sandi Anda. Buka saat Anda membutuhkannya, lalu tutup kembali.">Don't leave it open permanently — anyone who can access your computer could read your passwords. Open it when you need it, then close it again.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="windows">
       <div class="card">
-        <p>On <b>Windows</b>, KeePass works the same way: File → New, name the database file (the example: <b>my_password_database</b>), set the master password, and click through the configuration screen unchanged.</p>
-        <p>Then select a category such as Internet, click the add-entry icon, describe the password, enter it, and press OK.</p>
+        <p data-id-html="Pada &lt;b&gt;jendela&lt;/b&gt;, KeePass bekerja dengan cara yang sama: File → Baru, beri nama file database (contoh: &lt;b&gt;basis data_kata sandi saya&lt;/b&gt;), atur kata sandi utama, dan klik melalui layar konfigurasi tanpa perubahan.">On <b>Windows</b>, KeePass works the same way: File → New, name the database file (the example: <b>my_password_database</b>), set the master password, and click through the configuration screen unchanged.</p>
+        <p data-id-html="Kemudian pilih kategori seperti Internet, klik ikon tambah entri, jelaskan kata sandinya, masukkan, dan tekan OK.">Then select a category such as Internet, click the add-entry icon, describe the password, enter it, and press OK.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="keychainmac">
       <div class="card">
-        <p>Mac OS X comes with <b>Keychain</b> pre-installed and tightly integrated. Pop-ups in almost any application ask: "do you want to store this password in your keychain?"</p>
-        <p>The data sits in an encrypted file that unlocks when you log in, so mail, Wi-Fi and chat work without re-typing passwords. Keychain itself lives in the Utilities folder, inside Applications.</p>
+        <p data-id-html="Mac OS X hadir dengan &lt;b&gt;Gantungan kunci&lt;/b&gt; pre-installed and tightly integrated. Pop-up di hampir semua aplikasi menanyakan: &quot;apakah Anda ingin menyimpan kata sandi ini di gantungan kunci Anda?&quot;">Mac OS X comes with <b>Keychain</b> pre-installed and tightly integrated. Pop-ups in almost any application ask: "do you want to store this password in your keychain?"</p>
+        <p data-id-html="Data disimpan dalam file terenkripsi yang terbuka saat Anda masuk, sehingga email, Wi-Fi, dan obrolan berfungsi tanpa mengetik ulang kata sandi. Gantungan kunci itu sendiri ada di folder Utilitas, di dalam Aplikasi.">The data sits in an encrypted file that unlocks when you log in, so mail, Wi-Fi and chat work without re-typing passwords. Keychain itself lives in the Utilities folder, inside Applications.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="notes">
       <div class="card">
-        <p>Double-click any Keychain item and tick <b>"Show password:"</b> to reveal it — after the system asks for your master or login password.</p>
-        <p>Keychain can also store secure notes for sensitive text: File → New Secure Note Item. That's it.</p>
+        <p data-id-html="Klik dua kali item Gantungan Kunci mana pun dan centang &lt;b&gt;&quot;Tampilkan kata sandi:&quot;&lt;/b&gt; untuk mengungkapkannya — setelah sistem meminta kata sandi utama atau login Anda.">Double-click any Keychain item and tick <b>"Show password:"</b> to reveal it — after the system asks for your master or login password.</p>
+        <p data-id-html="Gantungan kunci juga dapat menyimpan catatan aman untuk teks sensitif: File → Item Catatan Aman Baru. Itu saja.">Keychain can also store secure notes for sensitive text: File → New Secure Note Item. That's it.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 9 ("Encrypting Passwords With A Password Manager") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch08/">← Chapter 8: Installing Keepass</a> · <a href="../ch10/">Chapter 10: Introduction To Safe Browsing →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 9 (&quot;Mengenkripsi Kata Sandi Dengan Pengelola Kata Sandi&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 9 ("Encrypting Passwords With A Password Manager") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch08/&quot;&gt;← Bab 8: Memasang Keepass&lt;/a&gt; · &lt;a href=&quot;../ch10/&quot;&gt;Bab 10: Pengantar Penjelajahan Aman →&lt;/a&gt;"><a href="../ch08/">← Chapter 8: Installing Keepass</a> · <a href="../ch10/">Chapter 10: Introduction To Safe Browsing →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

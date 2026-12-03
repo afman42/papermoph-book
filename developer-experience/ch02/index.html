@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Developer Experience — Introduction</title>
+<title data-id-html="Pengalaman Pengembang — Pendahuluan">Developer Experience — Introduction</title>
 <meta name="description" content="A Papermorph scroll story from chapter 1 of Developer Experience by Addy Osmani: developers are users too, and DX shapes the customer experience they build.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../">← Preface</a> · <a href="../ch03/">Chapter 2 →</a></nav>
-  <h1>Developer Experience</h1>
-  <p class="kicker">Addy Osmani · Introduction</p>
-  <p class="dek">Developers are users too — and the experience they have with our tools shapes the experience their customers get.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch02-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../" data-id-html="← Kata Pengantar">← Preface</a> · <a href="../ch03/" data-id-html="Bab 2 →">Chapter 2 →</a></nav>
+  <h1 data-id-html="Pengalaman Pengembang">Developer Experience</h1>
+  <p class="kicker" data-id-html="Addy Osmani · Pendahuluan">Addy Osmani · Introduction</p>
+  <p class="dek" data-id-html="Pengembang juga merupakan pengguna — dan pengalaman yang mereka miliki dengan alat kami membentuk pengalaman yang didapat pelanggan mereka.">Developers are users too — and the experience they have with our tools shapes the experience their customers get.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch02-narration.mp3" data-id-src="../audio-id/ch02-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="customers">
       <div class="card">
-        <p>As developers, we spend a lot of time creating user experiences that provide value to our customers — experiences so good that people want to keep using them.</p>
-        <p>Like customers, developers also appreciate when the products they work with are <b>reliable and easy to use</b>.</p>
+        <p data-id-html="Sebagai pengembang, kami menghabiskan banyak waktu untuk menciptakan pengalaman pengguna yang memberikan nilai bagi pelanggan kami — pengalaman yang sangat baik sehingga orang ingin terus menggunakannya.">As developers, we spend a lot of time creating user experiences that provide value to our customers — experiences so good that people want to keep using them.</p>
+        <p data-id-html="Seperti halnya pelanggan, pengembang juga menghargai produk yang mereka kerjakan &lt;b&gt;dapat diandalkan dan mudah digunakan&lt;/b&gt;.">Like customers, developers also appreciate when the products they work with are <b>reliable and easy to use</b>.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="path">
       <div class="card">
-        <p>In an age of APIs, developer tools, and developer platforms, you want to make it easy for developers to find the <b>right path to success</b>.</p>
-        <p>Developer experience can impact customer experience: it is an early chance to set developers — and their customers — up for success.</p>
+        <p data-id-html="Di era API, alat pengembang, dan platform pengembang, Anda ingin memudahkan pengembang untuk menemukannya &lt;b&gt;jalan yang benar menuju kesuksesan&lt;/b&gt;.">In an age of APIs, developer tools, and developer platforms, you want to make it easy for developers to find the <b>right path to success</b>.</p>
+        <p data-id-html="Pengalaman pengembang dapat memengaruhi pengalaman pelanggan: ini adalah peluang awal untuk menyiapkan pengembang — dan pelanggan mereka — menuju kesuksesan.">Developer experience can impact customer experience: it is an early chance to set developers — and their customers — up for success.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="keep">
       <div class="card">
-        <p>We want DX to be good enough that developers <b>keep using our tools</b>, building on our services, and relying on us to power their stack.</p>
-        <p>UX often centers on one user task — sign-in, add-to-cart, search. With DX, it is a little different: it spans the whole working day.</p>
+        <p data-id-html="Kami ingin DX menjadi pengembang yang cukup baik &lt;b&gt;tetap gunakan alat kami&lt;/b&gt;, mengembangkan layanan kami, dan mengandalkan kami untuk mendukung layanan mereka.">We want DX to be good enough that developers <b>keep using our tools</b>, building on our services, and relying on us to power their stack.</p>
+        <p data-id-html="UX sering kali berpusat pada satu tugas pengguna — masuk, menambahkan ke troli, mencari. Dengan DX, ini sedikit berbeda: ini mencakup seluruh hari kerja.">UX often centers on one user task — sign-in, add-to-cart, search. With DX, it is a little different: it spans the whole working day.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="evaluate">
       <div class="card">
-        <p>Given several similar tools, developers evaluate them on many parameters: API usability, documentation quality, development speed, production readiness, architecture, ecosystem maturity — and how easy debugging is when things go wrong.</p>
-        <p class="src">Every one of those parameters is a place where DX can win or lose a developer.</p>
+        <p data-id-html="Dengan adanya beberapa alat serupa, pengembang mengevaluasinya berdasarkan banyak parameter: kegunaan API, kualitas dokumentasi, kecepatan pengembangan, kesiapan produksi, arsitektur, kematangan ekosistem — dan seberapa mudah proses debug ketika terjadi kesalahan.">Given several similar tools, developers evaluate them on many parameters: API usability, documentation quality, development speed, production readiness, architecture, ecosystem maturity — and how easy debugging is when things go wrong.</p>
+        <p class="src" data-id-html="Setiap parameter tersebut adalah tempat di mana DX bisa menang atau kalah seorang pengembang.">Every one of those parameters is a place where DX can win or lose a developer.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="google">
       <div class="card">
-        <p>At Google, DX design for developer tools, APIs, and services — closest through the work on the Web and Chrome — taught a clear lesson.</p>
-        <p>Through DX we must think not only about how products help developers solve customer problems, but also how they help developers solve their <b>development problems</b>.</p>
+        <p data-id-html="Di Google, desain DX untuk alat pengembang, API, dan layanan — yang paling dekat dengan pekerjaan di Web dan Chrome — memberikan pelajaran yang jelas.">At Google, DX design for developer tools, APIs, and services — closest through the work on the Web and Chrome — taught a clear lesson.</p>
+        <p data-id-html="Melalui DX kita harus memikirkan tidak hanya bagaimana produk membantu pengembang memecahkan masalah pelanggan, namun juga bagaimana mereka membantu pengembang memecahkan masalah mereka &lt;b&gt;masalah pembangunan&lt;/b&gt;.">Through DX we must think not only about how products help developers solve customer problems, but also how they help developers solve their <b>development problems</b>.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="evolving">
       <div class="card">
-        <p>DX is a fascinating field that is still evolving. Similar to UX, there often is not a one-size-fits-all set of ideas that applies to every situation.</p>
-        <p>This book shares a few ideas on how to think about DX, its relationship to UX, and developer productivity.</p>
+        <p data-id-html="DX adalah bidang menarik yang masih terus berkembang. Mirip dengan UX, seringkali tidak ada satu ide yang bisa diterapkan untuk semua situasi.">DX is a fascinating field that is still evolving. Similar to UX, there often is not a one-size-fits-all set of ideas that applies to every situation.</p>
+        <p data-id-html="Buku ini membagikan beberapa ide tentang cara berpikir tentang DX, hubungannya dengan UX, dan produktivitas pengembang.">This book shares a few ideas on how to think about DX, its relationship to UX, and developer productivity.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="definition">
       <div class="card">
-        <p>So, what exactly is DX? <b>Developer Experience is all about how easily and effectively developers can get things done.</b></p>
-        <p>It is the experience developers have when using tools and services to analyze, build, test, integrate, deploy, and maintain software.</p>
+        <p data-id-html="Jadi, apa sebenarnya DX itu? &lt;b&gt;Pengalaman Pengembang adalah tentang seberapa mudah dan efektif pengembang menyelesaikan sesuatu.&lt;/b&gt;">So, what exactly is DX? <b>Developer Experience is all about how easily and effectively developers can get things done.</b></p>
+        <p data-id-html="Ini adalah pengalaman yang dimiliki pengembang ketika menggunakan alat dan layanan untuk menganalisis, membangun, menguji, mengintegrasikan, menyebarkan, dan memelihara perangkat lunak.">It is the experience developers have when using tools and services to analyze, build, test, integrate, deploy, and maintain software.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="aggregate">
       <div class="card">
-        <p>Developers use different tools, interact with people, and join many engineering processes every day. Each leaves an impression of the work environment.</p>
-        <p>DX is the <b>aggregate</b> of how developers perceive that environment — and how they are affected by it in turn.</p>
+        <p data-id-html="Pengembang menggunakan alat yang berbeda, berinteraksi dengan orang-orang, dan mengikuti banyak proses rekayasa setiap hari. Masing-masing meninggalkan kesan terhadap lingkungan kerja.">Developers use different tools, interact with people, and join many engineering processes every day. Each leaves an impression of the work environment.</p>
+        <p data-id-html="DX adalah &lt;b&gt;agregat&lt;/b&gt; tentang bagaimana pengembang memandang lingkungan tersebut — dan bagaimana mereka terpengaruh oleh lingkungan tersebut.">DX is the <b>aggregate</b> of how developers perceive that environment — and how they are affected by it in turn.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="outcomes">
       <div class="card">
-        <p>Good DX is reflected in clearer thinking, greater productivity, and enhanced efficiency among developers.</p>
-        <p>It boosts the speed at which developers can work, and aligns closely with business objectives.</p>
+        <p data-id-html="DX yang baik tercermin dalam pemikiran yang lebih jernih, produktivitas yang lebih besar, dan peningkatan efisiensi di antara para pengembang.">Good DX is reflected in clearer thinking, greater productivity, and enhanced efficiency among developers.</p>
+        <p data-id-html="Hal ini meningkatkan kecepatan pengembang dalam bekerja, dan selaras dengan tujuan bisnis.">It boosts the speed at which developers can work, and aligns closely with business objectives.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="principles">
       <div class="card">
-        <p>A compact set of principles for building for developers: don't underfit, don't overfit. Make errors your priority. Embrace the fundamentals.</p>
-        <p class="src">Make it for everyone. Make it timeless. Make it fast. Market it. — Guillermo Rauch, CEO of Vercel</p>
+        <p data-id-html="Serangkaian prinsip pembangunan yang ringkas bagi pengembang: jangan terlalu meremehkan, jangan berlebihan. Jadikan kesalahan sebagai prioritas Anda. Rangkullah hal-hal mendasar.">A compact set of principles for building for developers: don't underfit, don't overfit. Make errors your priority. Embrace the fundamentals.</p>
+        <p class="src" data-id-html="Buatlah untuk semua orang. Jadikan itu abadi. Lakukan dengan cepat. Pasarkan itu. — Guillermo Rauch, CEO Vercel">Make it for everyone. Make it timeless. Make it fast. Market it. — Guillermo Rauch, CEO of Vercel</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="glossary">
       <div class="card">
-        <p>Finally, a shared vocabulary: <b>UX</b> is the overall experience of using a product; <b>DX</b> is UX for users who are developers.</p>
-        <p class="src">Plus developer satisfaction, developer productivity, developer success — anticipating challenges before they bite — and developer journeys, the sequence of steps to accomplish something.</p>
+        <p data-id-html="Terakhir, kosakata bersama: &lt;b&gt;UX&lt;/b&gt; adalah keseluruhan pengalaman menggunakan suatu produk; &lt;b&gt;DX&lt;/b&gt; adalah UX untuk pengguna yang merupakan pengembang.">Finally, a shared vocabulary: <b>UX</b> is the overall experience of using a product; <b>DX</b> is UX for users who are developers.</p>
+        <p class="src" data-id-html="Ditambah kepuasan pengembang, produktivitas pengembang, kesuksesan pengembang — mengantisipasi tantangan sebelum tantangan itu terjadi — dan perjalanan pengembang, rangkaian langkah untuk mencapai sesuatu.">Plus developer satisfaction, developer productivity, developer success — anticipating challenges before they bite — and developer journeys, the sequence of steps to accomplish something.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 1 ("Introduction") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../">← Preface</a> · <a href="../ch03/">Chapter 2: Why do we need DX? →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 1 (&quot;Pendahuluan&quot;) dari &lt;i&gt;Pengalaman Pengembang&lt;/i&gt; oleh Addy Osmani, dari salinan EPUB milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku.">Text: condensed and re-worded from chapter 1 ("Introduction") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../&quot;&gt;← Kata Pengantar&lt;/a&gt; · &lt;a href=&quot;../ch03/&quot;&gt;Bab 2: Mengapa kita membutuhkan DX? →&lt;/a&gt;"><a href="../">← Preface</a> · <a href="../ch03/">Chapter 2: Why do we need DX? →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

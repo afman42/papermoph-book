@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 36: VPN on Ubuntu</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 36: VPN di Ubuntu">Basic Internet Security — Chapter 36: VPN on Ubuntu</title>
 <meta name="description" content="A Papermorph scroll story from chapter 36 of Basic Internet Security (FLOSS Manuals): preparing Ubuntu's NetworkManager, then configuring a PPTP and an OpenVPN connection step by step.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch35/">← Chapter 35</a> · <a href="../ch37/">Chapter 37 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 36 — VPN on Ubuntu</p>
-  <p class="dek">Ubuntu's own NetworkManager can run the tunnel — once its VPN extensions are installed.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch36-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch35/" data-id-html="← Bab 35">← Chapter 35</a> · <a href="../ch37/" data-id-html="Bab 37 →">Chapter 37 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 36 — VPN di Ubuntu">FLOSS Manuals · Chapter 36 — VPN on Ubuntu</p>
+  <p class="dek" data-id-html="NetworkManager milik Ubuntu dapat menjalankan terowongan — setelah ekstensi VPN-nya dipasang.">Ubuntu's own NetworkManager can run the tunnel — once its VPN extensions are installed.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch36-narration.mp3" data-id-src="../audio-id/ch36-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,94 +26,96 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="networkmanager">
       <div class="card">
-        <p>On Ubuntu, you connect to a VPN with the built-in <b>NetworkManager</b> — the same utility you use for wireless or wired networks, normally in the upper right corner next to the clock.</p>
-        <p>It can set up <b>OpenVPN</b> and <b>PPTP</b>. At the time of writing, no L2TP interface is available in Ubuntu; doing it manually goes beyond this document's scope.</p>
+        <p data-id-html="Di Ubuntu, Anda terhubung ke VPN dengan built-in &lt;b&gt;Manajer Jaringan&lt;/b&gt; — utilitas yang sama yang Anda gunakan untuk jaringan nirkabel atau kabel, biasanya di sudut kanan atas di sebelah jam.">On Ubuntu, you connect to a VPN with the built-in <b>NetworkManager</b> — the same utility you use for wireless or wired networks, normally in the upper right corner next to the clock.</p>
+        <p data-id-html="Itu bisa diatur &lt;b&gt;OpenVPN&lt;/b&gt; Dan &lt;b&gt;PPTP&lt;/b&gt;. Pada saat penulisan, tidak ada antarmuka L2TP yang tersedia di Ubuntu; melakukannya secara manual melampaui cakupan dokumen ini.">It can set up <b>OpenVPN</b> and <b>PPTP</b>. At the time of writing, no L2TP interface is available in Ubuntu; doing it manually goes beyond this document's scope.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="plugins">
       <div class="card">
-        <p>First, install the extensions. Open the <b>Ubuntu Software Center</b> and search for network-manager-openvpn-gnome and network-manager-pptp-gnome.</p>
-        <p class="src">Type the full names: the packages are classified as "technical" and do not pop up earlier. Install one or both, and authenticate if asked.</p>
+        <p data-id-html="Pertama, instal ekstensinya. Buka &lt;b&gt;Pusat Perangkat Lunak Ubuntu&lt;/b&gt; dan cari network-manager-openvpn-gnome dan network-manager-pptp-gnome.">First, install the extensions. Open the <b>Ubuntu Software Center</b> and search for network-manager-openvpn-gnome and network-manager-pptp-gnome.</p>
+        <p class="src" data-id-html="Ketik nama lengkap: paket diklasifikasikan sebagai &quot;teknis&quot; dan tidak muncul sebelumnya. Instal salah satu atau keduanya, dan autentikasi jika diminta.">Type the full names: the packages are classified as "technical" and do not pop up earlier. Install one or both, and authenticate if asked.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="check">
       <div class="card">
-        <p>To check the install: click NetworkManager, select <b>VPN Connections → Configure VPN</b>, then click <b>Add</b> under the VPN tab.</p>
-        <p>If a popup asks for the type of VPN and offers OpenVPN or PPTP, the extension is installed correctly. No account yet? Cancel and get one first.</p>
+        <p data-id-html="Untuk memeriksa instalasi: klik NetworkManager, pilih &lt;b&gt;Koneksi VPN → Konfigurasikan VPN&lt;/b&gt;, lalu klik &lt;b&gt;Menambahkan&lt;/b&gt; di bawah tab VPN.">To check the install: click NetworkManager, select <b>VPN Connections → Configure VPN</b>, then click <b>Add</b> under the VPN tab.</p>
+        <p data-id-html="Jika muncul popup yang menanyakan jenis VPN dan menawarkan OpenVPN atau PPTP, berarti ekstensi sudah terpasang dengan benar. Belum punya akun? Batalkan dan dapatkan yang pertama.">If a popup asks for the type of VPN and offers OpenVPN or PPTP, the extension is installed correctly. No account yet? Cancel and get one first.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="pptpcreds">
       <div class="card">
-        <p>For PPTP, have your provider's credentials ready: a <b>username</b>, a <b>password</b>, and the <b>VPN server</b> — for example tunnel.greenhost.nl.</p>
-        <p>And remember the earlier chapter: test your connection before and after setup, so you can validate that it really works.</p>
+        <p data-id-html="Untuk PPTP, siapkan kredensial penyedia Anda: a &lt;b&gt;nama belakang&lt;/b&gt;, A &lt;b&gt;kata sandi&lt;/b&gt;, dan itu &lt;b&gt;server VPN&lt;/b&gt; — misalnya terowongan.greenhost.nl.">For PPTP, have your provider's credentials ready: a <b>username</b>, a <b>password</b>, and the <b>VPN server</b> — for example tunnel.greenhost.nl.</p>
+        <p data-id-html="Dan ingat bab sebelumnya: uji koneksi Anda sebelum dan sesudah pengaturan, sehingga Anda dapat memvalidasi bahwa koneksi tersebut benar-benar berfungsi.">And remember the earlier chapter: test your connection before and after setup, so you can validate that it really works.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="pptpadd">
       <div class="card">
-        <p>Setting up PPTP is very simple: open Configure VPN from NetworkManager and choose <b>Add</b>.</p>
-        <p>From the available options, choose <b>Point-to-Point Tunneling Protocol (PPTP)</b>, then Create.</p>
+        <p data-id-html="Menyiapkan PPTP sangat sederhana: buka Konfigurasi VPN dari NetworkManager dan pilih &lt;b&gt;Menambahkan&lt;/b&gt;.">Setting up PPTP is very simple: open Configure VPN from NetworkManager and choose <b>Add</b>.</p>
+        <p data-id-html="Dari opsi yang tersedia, pilih &lt;b&gt;Protokol Tunneling Titik-ke-Titik (PPTP)&lt;/b&gt;, lalu Buat.">From the available options, choose <b>Point-to-Point Tunneling Protocol (PPTP)</b>, then Create.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="pptpfill">
       <div class="card">
-        <p>Fill out the required information: a connection name, the gateway (the provider's server address), the user name and the password.</p>
-        <p>Pay special attention to <b>Connect Automatically</b> — recommended with an unlimited data plan. Then choose <b>Advanced…</b> to enable encryption.</p>
+        <p data-id-html="Isi informasi yang diperlukan: nama koneksi, gateway (alamat server penyedia), nama pengguna dan kata sandi.">Fill out the required information: a connection name, the gateway (the provider's server address), the user name and the password.</p>
+        <p data-id-html="Berikan perhatian khusus pada &lt;b&gt;Terhubung Secara Otomatis&lt;/b&gt; — direkomendasikan dengan paket data tak terbatas. Lalu pilih &lt;b&gt;Canggih…&lt;/b&gt; untuk mengaktifkan enkripsi.">Pay special attention to <b>Connect Automatically</b> — recommended with an unlimited data plan. Then choose <b>Advanced…</b> to enable encryption.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="mppe">
       <div class="card">
-        <p>In the advanced options, enable <b>Use Point-to-Point encryption (MPPE)</b>. A warning that some authentication methods are not possible with MPPE is expected behaviour.</p>
-        <p>Confirm with OK, then Apply. Back in the overview, your new connection — "VPN to Greenhost" in the example — is ready.</p>
+        <p data-id-html="Di opsi lanjutan, aktifkan &lt;b&gt;Gunakan enkripsi Point-to-Point (MPPE)&lt;/b&gt;. Peringatan bahwa beberapa metode otentikasi tidak dimungkinkan dengan MPPE adalah perilaku yang diharapkan.">In the advanced options, enable <b>Use Point-to-Point encryption (MPPE)</b>. A warning that some authentication methods are not possible with MPPE is expected behaviour.</p>
+        <p data-id-html="Konfirmasikan dengan OK, lalu Terapkan. Kembali ke gambaran umum, koneksi baru Anda — &quot;VPN ke Greenhost&quot; dalam contoh — sudah siap.">Confirm with OK, then Apply. Back in the overview, your new connection — "VPN to Greenhost" in the example — is ready.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="pptpconnect">
       <div class="card">
-        <p>Activate the VPN: open the NetworkManager menu, go to <b>VPN Connections</b>, and click your new connection.</p>
-        <p>If everything went fine, a small <b>lock icon</b> appears next to the WiFi signal.</p>
+        <p data-id-html="Aktifkan VPN: buka menu NetworkManager, buka &lt;b&gt;Koneksi VPN&lt;/b&gt;, dan klik koneksi baru Anda.">Activate the VPN: open the NetworkManager menu, go to <b>VPN Connections</b>, and click your new connection.</p>
+        <p data-id-html="Jika semuanya berjalan baik, kecil &lt;b&gt;ikon kunci&lt;/b&gt; muncul di sebelah sinyal WiFi.">If everything went fine, a small <b>lock icon</b> appears next to the WiFi signal.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="openvpnfiles">
       <div class="card">
-        <p>For OpenVPN, the provider sends configuration files, usually in a zip: an <b>.ovpn</b> file, <b>ca.crt</b>, your personal <b>user.crt</b>, and <b>user.key</b>.</p>
-        <p class="src">user.key holds your private key and must be protected well: losing this file makes your connection insecure.</p>
+        <p data-id-html="Untuk OpenVPN, penyedia mengirimkan file konfigurasi, biasanya dalam bentuk zip: an &lt;b&gt;.ovpn&lt;/b&gt; mengajukan, &lt;b&gt;ca.crt&lt;/b&gt;, pribadi Anda &lt;b&gt;pengguna.crt&lt;/b&gt;, Dan &lt;b&gt;pengguna.kunci&lt;/b&gt;.">For OpenVPN, the provider sends configuration files, usually in a zip: an <b>.ovpn</b> file, <b>ca.crt</b>, your personal <b>user.crt</b>, and <b>user.key</b>.</p>
+        <p class="src" data-id-html="user.key menyimpan kunci pribadi Anda dan harus dilindungi dengan baik: kehilangan file ini membuat koneksi Anda tidak aman.">user.key holds your private key and must be protected well: losing this file makes your connection insecure.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="unzip">
       <div class="card">
-        <p><b>Unzip</b> the download into a folder on your hard drive — for example /home/[yourusername]/.vpn. You should now have four files.</p>
-        <p>The .ovpn file is the configuration you will import into NetworkManager.</p>
+        <p data-id-html="&lt;b&gt;Buka zip&lt;/b&gt; unduhan ke dalam folder di hard drive Anda — misalnya /home/[nama pengguna Anda]/.vpn. Anda sekarang seharusnya memiliki empat file."><b>Unzip</b> the download into a folder on your hard drive — for example /home/[yourusername]/.vpn. You should now have four files.</p>
+        <p data-id-html="File .ovpn adalah konfigurasi yang akan Anda impor ke NetworkManager.">The .ovpn file is the configuration you will import into NetworkManager.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="import">
       <div class="card">
-        <p>Open NetworkManager, go to <b>VPN Connections → Configure VPN</b>, and under the VPN tab click <b>Import</b>. Locate the .ovpn file and click Open.</p>
-        <p>Leave everything as it is and click Apply. Congratulations — your VPN connection is ready and listed under the VPN tab.</p>
+        <p data-id-html="Buka NetworkManager, buka &lt;b&gt;Koneksi VPN → Konfigurasikan VPN&lt;/b&gt;, dan di bawah tab VPN klik &lt;b&gt;Impor&lt;/b&gt;. Temukan file .ovpn dan klik Buka.">Open NetworkManager, go to <b>VPN Connections → Configure VPN</b>, and under the VPN tab click <b>Import</b>. Locate the .ovpn file and click Open.</p>
+        <p data-id-html="Biarkan semuanya apa adanya dan klik Terapkan. Selamat — koneksi VPN Anda sudah siap dan terdaftar di tab VPN.">Leave everything as it is and click Apply. Congratulations — your VPN connection is ready and listed under the VPN tab.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="use">
       <div class="card">
-        <p>To use it: select your new connection from <b>VPN Connections</b> and wait for it to be established. A small padlock appears next to the NetworkManager icon.</p>
-        <p>Move your cursor over the icon to confirm the VPN is active — then test your connection with the method from the earlier chapter.</p>
+        <p data-id-html="Untuk menggunakannya: pilih koneksi baru Anda dari &lt;b&gt;Koneksi VPN&lt;/b&gt; dan menunggu sampai hal itu ditetapkan. Gembok kecil muncul di sebelah ikon NetworkManager.">To use it: select your new connection from <b>VPN Connections</b> and wait for it to be established. A small padlock appears next to the NetworkManager icon.</p>
+        <p data-id-html="Gerakkan kursor Anda ke atas ikon untuk mengonfirmasi bahwa VPN aktif — lalu uji koneksi Anda dengan metode dari bab sebelumnya.">Move your cursor over the icon to confirm the VPN is active — then test your connection with the method from the earlier chapter.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="disconnect">
       <div class="card">
-        <p>To disconnect, select <b>VPN Connections → Disconnect VPN</b> in the NetworkManager menu.</p>
-        <p>You are now using your normal — filtered — connection again. The tunnel is one menu click away whenever you need it.</p>
+        <p data-id-html="Untuk memutuskan sambungan, pilih &lt;b&gt;Koneksi VPN → Putuskan sambungan VPN&lt;/b&gt; ">To disconnect, select <b>VPN Connections → Disconnect VPN</b> in the NetworkManager menu.</p>
+        <p data-id-html="Anda sekarang menggunakan koneksi normal — terfilter — lagi. Terowongan hanya berjarak satu klik menu kapan pun Anda membutuhkannya.">You are now using your normal — filtered — connection again. The tunnel is one menu click away whenever you need it.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 36 ("VPN on Ubuntu") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch35/">← Chapter 35: Getting and Testing a VPN Account</a> · <a href="../ch37/">Chapter 37: VPN on Mac OS X →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 36 (&quot;VPN di Ubuntu&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 36 ("VPN on Ubuntu") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch35/&quot;&gt;← Bab 35: Mendapatkan dan Menguji Akun VPN&lt;/a&gt; · &lt;a href=&quot;../ch37/&quot;&gt;Bab 37: VPN di Mac OS X →&lt;/a&gt;"><a href="../ch35/">← Chapter 35: Getting and Testing a VPN Account</a> · <a href="../ch37/">Chapter 37: VPN on Mac OS X →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

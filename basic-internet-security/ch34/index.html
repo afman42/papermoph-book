@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 34: Introduction Securing Remote Connection: VPN</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 34: Pendahuluan Mengamankan Koneksi Jarak Jauh: VPN">Basic Internet Security — Chapter 34: Introduction Securing Remote Connection: VPN</title>
 <meta name="description" content="A Papermorph scroll story from chapter 34 of Basic Internet Security (FLOSS Manuals): how requests travel hop by hop, where they can be sniffed, and what a VPN tunnel does and does not protect.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch33/">← Chapter 33</a> · <a href="../ch35/">Chapter 35 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 34 — Introduction Securing Remote Connection: VPN</p>
-  <p class="dek">Every request crosses five to ten hops, and each one can watch it pass. A VPN seals the most dangerous stretch.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch34-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch33/" data-id-html="← Bab 33">← Chapter 33</a> · <a href="../ch35/" data-id-html="Bab 35 →">Chapter 35 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 34 — Pendahuluan Mengamankan Koneksi Jarak Jauh: VPN">FLOSS Manuals · Chapter 34 — Introduction Securing Remote Connection: VPN</p>
+  <p class="dek" data-id-html="Setiap permintaan melintasi lima hingga sepuluh lompatan, dan masing-masing permintaan dapat menyaksikannya berlalu. VPN menutup jalur yang paling berbahaya.">Every request crosses five to ten hops, and each one can watch it pass. A VPN seals the most dangerous stretch.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch34-narration.mp3" data-id-src="../audio-id/ch34-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="connect">
       <div class="card">
-        <p>Everybody wants to get connected to the internet, <b>everywhere, at every moment</b> — by WiFi, by cables rolled out on the street, even by satellite or mobile network.</p>
-        <p>The urge to get connected is more important than making sure the connection is safe. Many people know an open wireless network is unsafe, yet act as if there were no alternative.</p>
+        <p data-id-html="Semua orang ingin terhubung ke internet, &lt;b&gt;di mana-mana, setiap saat&lt;/b&gt; — melalui WiFi, melalui kabel yang dipasang di jalan, bahkan melalui satelit atau jaringan seluler.">Everybody wants to get connected to the internet, <b>everywhere, at every moment</b> — by WiFi, by cables rolled out on the street, even by satellite or mobile network.</p>
+        <p data-id-html="Dorongan untuk terhubung lebih penting daripada memastikan koneksi aman. Banyak orang mengetahui jaringan nirkabel terbuka tidak aman, namun bertindak seolah-olah tidak ada alternatif lain.">The urge to get connected is more important than making sure the connection is safe. Many people know an open wireless network is unsafe, yet act as if there were no alternative.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="gaps">
       <div class="card">
-        <p>Web and email communication can be encrypted — but that is <b>not true for all applications</b>. There is no such encryption for MSN, and nobody knows what encryption Skype uses, or whether it is easily tapped.</p>
-        <p>So it would be nice to protect the connection itself, in a more general way. That is possible with a <b>VPN</b>: a Virtual Private Network.</p>
+        <p data-id-html="Komunikasi web dan email dapat dienkripsi — namun hal tersebut memang demikian &lt;b&gt;tidak berlaku untuk semua aplikasi&lt;/b&gt;. Tidak ada enkripsi seperti itu untuk MSN, dan tidak ada yang tahu enkripsi apa yang digunakan Skype, atau apakah enkripsi tersebut mudah disadap.">Web and email communication can be encrypted — but that is <b>not true for all applications</b>. There is no such encryption for MSN, and nobody knows what encryption Skype uses, or whether it is easily tapped.</p>
+        <p data-id-html="Jadi alangkah baiknya untuk melindungi koneksi itu sendiri, dengan cara yang lebih umum. Hal ini dimungkinkan dengan a &lt;b&gt;VPN&lt;/b&gt;: Jaringan Pribadi Virtual.">So it would be nice to protect the connection itself, in a more general way. That is possible with a <b>VPN</b>: a Virtual Private Network.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="hops">
       <div class="card">
-        <p>Every request goes through multiple <b>hops</b>, often called routers. At every hop, a system administrator — or a government institution — can spy on your connection.</p>
-        <p>Often at least 5 to 10 hops are required before your request reaches the server: at least as many places where your information can be sniffed and leaked without your knowledge.</p>
+        <p data-id-html="Setiap permintaan melewati banyak permintaan &lt;b&gt;&lt;/b&gt;, sering disebut router. Di setiap langkah, administrator sistem — atau lembaga pemerintah — dapat memata-matai koneksi Anda.">Every request goes through multiple <b>hops</b>, often called routers. At every hop, a system administrator — or a government institution — can spy on your connection.</p>
+        <p data-id-html="Seringkali diperlukan setidaknya 5 hingga 10 lompatan sebelum permintaan Anda mencapai server: setidaknya di banyak tempat di mana informasi Anda dapat diendus dan dibocorkan tanpa sepengetahuan Anda.">Often at least 5 to 10 hops are required before your request reaches the server: at least as many places where your information can be sniffed and leaked without your knowledge.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="cafe">
       <div class="card">
-        <p>Imagine you are in <b>China</b>, at a cafe with an unencrypted wireless connection, requesting information from a server in <b>Amsterdam</b>.</p>
-        <p>Your request travels through many places — and each hop along the way is vulnerable.</p>
+        <p data-id-html="Bayangkan Anda berada di dalamnya &lt;b&gt;Cina&lt;/b&gt;, di kafe dengan koneksi nirkabel tidak terenkripsi, meminta informasi dari server masuk &lt;b&gt;Amsterdam&lt;/b&gt;.">Imagine you are in <b>China</b>, at a cafe with an unencrypted wireless connection, requesting information from a server in <b>Amsterdam</b>.</p>
+        <p data-id-html="Permintaan Anda melewati banyak tempat — dan setiap lompatan di sepanjang perjalanan tersebut rentan.">Your request travels through many places — and each hop along the way is vulnerable.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="path">
       <div class="card">
-        <p>The weak points, in order: the cafe's wireless network, where everyone nearby can see the request; the cafe's modem; the provider's routers; well-maintained exchanges in Europe; and finally the destination server itself.</p>
-        <p class="src">In general — but not always — the networks get more secure further down the road.</p>
+        <p data-id-html="Titik lemahnya, secara berurutan: jaringan nirkabel kafe, di mana semua orang di sekitar dapat melihat permintaan tersebut; modem kafe; router penyedia; pertukaran yang terpelihara dengan baik di Eropa; dan terakhir server tujuan itu sendiri.">The weak points, in order: the cafe's wireless network, where everyone nearby can see the request; the cafe's modem; the provider's routers; well-maintained exchanges in Europe; and finally the destination server itself.</p>
+        <p class="src" data-id-html="Secara umum – namun tidak selalu – jaringan menjadi lebih aman di kemudian hari.">In general — but not always — the networks get more secure further down the road.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="weakpoints">
       <div class="card">
-        <p>The <b>weakest points</b> on this path — the bar, and the country you are in — are also controlled by the people most interested in your requests.</p>
-        <p>It would be great if your request could appear to originate somewhere else, for example Germany instead of China. VPN technology makes that possible.</p>
+        <p data-id-html="Itu &lt;b&gt;titik terlemah&lt;/b&gt; di jalur ini — bar, dan negara tempat Anda berada — juga dikontrol oleh orang-orang yang paling tertarik dengan permintaan Anda.">The <b>weakest points</b> on this path — the bar, and the country you are in — are also controlled by the people most interested in your requests.</p>
+        <p data-id-html="Akan sangat bagus jika permintaan Anda tampaknya berasal dari negara lain, misalnya Jerman, bukan Tiongkok. Teknologi VPN memungkinkan hal itu.">It would be great if your request could appear to originate somewhere else, for example Germany instead of China. VPN technology makes that possible.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="tunnel">
       <div class="card">
-        <p>A VPN <b>encrypts and tunnels</b> all internet traffic between yourself and another computer: the VPN server.</p>
-        <p>That computer might belong to a commercial VPN service, your organization, or a trusted contact.</p>
+        <p data-id-html="Sebuah VPN &lt;b&gt;mengenkripsi dan terowongan&lt;/b&gt; semua lalu lintas internet antara Anda dan komputer lain: server VPN.">A VPN <b>encrypts and tunnels</b> all internet traffic between yourself and another computer: the VPN server.</p>
+        <p data-id-html="Komputer tersebut mungkin milik layanan VPN komersial, organisasi Anda, atau kontak tepercaya.">That computer might belong to a commercial VPN service, your organization, or a trusted contact.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="default">
       <div class="card">
-        <p>Because the tunnel carries <b>all</b> traffic, it works for email, instant messaging, Voice over IP and web browsing alike — everything inside is unreadable to anyone along the way.</p>
-        <p>That makes your connection more secure by default, not just app by app.</p>
+        <p data-id-html="Karena terowongan itu membawa &lt;b&gt;semua&lt;/b&gt; lalu lintas, ini berfungsi untuk email, pesan instan, Voice over IP, dan penjelajahan web — semua yang ada di dalamnya tidak dapat dibaca oleh siapa pun selama prosesnya.">Because the tunnel carries <b>all</b> traffic, it works for email, instant messaging, Voice over IP and web browsing alike — everything inside is unreadable to anyone along the way.</p>
+        <p data-id-html="Hal ini membuat koneksi Anda lebih aman secara default, bukan hanya aplikasi demi aplikasi.">That makes your connection more secure by default, not just app by app.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="circumvention">
       <div class="card">
-        <p>If the tunnel starts at your laptop in China and ends at a VPN provider in Germany, all the hops in China see only <b>encrypted data</b> — they cannot tell what is passing through.</p>
-        <p>As a side effect, all your different kinds of traffic look similar to an eavesdropper.</p>
+        <p data-id-html="Jika terowongan dimulai di laptop Anda di Tiongkok dan berakhir di penyedia VPN di Jerman, semua lompatan di Tiongkok hanya akan terlihat &lt;b&gt;data terenkripsi&lt;/b&gt; — mereka tidak tahu apa yang sedang lewat.">If the tunnel starts at your laptop in China and ends at a VPN provider in Germany, all the hops in China see only <b>encrypted data</b> — they cannot tell what is passing through.</p>
+        <p data-id-html="Sebagai efek sampingnya, semua jenis lalu lintas Anda terlihat mirip dengan penyadap.">As a side effect, all your different kinds of traffic look similar to an eavesdropper.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="endpoint">
       <div class="card">
-        <p>Important: the data is encrypted only <b>until the end of the tunnel</b>. From the VPN server onward, it travels unencrypted to its final destination.</p>
-        <p>A VPN obscures the points where you are most vulnerable. It does not secure the whole path.</p>
+        <p data-id-html="Penting: data hanya dienkripsi &lt;b&gt;sampai ujung terowongan&lt;/b&gt;. Dari server VPN dan seterusnya, ia melakukan perjalanan tanpa terenkripsi ke tujuan akhirnya.">Important: the data is encrypted only <b>until the end of the tunnel</b>. From the VPN server onward, it travels unencrypted to its final destination.</p>
+        <p data-id-html="VPN mengaburkan titik-titik di mana Anda paling rentan. Itu tidak mengamankan seluruh jalur.">A VPN obscures the points where you are most vulnerable. It does not secure the whole path.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="journey">
       <div class="card">
-        <p>With a VPN in Germany, the journey has three legs: unreadable data as far as the VPN server; decryption there, where the request becomes viewable again; then delivery to the server in Amsterdam.</p>
-        <p class="src">Because companies use VPNs for sensitive work, the technology is also less likely to be blocked than tools used only for circumvention.</p>
+        <p data-id-html="Dengan VPN di Jerman, perjalanannya memiliki tiga tahap: data yang tidak dapat dibaca sejauh server VPN; dekripsi di sana, di mana permintaan dapat dilihat kembali; kemudian pengiriman ke server di Amsterdam.">With a VPN in Germany, the journey has three legs: unreadable data as far as the VPN server; decryption there, where the request becomes viewable again; then delivery to the server in Amsterdam.</p>
+        <p class="src" data-id-html="Karena perusahaan menggunakan VPN untuk pekerjaan sensitif, teknologi ini juga lebih kecil kemungkinannya untuk diblokir dibandingkan alat yang hanya digunakan untuk pengelakan.">Because companies use VPNs for sensitive work, the technology is also less likely to be blocked than tools used only for circumvention.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="local">
       <div class="card">
-        <p>Keep in mind: if you communicate with a <b>local</b> website or person in China, your connection is encrypted from China to Germany — but from Germany back to China it is unencrypted, unless that person uses proper security measures.</p>
-        <p>That can bring them, and yourself, into danger. The communication is only safe on one part of the path.</p>
+        <p data-id-html="Perlu diingat: jika Anda berkomunikasi dengan a &lt;b&gt;lokal&lt;/b&gt; situs web atau orang di Tiongkok, koneksi Anda dienkripsi dari Tiongkok ke Jerman — tetapi dari Jerman kembali ke Tiongkok koneksi tersebut tidak terenkripsi, kecuali orang tersebut menggunakan langkah-langkah keamanan yang tepat.">Keep in mind: if you communicate with a <b>local</b> website or person in China, your connection is encrypted from China to Germany — but from Germany back to China it is unencrypted, unless that person uses proper security measures.</p>
+        <p data-id-html="Hal ini dapat membawa mereka, dan diri Anda sendiri, ke dalam bahaya. Komunikasi hanya aman di satu bagian jalur.">That can bring them, and yourself, into danger. The communication is only safe on one part of the path.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 34 ("Introduction Securing Remote Connection: VPN") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch33/">← Chapter 33: Securely Destroying Data</a> · <a href="../ch35/">Chapter 35: Getting and Testing a VPN Account →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 34 (&quot;Pendahuluan Mengamankan Koneksi Jarak Jauh: VPN&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 34 ("Introduction Securing Remote Connection: VPN") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch33/&quot;&gt;← Bab 33: Menghancurkan Data dengan Aman&lt;/a&gt; · &lt;a href=&quot;../ch35/&quot;&gt;Bab 35: Mendapatkan dan Menguji Akun VPN →&lt;/a&gt;"><a href="../ch33/">← Chapter 33: Securely Destroying Data</a> · <a href="../ch35/">Chapter 35: Getting and Testing a VPN Account →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

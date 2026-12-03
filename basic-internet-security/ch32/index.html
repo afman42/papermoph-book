@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 32: Setting Up a Hidden Volume</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 32: Menyiapkan Volume Tersembunyi">Basic Internet Security — Chapter 32: Setting Up a Hidden Volume</title>
 <meta name="description" content="A Papermorph scroll story from chapter 32 of Basic Internet Security (FLOSS Manuals): how a TrueCrypt hidden volume hides inside an ordinary encrypted volume, opened by its own password.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch31/">← Chapter 31</a> · <a href="../ch33/">Chapter 33 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 32 — Setting Up a Hidden Volume</p>
-  <p class="dek">One encrypted file, two volumes, two passwords — and from outside, no way to tell the second one exists.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch32-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch31/" data-id-html="← Bab 31">← Chapter 31</a> · <a href="../ch33/" data-id-html="Bab 33 →">Chapter 33 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 32 — Menyiapkan Volume Tersembunyi">FLOSS Manuals · Chapter 32 — Setting Up a Hidden Volume</p>
+  <p class="dek" data-id-html="Satu file terenkripsi, dua volume, dua kata sandi — dan dari luar, tidak ada cara untuk mengetahui keberadaan file kedua.">One encrypted file, two volumes, two passwords — and from outside, no way to tell the second one exists.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch32-narration.mp3" data-id-src="../audio-id/ch32-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="hidden">
       <div class="card">
-        <p>A TrueCrypt <b>hidden volume</b> exists within the free space of a typical TrueCrypt volume. The ordinary volume around it is called the outer volume.</p>
-        <p>Opened from the outside, the outer volume gives no sign that a second volume is living inside it.</p>
+        <p data-id-html="Sebuah TrueCrypt &lt;b&gt;&lt;/b&gt; ada dalam ruang kosong volume TrueCrypt pada umumnya. Volume biasa yang mengelilinginya disebut volume luar.">A TrueCrypt <b>hidden volume</b> exists within the free space of a typical TrueCrypt volume. The ordinary volume around it is called the outer volume.</p>
+        <p data-id-html="Dibuka dari luar, volume luar tidak memberikan tanda-tanda bahwa ada volume kedua yang hidup di dalamnya.">Opened from the outside, the outer volume gives no sign that a second volume is living inside it.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="random">
       <div class="card">
-        <p>It is <b>almost impossible</b> to determine whether a hidden volume is inside, because TrueCrypt always fills the empty space of an encrypted volume with random data.</p>
-        <p class="src">So a hidden volume looks exactly the same as an empty TrueCrypt volume.</p>
+        <p data-id-html="Dia &lt;b&gt;hampir mustahil&lt;/b&gt; untuk menentukan apakah ada volume tersembunyi di dalamnya, karena TrueCrypt selalu mengisi ruang kosong volume terenkripsi dengan data acak.">It is <b>almost impossible</b> to determine whether a hidden volume is inside, because TrueCrypt always fills the empty space of an encrypted volume with random data.</p>
+        <p class="src" data-id-html="Jadi volume tersembunyi terlihat persis sama dengan volume TrueCrypt yang kosong.">So a hidden volume looks exactly the same as an empty TrueCrypt volume.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="passwords">
       <div class="card">
-        <p>To create and use one you need <b>two passwords</b> — one for the outer volume and one for the inner, hidden volume.</p>
-        <p>When you mount the volume, the password you enter decides which of the two is opened.</p>
+        <p data-id-html="Untuk membuat dan menggunakan yang Anda butuhkan &lt;b&gt;dua kata sandi&lt;/b&gt; — satu untuk volume luar dan satu lagi untuk volume dalam yang tersembunyi.">To create and use one you need <b>two passwords</b> — one for the outer volume and one for the inner, hidden volume.</p>
+        <p data-id-html="Saat Anda memasang volume, kata sandi yang Anda masukkan menentukan mana di antara keduanya yang dibuka.">When you mount the volume, the password you enter decides which of the two is opened.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="create">
       <div class="card">
-        <p>To create a hidden volume, open TrueCrypt and press the <b>Create Volume</b> button.</p>
-        <p>The first half of the process is almost the same as setting up a standard TrueCrypt volume; the hidden-volume steps follow after.</p>
+        <p data-id-html="Untuk membuat volume tersembunyi, buka TrueCrypt dan tekan &lt;b&gt;Buat Volume&lt;/b&gt; tombol.">To create a hidden volume, open TrueCrypt and press the <b>Create Volume</b> button.</p>
+        <p data-id-html="Paruh pertama prosesnya hampir sama dengan menyiapkan volume TrueCrypt standar; langkah-langkah volume tersembunyi mengikuti setelahnya.">The first half of the process is almost the same as setting up a standard TrueCrypt volume; the hidden-volume steps follow after.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="choice">
       <div class="card">
-        <p>Keep the default first setting, <b>Create an encrypted file container</b>, then choose the second option on the next screen: <b>Hidden TrueCrypt Volume</b>.</p>
-        <p>That choice is what turns an ordinary container into one with a volume hidden inside it.</p>
+        <p data-id-html="Pertahankan pengaturan default pertama, &lt;b&gt;Buat wadah file terenkripsi&lt;/b&gt;, lalu pilih opsi kedua di layar berikutnya: &lt;b&gt;Volume TrueCrypt Tersembunyi&lt;/b&gt;.">Keep the default first setting, <b>Create an encrypted file container</b>, then choose the second option on the next screen: <b>Hidden TrueCrypt Volume</b>.</p>
+        <p data-id-html="Pilihan itulah yang mengubah wadah biasa menjadi wadah dengan volume tersembunyi di dalamnya.">That choice is what turns an ordinary container into one with a volume hidden inside it.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="outer">
       <div class="card">
-        <p>Choose the location and name of the outer volume file, leave the technical encryption choices at their defaults, and set the <b>outer size</b> — 20 MB in the book's example.</p>
-        <p>That size also determines the maximum hidden volume that can fit. Unsure about the ratio? Do a dummy run first; the test volume can simply be trashed.</p>
+        <p data-id-html="Pilih lokasi dan nama file volume luar, biarkan pilihan enkripsi teknis pada defaultnya, dan atur &lt;b&gt;ukuran luar&lt;/b&gt; — 20 MB pada contoh buku.">Choose the location and name of the outer volume file, leave the technical encryption choices at their defaults, and set the <b>outer size</b> — 20 MB in the book's example.</p>
+        <p data-id-html="Ukuran itu juga menentukan volume tersembunyi maksimum yang bisa ditampung. Tidak yakin dengan rasionya? Lakukan dummy run terlebih dahulu; volume pengujian dapat dibuang begitu saja.">That size also determines the maximum hidden volume that can fit. Unsure about the ratio? Do a dummy run first; the test volume can simply be trashed.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="outerformat">
       <div class="card">
-        <p>Set a <b>strong password</b> for the outer volume, then help TrueCrypt create its random data: wave the mouse around for as long as you can.</p>
-        <p>Press <b>Format</b>, watch the progress bar, and the outer volume is ready. The wizard then works out the maximum possible hidden size.</p>
+        <p data-id-html="Tetapkan a &lt;b&gt;kata sandi yang kuat&lt;/b&gt; untuk volume luar, lalu bantu TrueCrypt membuat data acaknya: gerakkan mouse selama yang Anda bisa.">Set a <b>strong password</b> for the outer volume, then help TrueCrypt create its random data: wave the mouse around for as long as you can.</p>
+        <p data-id-html="Tekan &lt;b&gt;Format&lt;/b&gt;, perhatikan bilah kemajuan, dan volume luar sudah siap. Wizard kemudian menentukan ukuran tersembunyi maksimum yang mungkin.">Press <b>Format</b>, watch the progress bar, and the outer volume is ready. The wizard then works out the maximum possible hidden size.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="innersize">
       <div class="card">
-        <p>Leave the hidden volume's encryption type at the defaults, then choose its <b>size</b> — 10 MB in the book's example.</p>
-        <p>The hidden volume must fit inside the free space of the outer one, so it is always smaller than the container around it.</p>
+        <p data-id-html="Biarkan jenis enkripsi volume tersembunyi pada default, lalu pilih jenisnya &lt;b&gt;ukuran&lt;/b&gt; — 10 MB pada contoh buku.">Leave the hidden volume's encryption type at the defaults, then choose its <b>size</b> — 10 MB in the book's example.</p>
+        <p data-id-html="Volume tersembunyi harus muat di dalam ruang kosong di luar, sehingga selalu lebih kecil dari wadah di sekitarnya.">The hidden volume must fit inside the free space of the outer one, so it is always smaller than the container around it.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="innerpass">
       <div class="card">
-        <p>Make the hidden password <b>substantially different</b> from the outer password — the two must not be alike.</p>
-        <p class="src">If someone learns the outer password, they might try variations of it to see whether a hidden volume exists.</p>
+        <p data-id-html="Buat kata sandi tersembunyi &lt;b&gt;berbeda secara substansial&lt;/b&gt; dari kata sandi luar — keduanya tidak boleh sama.">Make the hidden password <b>substantially different</b> from the outer password — the two must not be alike.</p>
+        <p class="src" data-id-html="Jika seseorang mengetahui kata sandi luarnya, mereka mungkin mencoba variasinya untuk melihat apakah ada volume tersembunyi.">If someone learns the outer password, they might try variations of it to see whether a hidden volume exists.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="innerformat">
       <div class="card">
-        <p>Generate random data for the hidden volume the same way, then click <b>Format</b> one more time.</p>
-        <p>When it finishes, click OK and exit TrueCrypt. The container now holds both volumes.</p>
+        <p data-id-html="Hasilkan data acak untuk volume tersembunyi dengan cara yang sama, lalu klik &lt;b&gt;Format&lt;/b&gt; sekali lagi.">Generate random data for the hidden volume the same way, then click <b>Format</b> one more time.</p>
+        <p data-id-html="Jika sudah selesai, klik OK dan keluar dari TrueCrypt. Wadah tersebut sekarang menampung kedua volume.">When it finishes, click OK and exit TrueCrypt. The container now holds both volumes.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="mount">
       <div class="card">
-        <p>You can now <b>mount</b> the volume as usual. One password opens the outer volume; the other opens only the hidden one.</p>
-        <p>Same file, same appearance — what it reveals depends entirely on which password is typed.</p>
+        <p data-id-html="Anda sekarang bisa &lt;b&gt;gunung&lt;/b&gt; volumenya seperti biasa. Satu kata sandi membuka volume luar; yang lain hanya membuka yang tersembunyi.">You can now <b>mount</b> the volume as usual. One password opens the outer volume; the other opens only the hidden one.</p>
+        <p data-id-html="File yang sama, tampilan yang sama — apa yang terungkap bergantung sepenuhnya pada kata sandi yang diketik.">Same file, same appearance — what it reveals depends entirely on which password is typed.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 32 ("Setting Up a Hidden Volume") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch31/">← Chapter 31: Using TrueCrypt</a> · <a href="../ch33/">Chapter 33: Securely Destroying Data →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 32 (&quot;Menyiapkan Volume Tersembunyi&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 32 ("Setting Up a Hidden Volume") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch31/&quot;&gt;← Bab 31: Menggunakan TrueCrypt&lt;/a&gt; · &lt;a href=&quot;../ch33/&quot;&gt;Bab 33: Menghancurkan Data dengan Aman →&lt;/a&gt;"><a href="../ch31/">← Chapter 31: Using TrueCrypt</a> · <a href="../ch33/">Chapter 33: Securely Destroying Data →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

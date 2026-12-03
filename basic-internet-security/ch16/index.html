@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 16: Proxy Settings And Foxyproxy</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 16: Pengaturan Proxy dan Foxyproxy">Basic Internet Security — Chapter 16: Proxy Settings And Foxyproxy</title>
 <meta name="description" content="A Papermorph scroll story from chapter 16 of Basic Internet Security (FLOSS Manuals): web, HTTP and SOCKS proxies, Firefox's manual settings, and switching with FoxyProxy.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch15/">← Chapter 15</a> · <a href="../ch17/">Chapter 17 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 16 — Proxy Settings And Foxyproxy</p>
-  <p class="dek">When the direct road to a site is blocked, a proxy takes the detour for you — and FoxyProxy makes switching proxies a single click.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch16-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch15/" data-id-html="← Bab 15">← Chapter 15</a> · <a href="../ch17/" data-id-html="Bab 17 →">Chapter 17 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 16 — Pengaturan Proxy dan Foxyproxy">FLOSS Manuals · Chapter 16 — Proxy Settings And Foxyproxy</p>
+  <p class="dek" data-id-html="Ketika jalan langsung ke suatu situs diblokir, proxy mengambil jalan memutar untuk Anda — dan FoxyProxy membuat peralihan proxy hanya dengan satu klik.">When the direct road to a site is blocked, a proxy takes the detour for you — and FoxyProxy makes switching proxies a single click.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch16-narration.mp3" data-id-src="../audio-id/ch16-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="proxy">
       <div class="card">
-        <p>A <b>proxy server</b> allows you to reach a website or other internet location even when <b>direct access is blocked</b> in your country or by your ISP.</p>
-        <p>Your browser asks the proxy to fetch the page, and the proxy goes where you cannot.</p>
+        <p data-id-html="A &lt;b&gt;server proksi&lt;/b&gt; memungkinkan Anda menjangkau situs web atau lokasi internet lainnya bahkan ketika &lt;b&gt;akses langsung diblokir&lt;/b&gt; ">A <b>proxy server</b> allows you to reach a website or other internet location even when <b>direct access is blocked</b> in your country or by your ISP.</p>
+        <p data-id-html="Browser Anda meminta proxy untuk mengambil halaman tersebut, dan proxy pergi ke tempat yang Anda tidak bisa.">Your browser asks the proxy to fetch the page, and the proxy goes where you cannot.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="kinds">
       <div class="card">
-        <p>There are many kinds: <b>web proxies</b> need only a web address; <b>HTTP proxies</b> work for web content and need browser settings; <b>SOCKS proxies</b> also need settings but work for many applications, including e-mail and instant messaging.</p>
-        <p class="src">HTTP and SOCKS details arrive in the same format, like "proxy.example.com:3128" or "192.168.0.1:8080".</p>
+        <p data-id-html="Ada banyak jenis: &lt;b&gt;proxy web&lt;/b&gt; hanya membutuhkan alamat web; &lt;b&gt;Proksi HTTP&lt;/b&gt; bekerja untuk konten web dan memerlukan pengaturan browser; &lt;b&gt;Proksi SOCKS&lt;/b&gt; juga memerlukan pengaturan namun berfungsi untuk banyak aplikasi, termasuk email dan pesan instan.">There are many kinds: <b>web proxies</b> need only a web address; <b>HTTP proxies</b> work for web content and need browser settings; <b>SOCKS proxies</b> also need settings but work for many applications, including e-mail and instant messaging.</p>
+        <p class="src" data-id-html="Detail HTTP dan SOCKS hadir dalam format yang sama, seperti &quot;proxy.example.com:3128&quot; atau &quot;192.168.0.1:8080&quot;.">HTTP and SOCKS details arrive in the same format, like "proxy.example.com:3128" or "192.168.0.1:8080".</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="manual">
       <div class="card">
-        <p>A web proxy works directly, with no configuration. HTTP and SOCKS proxies must be set up: in Firefox 4, open <b>Options or Preferences</b>, go to the <b>Advanced</b> section and the <b>Network</b> tab, then select <b>Settings</b>.</p>
-        <p>Choose "Manual proxy configuration" and enter the information of the proxy server you want to use.</p>
+        <p data-id-html="Proksi web berfungsi secara langsung, tanpa konfigurasi. Proksi HTTP dan SOCKS harus diatur: di Firefox 4, buka &lt;b&gt;Opsi atau Preferensi&lt;/b&gt;, pergi ke &lt;b&gt;Canggih&lt;/b&gt; bagian dan &lt;b&gt;Jaringan&lt;/b&gt; tab, lalu pilih &lt;b&gt;Pengaturan&lt;/b&gt;.">A web proxy works directly, with no configuration. HTTP and SOCKS proxies must be set up: in Firefox 4, open <b>Options or Preferences</b>, go to the <b>Advanced</b> section and the <b>Network</b> tab, then select <b>Settings</b>.</p>
+        <p data-id-html="Pilih &quot;Konfigurasi proksi manual&quot; dan masukkan informasi server proksi yang ingin Anda gunakan.">Choose "Manual proxy configuration" and enter the information of the proxy server you want to use.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="fields">
       <div class="card">
-        <p>HTTP and SOCKS proxies work differently and must be entered in their <b>corresponding fields</b>. If there is a colon in your proxy information, it separates the <b>address from the port number</b>.</p>
-        <p>After you click OK, the configuration is saved and the browser connects through that proxy on all future connections.</p>
+        <p data-id-html="Proksi HTTP dan SOCKS bekerja secara berbeda dan harus dimasukkan ke dalamnya &lt;b&gt;bidang yang sesuai&lt;/b&gt;. Jika ada titik dua di informasi proxy Anda, itu akan memisahkan &lt;b&gt;alamat dari nomor port&lt;/b&gt;.">HTTP and SOCKS proxies work differently and must be entered in their <b>corresponding fields</b>. If there is a colon in your proxy information, it separates the <b>address from the port number</b>.</p>
+        <p data-id-html="Setelah Anda mengklik OK, konfigurasi disimpan dan browser terhubung melalui proxy tersebut pada semua koneksi di masa mendatang.">After you click OK, the configuration is saved and the browser connects through that proxy on all future connections.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="errors">
       <div class="card">
-        <p>An error such as <b>"The proxy server is refusing connections"</b> or <b>"Unable to find the proxy server"</b> means there is a problem with your proxy configuration.</p>
-        <p class="src">In that case, repeat the steps and select "No proxy" in the last screen to deactivate the proxy.</p>
+        <p data-id-html="Kesalahan seperti &lt;b&gt;&quot;Server proxy menolak koneksi&quot;&lt;/b&gt; atau &lt;b&gt;&quot;Tidak dapat menemukan server proxy&quot;&lt;/b&gt; berarti ada masalah pada konfigurasi proxy anda.">An error such as <b>"The proxy server is refusing connections"</b> or <b>"Unable to find the proxy server"</b> means there is a problem with your proxy configuration.</p>
+        <p class="src" data-id-html="Jika demikian, ulangi langkah-langkahnya dan pilih &quot;Tanpa proxy&quot; di layar terakhir untuk menonaktifkan proxy.">In that case, repeat the steps and select "No proxy" in the last screen to deactivate the proxy.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="foxyproxy">
       <div class="card">
-        <p><b>FoxyProxy</b> is a free add-on for Firefox which makes it easy to <b>manage many different proxy servers</b> and change between them.</p>
-        <p>Instead of retyping settings each time, you keep a list and pick from it.</p>
+        <p data-id-html="&lt;b&gt;Proksi Foxy&lt;/b&gt; adalah add-on gratis untuk Firefox yang memudahkannya &lt;b&gt;mengelola banyak server proxy yang berbeda&lt;/b&gt; dan berubah di antara mereka."><b>FoxyProxy</b> is a free add-on for Firefox which makes it easy to <b>manage many different proxy servers</b> and change between them.</p>
+        <p data-id-html="Daripada mengetik ulang pengaturan setiap kali, Anda menyimpan daftar dan memilihnya.">Instead of retyping settings each time, you keep a list and pick from it.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="editions">
       <div class="card">
-        <p>Install it from the Add-ons window: search for "FoxyProxy" and you will see two versions, <b>Standard</b> and <b>Basic</b>.</p>
-        <p>The Basic edition is sufficient for basic circumvention needs. After deciding, click Install.</p>
+        <p data-id-html="Instal dari jendela Add-ons: cari &quot;FoxyProxy&quot; dan Anda akan melihat dua versi, &lt;b&gt;Standar&lt;/b&gt; Dan &lt;b&gt;Dasar&lt;/b&gt;.">Install it from the Add-ons window: search for "FoxyProxy" and you will see two versions, <b>Standard</b> and <b>Basic</b>.</p>
+        <p data-id-html="Edisi Dasar cukup untuk kebutuhan pengelakan dasar. Setelah memutuskan, klik Instal.">The Basic edition is sufficient for basic circumvention needs. After deciding, click Install.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="addbar">
       <div class="card">
-        <p>After installation, Firefox should restart and open the <b>Help site of FoxyProxy</b>.</p>
-        <p>Enable the quick-start button: in the Firefox menu select Options &gt; Add-on bar — a marker next to the text shows it is on.</p>
+        <p data-id-html="Setelah instalasi, Firefox harus restart dan membuka &lt;b&gt;Situs bantuan FoxyProxy&lt;/b&gt;.">After installation, Firefox should restart and open the <b>Help site of FoxyProxy</b>.</p>
+        <p data-id-html="Mengaktifkan tombol mulai cepat: di menu Firefox, pilih Opsi &gt; Bilah tambahan — penanda di sebelah teks menunjukkan bahwa tombol tersebut aktif.">Enable the quick-start button: in the Firefox menu select Options &gt; Add-on bar — a marker next to the text shows it is on.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="addproxy">
       <div class="card">
-        <p>Open the configuration window from the icon at the bottom right and click <b>"Add New Proxy"</b>. Select manual proxy configuration, enter the host or IP address and the port, and check "SOCKS proxy?" if applicable, then click OK.</p>
-        <p>You can add more proxies by repeating the steps.</p>
+        <p data-id-html="Buka jendela konfigurasi dari ikon di kanan bawah dan klik &lt;b&gt;&quot;Tambahkan Proksi Baru&quot;&lt;/b&gt;. Pilih konfigurasi proksi manual, masukkan host atau alamat IP dan portnya, lalu centang &quot;Proksi SOCKS?&quot; jika ada, lalu klik OK.">Open the configuration window from the icon at the bottom right and click <b>"Add New Proxy"</b>. Select manual proxy configuration, enter the host or IP address and the port, and check "SOCKS proxy?" if applicable, then click OK.</p>
+        <p data-id-html="Anda dapat menambahkan lebih banyak proxy dengan mengulangi langkah-langkahnya.">You can add more proxies by repeating the steps.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="switch">
       <div class="card">
-        <p>You can <b>switch among your proxies</b> — or choose not to use a proxy — by <b>right-clicking the fox icon</b> at the bottom right of the Firefox window.</p>
-        <p>To select a proxy server, simply left-click on the proxy you want to use.</p>
+        <p data-id-html="Anda bisa &lt;b&gt;beralih di antara proxy Anda&lt;/b&gt; — atau memilih untuk tidak menggunakan proxy — dengan &lt;b&gt;mengklik kanan ikon rubah&lt;/b&gt; di kanan bawah jendela Firefox.">You can <b>switch among your proxies</b> — or choose not to use a proxy — by <b>right-clicking the fox icon</b> at the bottom right of the Firefox window.</p>
+        <p data-id-html="Untuk memilih server proxy, cukup klik kiri pada proxy yang ingin Anda gunakan.">To select a proxy server, simply left-click on the proxy you want to use.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="done">
       <div class="card">
-        <p>From then on, the browser connects through the <b>chosen proxy</b> — or directly, when you pick none.</p>
-        <p>Blocked road, working detour, one click to change route: that is the whole of proxy settings.</p>
+        <p data-id-html="Sejak saat itu, browser terhubung melalui &lt;b&gt;proksi yang dipilih&lt;/b&gt; — atau secara langsung, saat Anda tidak memilih apa pun.">From then on, the browser connects through the <b>chosen proxy</b> — or directly, when you pick none.</p>
+        <p data-id-html="Jalan yang diblokir, jalan memutar yang berfungsi, satu klik untuk mengubah rute: itulah keseluruhan pengaturan proxy.">Blocked road, working detour, one click to change route: that is the whole of proxy settings.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 16 ("Proxy Settings And Foxyproxy") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch15/">← Chapter 15: Extending Firefox</a> · <a href="../ch17/">Chapter 17: What Is Tor? →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 16 (&quot;Pengaturan Proxy Dan Foxyproxy&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 16 ("Proxy Settings And Foxyproxy") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch15/&quot;&gt;← Bab 15: Memperluas Firefox&lt;/a&gt; · &lt;a href=&quot;../ch17/&quot;&gt;Bab 17: Apa Itu Tor? →&lt;/a&gt;"><a href="../ch15/">← Chapter 15: Extending Firefox</a> · <a href="../ch17/">Chapter 17: What Is Tor? →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

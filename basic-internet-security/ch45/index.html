@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 45: How The Net Works</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 45: Cara Kerja Jaringan">Basic Internet Security — Chapter 45: How The Net Works</title>
 <meta name="description" content="A Papermorph scroll story from chapter 45 of Basic Internet Security (FLOSS Manuals): LANs, routers, ISPs, the backbone, IP addresses, DNS, protocols, ports — and where censorship can strike.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch44/">← Chapter 44</a> · <a href="../ch46/">Chapter 46 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 45 — How The Net Works</p>
-  <p class="dek">Follow your data from your desk to a website: five to thirty hops, each one able to watch, block or tamper.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch45-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch44/" data-id-html="← Bab 44">← Chapter 44</a> · <a href="../ch46/" data-id-html="Bab 46 →">Chapter 46 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 45 — Cara Kerja Jaringan">FLOSS Manuals · Chapter 45 — How The Net Works</p>
+  <p class="dek" data-id-html="Ikuti data Anda dari meja Anda ke situs web: lima hingga tiga puluh lompatan, masing-masing dapat dilihat, diblokir, atau dirusak.">Follow your data from your desk to a website: five to thirty hops, each one able to watch, block or tamper.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch45-narration.mp3" data-id-src="../audio-id/ch45-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,100 +26,102 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="share">
       <div class="card">
-        <p>This chapter is included should you wish to understand a little more about <b>how the internet works</b>. Imagine people connecting their computers to share information: that is a computer network.</p>
-        <p>Connect those networks to other networks, and the simple desire to connect and share becomes today's global Internet — literally built from the interconnection of a tremendous number of networks.</p>
+        <p data-id-html="Bab ini disertakan jika Anda ingin memahami lebih banyak tentangnya &lt;b&gt;cara kerja internet&lt;/b&gt;. Bayangkan orang-orang menghubungkan komputer mereka untuk berbagi informasi: itu adalah jaringan komputer.">This chapter is included should you wish to understand a little more about <b>how the internet works</b>. Imagine people connecting their computers to share information: that is a computer network.</p>
+        <p data-id-html="Hubungkan jaringan tersebut ke jaringan lain, dan keinginan sederhana untuk terhubung dan berbagi menjadi Internet global saat ini — yang secara harfiah dibangun dari interkoneksi sejumlah besar jaringan.">Connect those networks to other networks, and the simple desire to connect and share becomes today's global Internet — literally built from the interconnection of a tremendous number of networks.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="lan">
       <div class="card">
-        <p>Local computer networks — <b>Local Area Networks, or LANs</b> — physically connect computers and other devices at the same location.</p>
-        <p>Computers in a LAN can communicate directly to share files and printers, or play networked games. A LAN is useful even without the outside world, but clearly more useful with it.</p>
+        <p data-id-html="Jaringan komputer lokal — &lt;b&gt;Jaringan Area Lokal, atau LAN&lt;/b&gt; — menghubungkan komputer dan perangkat lain secara fisik di lokasi yang sama.">Local computer networks — <b>Local Area Networks, or LANs</b> — physically connect computers and other devices at the same location.</p>
+        <p data-id-html="Komputer di LAN dapat berkomunikasi secara langsung untuk berbagi file dan printer, atau memainkan permainan jaringan. LAN berguna bahkan tanpa dunia luar, tapi jelas lebih berguna dengan itu.">Computers in a LAN can communicate directly to share files and printers, or play networked games. A LAN is useful even without the outside world, but clearly more useful with it.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="routers">
       <div class="card">
-        <p>LANs connect to other networks via <b>routers</b>, devices that manage the information flow between networks.</p>
-        <p>The fundamental task of the Internet is facilitating the journey of digital information from its origin to its destination, using a suitable path and an appropriate mode of transportation.</p>
+        <p data-id-html="LAN terhubung ke jaringan lain melalui &lt;b&gt;router&lt;/b&gt;, perangkat yang mengatur aliran informasi antar jaringan.">LANs connect to other networks via <b>routers</b>, devices that manage the information flow between networks.</p>
+        <p data-id-html="Tugas mendasar Internet adalah memfasilitasi perjalanan informasi digital dari asal hingga tujuannya, menggunakan jalur yang sesuai dan moda transportasi yang sesuai.">The fundamental task of the Internet is facilitating the journey of digital information from its origin to its destination, using a suitable path and an appropriate mode of transportation.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="isp">
       <div class="card">
-        <p>The organizations that arrange these interconnections are <b>Internet Service Providers, or ISPs</b>. An ISP delivers data by forwarding it to another router — "the next hop" — closer to its destination.</p>
-        <p>Often the next hop belongs to a different ISP. Providers buy access from larger national providers, which may be government-operated or competing private firms.</p>
+        <p data-id-html="Organisasi yang mengatur interkoneksi ini adalah &lt;b&gt;Penyedia Layanan Internet, atau ISP&lt;/b&gt;. ISP mengirimkan data dengan meneruskannya ke router lain — &quot;hop berikutnya&quot; — yang lebih dekat ke tujuannya.">The organizations that arrange these interconnections are <b>Internet Service Providers, or ISPs</b>. An ISP delivers data by forwarding it to another router — "the next hop" — closer to its destination.</p>
+        <p data-id-html="Seringkali hop berikutnya dimiliki oleh ISP yang berbeda. Penyedia layanan membeli akses dari penyedia layanan nasional yang lebih besar, yang mungkin dioperasikan oleh pemerintah atau perusahaan swasta pesaing.">Often the next hop belongs to a different ISP. Providers buy access from larger national providers, which may be government-operated or competing private firms.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="backbone">
       <div class="card">
-        <p>National providers connect to the <b>backbone</b>: major network installations linked globally by fiber-optic cables and satellites.</p>
-        <p>Providers join the backbone through routers called gateways — and gateways, like other routers, may be points where Internet traffic is monitored or controlled.</p>
+        <p data-id-html="Penyedia nasional terhubung ke &lt;b&gt;tulang punggung&lt;/b&gt;: instalasi jaringan besar yang dihubungkan secara global melalui kabel serat optik dan satelit.">National providers connect to the <b>backbone</b>: major network installations linked globally by fiber-optic cables and satellites.</p>
+        <p data-id-html="Penyedia bergabung dengan tulang punggung melalui router yang disebut gateway — dan gateway, seperti router lainnya, mungkin merupakan titik di mana lalu lintas Internet dipantau atau dikendalikan.">Providers join the backbone through routers called gateways — and gateways, like other routers, may be points where Internet traffic is monitored or controlled.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="standards">
       <div class="card">
-        <p>The originators of the Internet believed there is <b>one Internet</b>, global, allowing any two computers anywhere to communicate directly, if both owners want it.</p>
-        <p>They created standards to make it easier for others to build networks and join them together. The most basic standard uniting all devices is the <b>Internet Protocol (IP)</b>.</p>
+        <p data-id-html="Para pencetus Internet percaya bahwa hal itu ada &lt;b&gt;satu Internet&lt;/b&gt;, global, memungkinkan dua komputer di mana pun untuk berkomunikasi secara langsung, jika kedua pemilik menginginkannya.">The originators of the Internet believed there is <b>one Internet</b>, global, allowing any two computers anywhere to communicate directly, if both owners want it.</p>
+        <p data-id-html="Mereka menciptakan standar untuk memudahkan orang lain membangun jaringan dan menggabungkannya. Standar paling dasar yang menyatukan semua perangkat adalah &lt;b&gt;Protokol Internet (IP)&lt;/b&gt;.">They created standards to make it easier for others to build networks and join them together. The most basic standard uniting all devices is the <b>Internet Protocol (IP)</b>.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="ipaddress">
       <div class="card">
-        <p>When your computer connects, it is assigned a numeric <b>IP address</b> — like a postal address, it uniquely identifies a single computer.</p>
-        <p>Unlike a postal address, it is not necessarily permanent: disconnect and reconnect later, and you may receive a different one. IPv4 writes it as four numbers, 0–255, separated by dots.</p>
+        <p data-id-html="Saat komputer Anda terhubung, komputer tersebut diberi nomor &lt;b&gt;alamat IP&lt;/b&gt; — seperti alamat pos, alamat ini secara unik mengidentifikasi satu komputer.">When your computer connects, it is assigned a numeric <b>IP address</b> — like a postal address, it uniquely identifies a single computer.</p>
+        <p data-id-html="Berbeda dengan alamat pos, alamat ini belum tentu permanen: putuskan sambungan lalu sambungkan kembali nanti, dan Anda mungkin menerima alamat lain. IPv4 menuliskannya sebagai empat angka, 0–255, dipisahkan oleh titik.">Unlike a postal address, it is not necessarily permanent: disconnect and reconnect later, and you may receive a different one. IPv4 writes it as four numbers, 0–255, separated by dots.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="dns">
       <div class="card">
-        <p>Servers have IP addresses too — but remembering numbers is cumbersome, and they can change. The <b>Domain Name System (DNS)</b> translates human-memorable names into IP addresses.</p>
-        <p>Type www.freepressunlimited.org, and your computer asks a DNS server, which returns the address 195.190.28.213. Human-friendly for humans, computer-friendly for computers.</p>
+        <p data-id-html="Server juga memiliki alamat IP — tetapi mengingat angka-angka itu rumit dan dapat berubah. Itu &lt;b&gt;Sistem Nama Domain (DNS)&lt;/b&gt; menerjemahkan nama yang mudah diingat manusia menjadi alamat IP.">Servers have IP addresses too — but remembering numbers is cumbersome, and they can change. The <b>Domain Name System (DNS)</b> translates human-memorable names into IP addresses.</p>
+        <p data-id-html="Ketik www.freepressunlimited.org, dan komputer Anda meminta server DNS, yang mengembalikan alamat 195.190.28.213. Ramah manusia untuk manusia, ramah komputer untuk komputer.">Type www.freepressunlimited.org, and your computer asks a DNS server, which returns the address 195.190.28.213. Human-friendly for humans, computer-friendly for computers.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="ipv6">
       <div class="card">
-        <p>IPv4 allows about <b>4.2 billion</b> addresses — and despite tricks like sharing one address between computers, the pool was more or less exhausted at the beginning of 2011.</p>
-        <p>So <b>IPv6</b> was devised, with a much larger pool and much longer addresses, like 2001:0db8:85a3:0000:0000:8a2e:0370:7334. In 2011 less than 1% of the Internet used it.</p>
+        <p data-id-html="IPv4 memungkinkan tentang &lt;b&gt;4,2 miliar&lt;/b&gt; alamat — dan meskipun ada trik seperti berbagi satu alamat antar komputer, kumpulan tersebut kurang lebih sudah habis pada awal tahun 2011.">IPv4 allows about <b>4.2 billion</b> addresses — and despite tricks like sharing one address between computers, the pool was more or less exhausted at the beginning of 2011.</p>
+        <p data-id-html="Jadi &lt;b&gt;IPv6&lt;/b&gt; telah dirancang, dengan kumpulan yang jauh lebih besar dan alamat yang lebih panjang, seperti 2001:0db8:85a3:0000:0000:8a2e:0370:7334. Pada tahun 2011, kurang dari 1% pengguna Internet menggunakannya.">So <b>IPv6</b> was devised, with a much larger pool and much longer addresses, like 2001:0db8:85a3:0000:0000:8a2e:0370:7334. In 2011 less than 1% of the Internet used it.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="protocols">
       <div class="card">
-        <p>The information you exchange takes many forms — an e-mail, a picture, a database, a report — and each kind travels by its own <b>protocol</b>.</p>
-        <p>E-mail via SMTP, instant messaging via XMPP, file sharing via FTP or BitTorrent, news via NNTP, voice via VoIP with SIP and RTP.</p>
+        <p data-id-html="Informasi yang Anda tukarkan mempunyai banyak bentuk - email, gambar, database, laporan - dan masing-masing jenis menyebar dengan sendirinya. &lt;b&gt;protokol&lt;/b&gt;.">The information you exchange takes many forms — an e-mail, a picture, a database, a report — and each kind travels by its own <b>protocol</b>.</p>
+        <p data-id-html="E-mail melalui SMTP, pesan instan melalui XMPP, berbagi file melalui FTP atau BitTorrent, berita melalui NNTP, suara melalui VoIP dengan SIP dan RTP.">E-mail via SMTP, instant messaging via XMPP, file sharing via FTP or BitTorrent, news via NNTP, voice via VoIP with SIP and RTP.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="web">
       <div class="card">
-        <p>The <b>Web</b> is only one way of communicating using the Internet — reached with a browser such as Firefox, Chrome, Opera or Internet Explorer.</p>
-        <p>The Web runs on HTTP. Its secure version, <b>HTTPS</b>, uses Transport Layer Security (TLS) encryption to protect your communications.</p>
+        <p data-id-html="Itu &lt;b&gt;jaring&lt;/b&gt; hanyalah salah satu cara berkomunikasi menggunakan Internet — dicapai dengan browser seperti Firefox, Chrome, Opera atau Internet Explorer.">The <b>Web</b> is only one way of communicating using the Internet — reached with a browser such as Firefox, Chrome, Opera or Internet Explorer.</p>
+        <p data-id-html="Web berjalan pada HTTP. Versi amannya, &lt;b&gt;HTTPS&lt;/b&gt;, menggunakan enkripsi Transport Layer Security (TLS) untuk melindungi komunikasi Anda.">The Web runs on HTTP. Its secure version, <b>HTTPS</b>, uses Transport Layer Security (TLS) encryption to protect your communications.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="journey">
       <div class="card">
-        <p>Follow a website visit: you type the address, a DNS server returns the IP, your browser connects, and the request passes from router to router until it finds the right computer.</p>
-        <p>Each device along the path is a <b>hop</b> — usually between 5 and 30 of them. The data to display the page travels back the same way.</p>
+        <p data-id-html="Ikuti kunjungan situs web: Anda mengetik alamatnya, server DNS mengembalikan IP, browser Anda terhubung, dan permintaan diteruskan dari router ke router hingga menemukan komputer yang tepat.">Follow a website visit: you type the address, a DNS server returns the IP, your browser connects, and the request passes from router to router until it finds the right computer.</p>
+        <p data-id-html="Setiap perangkat di sepanjang jalur adalah a &lt;b&gt;melompat&lt;/b&gt; — biasanya antara 5 dan 30 buah. Data untuk menampilkan halaman dikirim kembali dengan cara yang sama.">Each device along the path is a <b>hop</b> — usually between 5 and 30 of them. The data to display the page travels back the same way.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="censorship">
       <div class="card">
-        <p>Normally all this is hidden. It matters when someone interferes: <b>firewalls</b> intentionally prevent certain communication, and DNS servers can be abused as censoring mechanisms by returning the wrong address.</p>
-        <p>Censorship can occur at whole networks, domains, individual protocols, or specific content. Understanding the technique used helps you choose the right counter-measure.</p>
+        <p data-id-html="Biasanya semua ini disembunyikan. Penting ketika seseorang ikut campur: &lt;b&gt;firewall&lt;/b&gt; sengaja mencegah komunikasi tertentu, dan server DNS dapat disalahgunakan sebagai mekanisme sensor dengan mengembalikan alamat yang salah.">Normally all this is hidden. It matters when someone interferes: <b>firewalls</b> intentionally prevent certain communication, and DNS servers can be abused as censoring mechanisms by returning the wrong address.</p>
+        <p data-id-html="Sensor dapat terjadi di seluruh jaringan, domain, protokol individual, atau konten tertentu. Memahami teknik yang digunakan membantu Anda memilih tindakan balasan yang tepat.">Censorship can occur at whole networks, domains, individual protocols, or specific content. Understanding the technique used helps you choose the right counter-measure.</p>
       </div>
     </section>
     <section class="step" id="step-14" data-key="ports">
       <div class="card">
-        <p>Protocols are <b>layered</b>: HTTPS relies on TLS for encryption, TLS relies on TCP so nothing is lost, and TCP relies on IP for delivery.</p>
-        <p>Numbered <b>ports</b> tell a computer which software handles each connection: 80 for the Web, 443 for secure Web, 53 for DNS, 25 for sending e-mail. Any data could use any port — but the defaults make the net usable.</p>
+        <p data-id-html="Protokol adalah &lt;b&gt;berlapis&lt;/b&gt;: HTTPS mengandalkan TLS untuk enkripsi, TLS mengandalkan TCP sehingga tidak ada yang hilang, dan TCP mengandalkan IP untuk pengiriman.">Protocols are <b>layered</b>: HTTPS relies on TLS for encryption, TLS relies on TCP so nothing is lost, and TCP relies on IP for delivery.</p>
+        <p data-id-html="Bernomor &lt;b&gt;&lt;/b&gt; beri tahu komputer perangkat lunak mana yang menangani setiap koneksi: 80 untuk Web, 443 untuk Web aman, 53 untuk DNS, 25 untuk mengirim email. Data apa pun dapat menggunakan port apa pun — tetapi port defaultnya membuat jaringan dapat digunakan.">Numbered <b>ports</b> tell a computer which software handles each connection: 80 for the Web, 443 for secure Web, 53 for DNS, 25 for sending e-mail. Any data could use any port — but the defaults make the net usable.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 45 ("How The Net Works") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch44/">← Chapter 44: Faq</a> · <a href="../ch46/">Chapter 46: Glossary →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 45 (&quot;Bagaimana Jaringan Bekerja&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 45 ("How The Net Works") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch44/&quot;&gt;← Bab 44: Tanya Jawab&lt;/a&gt; · &lt;a href=&quot;../ch46/&quot;&gt;Bab 46: Glosarium →&lt;/a&gt;"><a href="../ch44/">← Chapter 44: Faq</a> · <a href="../ch46/">Chapter 46: Glossary →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

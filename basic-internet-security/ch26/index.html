@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 26: Creating Your PGP Keys</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 26: Membuat Kunci PGP Anda">Basic Internet Security — Chapter 26: Creating Your PGP Keys</title>
 <meta name="description" content="A Papermorph scroll story from chapter 26 of Basic Internet Security (FLOSS Manuals): creating your PGP key pair with the Enigmail setup wizard, including the passphrase rules and the revocation certificate.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch25/">← Chapter 25</a> · <a href="../ch27/">Chapter 27 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 26 — Creating Your PGP Keys</p>
-  <p class="dek">The Enigmail setup wizard walks you through signing, encryption choices, a passphrase, and your first key-pair.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch26-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch25/" data-id-html="← Bab 25">← Chapter 25</a> · <a href="../ch27/" data-id-html="Bab 27 →">Chapter 27 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 26 — Membuat Kunci PGP Anda">FLOSS Manuals · Chapter 26 — Creating Your PGP Keys</p>
+  <p class="dek" data-id-html="Wizard pengaturan Enigmail memandu Anda melalui penandatanganan, pilihan enkripsi, frasa sandi, dan pasangan kunci pertama Anda.">The Enigmail setup wizard walks you through signing, encryption choices, a passphrase, and your first key-pair.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch26-narration.mp3" data-id-src="../audio-id/ch26-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="wizard">
       <div class="card">
-        <p>You are now ready to start encrypting your mails with PGP, using <b>Enigmail within Thunderbird</b>.</p>
-        <p>Enigmail comes with a wizard for the initial setup and creating your key pair. Start it any time via <b>OpenPGP &gt; Setup Wizard</b> — and read every window carefully.</p>
+        <p data-id-html="Anda sekarang siap untuk mulai mengenkripsi email Anda dengan PGP, menggunakan &lt;b&gt;Enigmail dalam Thunderbird&lt;/b&gt;.">You are now ready to start encrypting your mails with PGP, using <b>Enigmail within Thunderbird</b>.</p>
+        <p data-id-html="Enigmail dilengkapi dengan wizard untuk pengaturan awal dan membuat pasangan kunci Anda. Mulai kapan saja melalui &lt;b&gt;OpenPGP &gt; Panduan Pengaturan&lt;/b&gt; — dan baca setiap jendela dengan cermat.">Enigmail comes with a wizard for the initial setup and creating your key pair. Start it any time via <b>OpenPGP &gt; Setup Wizard</b> — and read every window carefully.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="sign">
       <div class="card">
-        <p>The wizard asks whether you want to <b>sign all your outgoing mail</b>.</p>
-        <p>If you do not sign everything, you must specify per recipient. Signing all your messages is a good choice.</p>
+        <p data-id-html="Wizard bertanya apakah Anda mau &lt;b&gt;menandatangani semua surat keluar Anda&lt;/b&gt;.">The wizard asks whether you want to <b>sign all your outgoing mail</b>.</p>
+        <p data-id-html="Jika Anda tidak menandatangani semuanya, Anda harus menentukan per penerima. Menandatangani semua pesan Anda adalah pilihan yang baik.">If you do not sign everything, you must specify per recipient. Signing all your messages is a good choice.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="encrypt">
       <div class="card">
-        <p>Next: <b>encrypt all outgoing mail?</b> Unlike signing, encryption requires the recipient to have PGP software installed.</p>
-        <p>Answer <b>no</b>, so you can still send normal mails. Only say yes if you want to prevent Thunderbird from ever sending unencrypted mail.</p>
+        <p data-id-html="Berikutnya: &lt;b&gt;mengenkripsi semua surat keluar?&lt;/b&gt; Berbeda dengan penandatanganan, enkripsi mengharuskan penerima untuk menginstal perangkat lunak PGP.">Next: <b>encrypt all outgoing mail?</b> Unlike signing, encryption requires the recipient to have PGP software installed.</p>
+        <p data-id-html="Menjawab &lt;b&gt;TIDAK&lt;/b&gt;, sehingga Anda masih dapat mengirim email seperti biasa. Katakan ya hanya jika Anda ingin mencegah Thunderbird mengirimkan email yang tidak terenkripsi.">Answer <b>no</b>, so you can still send normal mails. Only say yes if you want to prevent Thunderbird from ever sending unencrypted mail.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="format">
       <div class="card">
-        <p>The wizard asks if it can change some <b>mail formatting settings</b> to better work with PGP. Answering yes is a good choice.</p>
-        <p>The only serious thing it prevents is sending <b>HTML mail</b> messages.</p>
+        <p data-id-html="Penyihir bertanya apakah itu dapat mengubah beberapa hal &lt;b&gt;pengaturan pemformatan surat&lt;/b&gt; untuk bekerja lebih baik dengan PGP. Menjawab ya adalah pilihan yang baik.">The wizard asks if it can change some <b>mail formatting settings</b> to better work with PGP. Answering yes is a good choice.</p>
+        <p data-id-html="Satu-satunya hal serius yang dicegahnya adalah pengiriman &lt;b&gt;surat HTML&lt;/b&gt; pesan.">The only serious thing it prevents is sending <b>HTML mail</b> messages.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="passphrase">
       <div class="card">
-        <p>Now create the keys: select your mail account, and give a <b>passphrase</b> — a new password that protects your private key.</p>
-        <p>Remember it: lose it and you cannot read your own encrypted mail. Make it strong — at least 8 characters, no dictionary words, and unique to this purpose.</p>
+        <p data-id-html="Sekarang buat kuncinya: pilih akun email Anda, dan berikan a &lt;b&gt;frasa sandi&lt;/b&gt; — kata sandi baru yang melindungi kunci pribadi Anda.">Now create the keys: select your mail account, and give a <b>passphrase</b> — a new password that protects your private key.</p>
+        <p data-id-html="Ingat: hilangkan dan Anda tidak dapat membaca email terenkripsi Anda sendiri. Buatlah kuat — setidaknya 8 karakter, tanpa kata kamus, dan unik untuk tujuan ini.">Remember it: lose it and you cannot read your own encrypted mail. Make it strong — at least 8 characters, no dictionary words, and unique to this purpose.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="summary">
       <div class="card">
-        <p>The wizard wraps up what actions it will take to enable PGP encryption for your account.</p>
-        <p>If you are satisfied with the options you chose in the previous windows, click <b>Next</b>.</p>
+        <p data-id-html="Wizard merangkum tindakan apa yang diperlukan untuk mengaktifkan enkripsi PGP untuk akun Anda.">The wizard wraps up what actions it will take to enable PGP encryption for your account.</p>
+        <p data-id-html="Jika Anda puas dengan opsi yang Anda pilih di jendela sebelumnya, klik &lt;b&gt;Berikutnya&lt;/b&gt;.">If you are satisfied with the options you chose in the previous windows, click <b>Next</b>.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="creating">
       <div class="card">
-        <p>Your keys are being created by the wizard. <b>Have some patience</b> — the progress bar fills slowly to the right.</p>
-        <p>The wizard tells you when the keys have been successfully created. Then click Next again.</p>
+        <p data-id-html="Kunci Anda sedang dibuat oleh wizard. &lt;b&gt;Bersabarlah&lt;/b&gt; — bilah kemajuan terisi perlahan ke kanan.">Your keys are being created by the wizard. <b>Have some patience</b> — the progress bar fills slowly to the right.</p>
+        <p data-id-html="Wizard memberitahu Anda ketika kunci telah berhasil dibuat. Kemudian klik Berikutnya lagi.">The wizard tells you when the keys have been successfully created. Then click Next again.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="revocation">
       <div class="card">
-        <p>You now have your own PGP key-pair. The wizard asks if you also want a <b>revocation certificate</b>.</p>
-        <p>Think of it as a <b>kill switch</b> for your PGP identity: it tells others your key pair is no longer valid — for new keys, or if the old pair was compromised.</p>
+        <p data-id-html="Anda sekarang memiliki pasangan kunci PGP Anda sendiri. Wizard menanyakan apakah Anda juga menginginkan a &lt;b&gt;sertifikat pencabutan&lt;/b&gt;.">You now have your own PGP key-pair. The wizard asks if you also want a <b>revocation certificate</b>.</p>
+        <p data-id-html="Anggap saja sebagai &lt;b&gt;tombol pemutus&lt;/b&gt; untuk identitas PGP Anda: ini memberi tahu orang lain bahwa pasangan kunci Anda tidak lagi valid — untuk kunci baru, atau jika pasangan kunci lama telah disusupi.">Think of it as a <b>kill switch</b> for your PGP identity: it tells others your key pair is no longer valid — for new keys, or if the old pair was compromised.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="save">
       <div class="card">
-        <p>It is a good idea to create the certificate and keep it somewhere safe. Click <b>Generate Certificate</b> — or Skip.</p>
-        <p>Choose where to save it, and rename it to something sensible like <b>my_revocation_certificate</b>. Click Save.</p>
+        <p data-id-html="Merupakan ide bagus untuk membuat sertifikat dan menyimpannya di tempat yang aman. Klik &lt;b&gt;Hasilkan Sertifikat&lt;/b&gt; — atau Lewati.">It is a good idea to create the certificate and keep it somewhere safe. Click <b>Generate Certificate</b> — or Skip.</p>
+        <p data-id-html="Pilih tempat untuk menyimpannya, dan ganti nama menjadi sesuatu yang masuk akal &lt;b&gt;sertifikat_pencabutan_saya&lt;/b&gt;. Klik Simpan.">Choose where to save it, and rename it to something sensible like <b>my_revocation_certificate</b>. Click Save.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="stored">
       <div class="card">
-        <p>The wizard informs you the certificate has been <b>successfully stored</b>.</p>
-        <p>Keep that file safe: it is the only way to retire this key pair if something goes wrong later.</p>
+        <p data-id-html="Wizard memberi tahu Anda bahwa sertifikat telah ada &lt;b&gt;berhasil disimpan&lt;/b&gt;.">The wizard informs you the certificate has been <b>successfully stored</b>.</p>
+        <p data-id-html="Simpan file tersebut dengan aman: ini adalah satu-satunya cara untuk menghentikan pasangan kunci ini jika terjadi kesalahan di kemudian hari.">Keep that file safe: it is the only way to retire this key pair if something goes wrong later.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="done">
       <div class="card">
-        <p>The wizard informs you it has <b>completed its setup</b>.</p>
-        <p>Congratulations — you now have a fully PGP-configured mail client.</p>
+        <p data-id-html="Wizard memberi tahu Anda bahwa itu ada &lt;b&gt;menyelesaikan pengaturannya&lt;/b&gt;.">The wizard informs you it has <b>completed its setup</b>.</p>
+        <p data-id-html="Selamat — Anda sekarang memiliki klien email yang dikonfigurasi sepenuhnya dengan PGP.">Congratulations — you now have a fully PGP-configured mail client.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="next">
       <div class="card">
-        <p>In the next chapter: how to <b>manage your keys, sign messages and do encryption</b>.</p>
-        <p>Thunderbird can help you do a lot of these things automatically.</p>
+        <p data-id-html="Di bab berikutnya: bagaimana caranya &lt;b&gt;kelola kunci Anda, tanda tangani pesan, dan lakukan enkripsi&lt;/b&gt;.">In the next chapter: how to <b>manage your keys, sign messages and do encryption</b>.</p>
+        <p data-id-html="Thunderbird dapat membantu Anda melakukan banyak hal ini secara otomatis.">Thunderbird can help you do a lot of these things automatically.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 26 ("Creating Your PGP Keys") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch25/">← Chapter 25: Installing PGP on Ubuntu</a> · <a href="../ch27/">Chapter 27: Daily PGP Usage →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 26 (&quot;Membuat Kunci PGP Anda&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 26 ("Creating Your PGP Keys") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch25/&quot;&gt;← Bab 25: Menginstal PGP di Ubuntu&lt;/a&gt; · &lt;a href=&quot;../ch27/&quot;&gt;Bab 27: Penggunaan PGP Harian →&lt;/a&gt;"><a href="../ch25/">← Chapter 25: Installing PGP on Ubuntu</a> · <a href="../ch27/">Chapter 27: Daily PGP Usage →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

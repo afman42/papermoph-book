@@ -51,72 +51,105 @@
 <body>
 <header>
   <h1>Papermorph Book</h1>
-  <p>Koleksi buku yang diubah menjadi pengalaman web interaktif dengan narasi suara (Papermorph).</p>
+  <p data-en-html="A collection of books turned into interactive web experiences with voice narration (Papermorph).">Koleksi buku yang diubah menjadi pengalaman web interaktif dengan narasi suara (Papermorph).</p>
 </header>
 <main>
   <article class="book">
     <h2>Basic Internet Security</h2>
     <p class="author">FLOSS Manuals</p>
-    <span class="units">46 unit</span>
-    <a href="./basic-internet-security/">Baca buku →</a>
+    <span class="units" data-en-html="46 units">46 unit</span>
+    <a href="./basic-internet-security/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Defying Gravity</h2>
     <p class="author">Paul Schatzkin</p>
-    <span class="units">83 unit</span>
-    <a href="./defying-gravity/">Baca buku →</a>
+    <span class="units" data-en-html="83 units">83 unit</span>
+    <a href="./defying-gravity/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Electroculture</h2>
     <p class="author">Justin Christofleau (1927)</p>
-    <span class="units">16 unit</span>
-    <a href="./electroculture/">Baca buku →</a>
+    <span class="units" data-en-html="16 units">16 unit</span>
+    <a href="./electroculture/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Developer Experience</h2>
     <p class="author">Addy Osmani</p>
-    <span class="units">11 unit</span>
-    <a href="./developer-experience/">Baca buku →</a>
+    <span class="units" data-en-html="11 units">11 unit</span>
+    <a href="./developer-experience/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Palestine Speaks</h2>
     <p class="author">eds. Cate Malek &amp; Mateo Hoke</p>
-    <span class="units">18 unit</span>
-    <a href="./palestine-speaks/">Baca buku →</a>
+    <span class="units" data-en-html="18 units">18 unit</span>
+    <a href="./palestine-speaks/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>The Palestine Laboratory</h2>
     <p class="author">Antony Loewenstein</p>
-    <span class="units">9 unit</span>
-    <a href="./palestine-laboratory/">Baca buku →</a>
+    <span class="units" data-en-html="9 units">9 unit</span>
+    <a href="./palestine-laboratory/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Ten Myths About Israel</h2>
     <p class="author">Ilan Pappe</p>
-    <span class="units">13 unit</span>
-    <a href="./ten-myths-about-israel/">Baca buku →</a>
+    <span class="units" data-en-html="13 units">13 unit</span>
+    <a href="./ten-myths-about-israel/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>The Case for Sanctions Against Israel</h2>
     <p class="author">ed. Audrea Lim</p>
-    <span class="units">27 unit</span>
-    <a href="./the-case-for-sanctions-against-israel/">Baca buku →</a>
+    <span class="units" data-en-html="27 units">27 unit</span>
+    <a href="./the-case-for-sanctions-against-israel/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>Blaming the Victims</h2>
     <p class="author">eds. Edward W. Said &amp; Christopher Hitchens</p>
-    <span class="units">12 unit</span>
-    <a href="./blaming-the-victims/">Baca buku →</a>
+    <span class="units" data-en-html="12 units">12 unit</span>
+    <a href="./blaming-the-victims/" data-en-html="Read the book →">Baca buku →</a>
   </article>
   <article class="book">
     <h2>The Punishment of Gaza</h2>
     <p class="author">Gideon Levy</p>
-    <span class="units">42 unit</span>
-    <a href="./the-punishment-of-gaza/">Baca buku →</a>
+    <span class="units" data-en-html="42 units">42 unit</span>
+    <a href="./the-punishment-of-gaza/" data-en-html="Read the book →">Baca buku →</a>
   </article>
 </main>
 <footer>
-  <p>Setiap buku adalah scroll story per bab dengan narasi Edge TTS berbahasa Inggris, dibuat dengan skill Papermorph.</p>
+  <p data-en-html="Each book is a per-chapter scroll story with Edge TTS narration, made with the Papermorph skill. Text and narration are available in English and Indonesian.">Setiap buku adalah scroll story per bab dengan narasi Edge TTS berbahasa Inggris, dibuat dengan skill Papermorph.</p>
 </footer>
+
+<script>
+/* Papermorph i18n (root catalog): EN/ID toggle, shared localStorage key. */
+(function () {
+  var KEY = 'papermorph-lang';
+  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function apply(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-en-html]').forEach(function (el) {
+      if (el.__idHtml === undefined) el.__idHtml = el.innerHTML;
+      el.innerHTML = (l === 'en') ? el.getAttribute('data-en-html') : el.__idHtml;
+    });
+    document.querySelectorAll('.pm-lang-btn').forEach(function (b) {
+      b.classList.toggle('pm-on', b.dataset.lang === l);
+    });
+  }
+  var st = document.createElement('style');
+  st.textContent = '.pm-lang{position:fixed;right:12px;bottom:12px;z-index:9999;display:flex;gap:4px;background:rgba(20,20,20,.55);padding:4px;border-radius:999px}' +
+    '.pm-lang-btn{border:0;cursor:pointer;font:600 12px/1 sans-serif;letter-spacing:.05em;color:#eee;background:transparent;padding:6px 10px;border-radius:999px}' +
+    '.pm-lang-btn.pm-on{background:#e8b34b;color:#1c1915}';
+  document.head.appendChild(st);
+  var wrap = document.createElement('div');
+  wrap.className = 'pm-lang';
+  wrap.innerHTML = '<button type="button" class="pm-lang-btn" data-lang="en">EN</button><button type="button" class="pm-lang-btn" data-lang="id">ID</button>';
+  document.body.appendChild(wrap);
+  wrap.addEventListener('click', function (e) {
+    var b = e.target.closest('.pm-lang-btn'); if (!b) return;
+    try { localStorage.setItem(KEY, b.dataset.lang); } catch (err) {}
+    apply(b.dataset.lang);
+  });
+  apply(saved() || 'id');
+})();
+</script>
 </body>
 </html>

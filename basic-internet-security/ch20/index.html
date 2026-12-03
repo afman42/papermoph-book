@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 20: Setting Up Thunderbird to Use Secure Connections</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 20: Menyiapkan Thunderbird untuk Menggunakan Koneksi Aman">Basic Internet Security — Chapter 20: Setting Up Thunderbird to Use Secure Connections</title>
 <meta name="description" content="A Papermorph scroll story from chapter 20 of Basic Internet Security (FLOSS Manuals): the right way to connect Thunderbird to your mail servers — SSL/TLS, STARTTLS, manual setup and testing.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch19/">← Chapter 19</a> · <a href="../ch21/">Chapter 21 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 20 — Setting Up Thunderbird to Use Secure Connections</p>
-  <p class="dek">The type of connection to your mail server is the most fundamental choice in e-mail security.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch20-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch19/" data-id-html="← Bab 19">← Chapter 19</a> · <a href="../ch21/" data-id-html="Bab 21 →">Chapter 21 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 20 — Menyiapkan Thunderbird untuk Menggunakan Koneksi Aman">FLOSS Manuals · Chapter 20 — Setting Up Thunderbird to Use Secure Connections</p>
+  <p class="dek" data-id-html="Jenis koneksi ke server email Anda adalah pilihan paling mendasar dalam keamanan email.">The type of connection to your mail server is the most fundamental choice in e-mail security.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch20-narration.mp3" data-id-src="../audio-id/ch20-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="rightway">
       <div class="card">
-        <p>There is a right (secure) way to configure your connection to your provider's mail servers — and a wrong (insecure) way.</p>
-        <p>The most fundamental aspect of e-mail security is the <b>type of connection</b> you make to the mail server.</p>
+        <p data-id-html="Ada cara yang benar (aman) untuk mengonfigurasi koneksi Anda ke server email penyedia Anda — dan ada cara yang salah (tidak aman).">There is a right (secure) way to configure your connection to your provider's mail servers — and a wrong (insecure) way.</p>
+        <p data-id-html="Aspek paling mendasar dari keamanan email adalah &lt;b&gt;jenis koneksi&lt;/b&gt; Anda buat ke server email.">The most fundamental aspect of e-mail security is the <b>type of connection</b> you make to the mail server.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="ssl">
       <div class="card">
-        <p>Whenever possible, connect using <b>SSL</b> (Secure Socket Layer) and <b>TLS</b> (Transport Layer Security). They stop your own system and every point in between from intercepting your password — and stop eavesdroppers reading your messages.</p>
-        <p>A sealed tunnel between your computer and the server.</p>
+        <p data-id-html="Jika memungkinkan, sambungkan menggunakan &lt;b&gt;SSL&lt;/b&gt; (Lapisan Soket Aman) dan &lt;b&gt;TLS&lt;/b&gt; (Keamanan Lapisan Transportasi). Mereka menghentikan sistem Anda sendiri dan setiap titik di antaranya untuk mencegat kata sandi Anda — dan menghentikan penyadap membaca pesan Anda.">Whenever possible, connect using <b>SSL</b> (Secure Socket Layer) and <b>TLS</b> (Transport Layer Security). They stop your own system and every point in between from intercepting your password — and stop eavesdroppers reading your messages.</p>
+        <p data-id-html="Terowongan tertutup antara komputer Anda dan server.">A sealed tunnel between your computer and the server.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="starttls">
       <div class="card">
-        <p><b>STARTTLS</b>, another option in the account settings, is a variation of SSL/TLS.</p>
-        <p>Either way, the connection itself is encrypted — that is what matters.</p>
+        <p data-id-html="&lt;b&gt;MULAI&lt;/b&gt;, opsi lain dalam pengaturan akun, adalah variasi SSL/TLS."><b>STARTTLS</b>, another option in the account settings, is a variation of SSL/TLS.</p>
+        <p data-id-html="Apa pun pilihannya, koneksinya sendiri dienkripsi — itulah yang penting.">Either way, the connection itself is encrypted — that is what matters.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="halfway">
       <div class="card">
-        <p>But these protocols secure only the connection between your computer and the mail server. They do <b>not</b> secure the channel all the way to the recipient.</p>
-        <p>Once servers forward the message for delivery, it may be intercepted and read on the way to the recipient.</p>
+        <p data-id-html="Namun protokol ini hanya mengamankan koneksi antara komputer Anda dan server email. Mereka melakukannya &lt;b&gt;bukan&lt;/b&gt; mengamankan saluran sampai ke penerima.">But these protocols secure only the connection between your computer and the mail server. They do <b>not</b> secure the channel all the way to the recipient.</p>
+        <p data-id-html="Setelah server meneruskan pesan untuk dikirimkan, pesan tersebut mungkin disadap dan dibaca dalam perjalanan ke penerima.">Once servers forward the message for delivery, it may be intercepted and read on the way to the recipient.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="pgp">
       <div class="card">
-        <p>That second half is where <b>PGP</b> (Pretty Good Privacy) comes in — described in the next chapter.</p>
-        <p>First step first: a secure connection between your system and the mail servers.</p>
+        <p data-id-html="Babak kedua adalah tempatnya &lt;b&gt;PGP&lt;/b&gt; (Privasi Cukup Bagus) hadir — dijelaskan di bab berikutnya.">That second half is where <b>PGP</b> (Pretty Good Privacy) comes in — described in the next chapter.</p>
+        <p data-id-html="Langkah pertama yang pertama: koneksi aman antara sistem Anda dan server email.">First step first: a secure connection between your system and the mail servers.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="details">
       <div class="card">
-        <p>Thunderbird tries to determine the connection parameters for you, but it does not know every provider. If yours is unknown, you need: <b>username, password</b>, the incoming server (name, POP or IMAP, port, security protocol) and the outgoing server (name, port, security protocol).</p>
-        <p>Your hosting provider should have supplied these — or they are on their support pages.</p>
+        <p data-id-html="Thunderbird mencoba menentukan parameter koneksi untuk Anda, tetapi tidak semua penyedia tahu. Jika milik Anda tidak diketahui, Anda memerlukan: &lt;b&gt;nama pengguna, kata sandi&lt;/b&gt;, server masuk (nama, POP atau IMAP, port, protokol keamanan) dan server keluar (nama, port, protokol keamanan).">Thunderbird tries to determine the connection parameters for you, but it does not know every provider. If yours is unknown, you need: <b>username, password</b>, the incoming server (name, POP or IMAP, port, security protocol) and the outgoing server (name, port, security protocol).</p>
+        <p data-id-html="Penyedia hosting Anda seharusnya menyediakan ini — atau mereka ada di halaman dukungan mereka.">Your hosting provider should have supplied these — or they are on their support pages.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="gmail">
       <div class="card">
-        <p>The book's example uses Gmail. First prepare the account: log in to Gmail in your browser, open Settings, go to the <b>Forwarding and POP/IMAP</b> tab, click Enable IMAP, then Save Changes.</p>
-        <p>Not on Gmail? Skip this step.</p>
+        <p data-id-html="Contoh buku ini menggunakan Gmail. Pertama persiapkan akun: masuk ke Gmail di browser Anda, buka Pengaturan, buka &lt;b&gt;Penerusan dan POP/IMAP&lt;/b&gt; tab, klik Aktifkan IMAP, lalu Simpan Perubahan.">The book's example uses Gmail. First prepare the account: log in to Gmail in your browser, open Settings, go to the <b>Forwarding and POP/IMAP</b> tab, click Enable IMAP, then Save Changes.</p>
+        <p data-id-html="Tidak di Gmail? Lewati langkah ini.">Not on Gmail? Skip this step.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="wizard">
       <div class="card">
-        <p>At first start, Thunderbird runs a step-by-step setup (also under File | New | Mail Account). Enter your name, e-mail address and password, then Continue.</p>
-        <p>The name does <b>not</b> have to be your real name — it is simply what recipients see.</p>
+        <p data-id-html="Saat pertama kali dijalankan, Thunderbird menjalankan pengaturan langkah demi langkah (juga di bawah File | New | Mail Account). Masukkan nama, alamat email, dan kata sandi Anda, lalu Lanjutkan.">At first start, Thunderbird runs a step-by-step setup (also under File | New | Mail Account). Enter your name, e-mail address and password, then Continue.</p>
+        <p data-id-html="Namanya memang demikian &lt;b&gt;bukan&lt;/b&gt; harus nama asli Anda — itulah yang dilihat penerima.">The name does <b>not</b> have to be your real name — it is simply what recipients see.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="detect">
       <div class="card">
-        <p>Thunderbird then tries to detect the server settings. Check the protocol shown beside the server names: it should be <b>SSL/TLS or STARTTLS</b>.</p>
-        <p>Otherwise your connection is insecure — go to manual setup. When satisfied, click Create account.</p>
+        <p data-id-html="Thunderbird kemudian mencoba mendeteksi pengaturan server. Periksa protokol yang ditampilkan di samping nama server: seharusnya begitu &lt;b&gt;SSL/TLS atau STARTTLS&lt;/b&gt;.">Thunderbird then tries to detect the server settings. Check the protocol shown beside the server names: it should be <b>SSL/TLS or STARTTLS</b>.</p>
+        <p data-id-html="Jika tidak, koneksi Anda tidak aman — buka pengaturan manual. Jika sudah puas, klik Buat akun.">Otherwise your connection is insecure — go to manual setup. When satisfied, click Create account.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="manual">
       <div class="card">
-        <p>In Account Settings, under Server Settings, enter the incoming IMAP server name and select <b>SSL/TLS</b> under Connection security. This enforces encryption.</p>
-        <p>Do not be scared by “Normal password”: the password is encrypted by the secured connection itself.</p>
+        <p data-id-html="Di Pengaturan Akun, di bawah Pengaturan Server, masukkan nama server IMAP masuk dan pilih &lt;b&gt;SSL/TLS&lt;/b&gt; di bawah Keamanan koneksi. Ini memberlakukan enkripsi.">In Account Settings, under Server Settings, enter the incoming IMAP server name and select <b>SSL/TLS</b> under Connection security. This enforces encryption.</p>
+        <p data-id-html="Jangan takut dengan “Kata sandi normal”: kata sandi dienkripsi oleh koneksi aman itu sendiri.">Do not be scared by “Normal password”: the password is encrypted by the secured connection itself.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="outgoing">
       <div class="card">
-        <p>Finally, configure the outgoing server: click Outgoing Server (SMTP) in the left panel and again select <b>SSL/TLS</b> under Connection security.</p>
-        <p>The port will default to 465 — generally, do not change it.</p>
+        <p data-id-html="Terakhir, konfigurasikan server keluar: klik Server Keluar (SMTP) di panel kiri dan pilih lagi &lt;b&gt;SSL/TLS&lt;/b&gt; di bawah Keamanan koneksi.">Finally, configure the outgoing server: click Outgoing Server (SMTP) in the left panel and again select <b>SSL/TLS</b> under Connection security.</p>
+        <p data-id-html="Porta akan default ke 465 — secara umum, jangan mengubahnya.">The port will default to 465 — generally, do not change it.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="test">
       <div class="card">
-        <p>Test the setup by sending and receiving mail. If the provider does not support SSL/TLS, you will get an error — switch Connection security to <b>STARTTLS</b> and try again.</p>
-        <p>If that also fails, ask the provider for another secure way to connect. If they offer none: complain, and seriously consider switching providers. You can revisit these screens any time via Account Settings.</p>
+        <p data-id-html="Uji pengaturan dengan mengirim dan menerima email. Jika penyedia tidak mendukung SSL/TLS, Anda akan mendapatkan kesalahan — alihkan Keamanan koneksi ke &lt;b&gt;MULAI&lt;/b&gt; dan coba lagi.">Test the setup by sending and receiving mail. If the provider does not support SSL/TLS, you will get an error — switch Connection security to <b>STARTTLS</b> and try again.</p>
+        <p data-id-html="Jika cara ini juga gagal, tanyakan kepada penyedia cara lain yang aman untuk terhubung. Jika mereka tidak menawarkan apa pun: keluhkan, dan pertimbangkan secara serius untuk beralih penyedia layanan. Anda dapat mengunjungi kembali layar ini kapan saja melalui Pengaturan Akun.">If that also fails, ask the provider for another secure way to connect. If they offer none: complain, and seriously consider switching providers. You can revisit these screens any time via Account Settings.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 20 ("Setting Up Thunderbird to Use Secure Connections") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch19/">← Chapter 19: Using Thunderbird</a> · <a href="../ch21/">Chapter 21: Some Additional Security Settings →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 20 (&quot;Menyiapkan Thunderbird untuk Menggunakan Koneksi Aman&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 20 ("Setting Up Thunderbird to Use Secure Connections") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch19/&quot;&gt;← Bab 19: Menggunakan Thunderbird&lt;/a&gt; · &lt;a href=&quot;../ch21/&quot;&gt;Bab 21: Beberapa Pengaturan Keamanan Tambahan →&lt;/a&gt;"><a href="../ch19/">← Chapter 19: Using Thunderbird</a> · <a href="../ch21/">Chapter 21: Some Additional Security Settings →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

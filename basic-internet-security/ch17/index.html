@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 17: What Is Tor?</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 17: Apa Itu Tor?">Basic Internet Security — Chapter 17: What Is Tor?</title>
 <meta name="description" content="A Papermorph scroll story from chapter 17 of Basic Internet Security (FLOSS Manuals): how Tor hides where traffic comes from, where its limits lie, and how to install and check the Tor Browser Bundle.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch16/">← Chapter 16</a> · <a href="../ch18/">Chapter 18 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 17 — What Is Tor?</p>
-  <p class="dek">A message wrapped in layers, peeled one relay at a time — anonymity with clear limits.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch17-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch16/" data-id-html="← Bab 16">← Chapter 16</a> · <a href="../ch18/" data-id-html="Bab 18 →">Chapter 18 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 17 — Apa Itu Tor?">FLOSS Manuals · Chapter 17 — What Is Tor?</p>
+  <p class="dek" data-id-html="Sebuah pesan terbungkus berlapis-lapis, dikupas satu per satu - anonimitas dengan batasan yang jelas.">A message wrapped in layers, peeled one relay at a time — anonymity with clear limits.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch17-narration.mp3" data-id-src="../audio-id/ch17-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,94 +26,96 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="layers">
       <div class="card">
-        <p>Tor is a system for online <b>anonymity</b>: client software plus a network of servers that hide where a user is, and other details that could identify them.</p>
-        <p>Imagine a message wrapped in several layers of protection. Every server takes off one layer — and with it, deletes the sender information of the server before it.</p>
+        <p data-id-html="Tor adalah sistem untuk online &lt;b&gt;anonimitas&lt;/b&gt;: perangkat lunak klien ditambah jaringan server yang menyembunyikan lokasi pengguna, dan detail lain yang dapat mengidentifikasi mereka.">Tor is a system for online <b>anonymity</b>: client software plus a network of servers that hide where a user is, and other details that could identify them.</p>
+        <p data-id-html="Bayangkan sebuah pesan yang dibungkus dengan beberapa lapisan perlindungan. Setiap server melepaskan satu lapisan — dan dengan itu, menghapus informasi pengirim dari server sebelumnya.">Imagine a message wrapped in several layers of protection. Every server takes off one layer — and with it, deletes the sender information of the server before it.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="trace">
       <div class="card">
-        <p>That makes traffic much harder to trace back to the user: website visits, online posts, instant messages and other communication.</p>
-        <p>The software is open source and the network is free of charge to use.</p>
+        <p data-id-html="Hal ini membuat lalu lintas lebih sulit dilacak kembali ke pengguna: kunjungan situs web, postingan online, pesan instan, dan komunikasi lainnya.">That makes traffic much harder to trace back to the user: website visits, online posts, instant messages and other communication.</p>
+        <p data-id-html="Perangkat lunak ini bersifat open source dan jaringannya gratis untuk digunakan.">The software is open source and the network is free of charge to use.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="freedom">
       <div class="card">
-        <p>The point is to protect <b>personal freedom, privacy and confidential business</b>, by keeping internet activity from being monitored.</p>
-        <p>Tor hides the route. What it cannot do comes next.</p>
+        <p data-id-html="Intinya adalah untuk melindungi &lt;b&gt;kebebasan pribadi, privasi, dan bisnis rahasia&lt;/b&gt;, dengan menjaga agar aktivitas internet tidak dipantau.">The point is to protect <b>personal freedom, privacy and confidential business</b>, by keeping internet activity from being monitored.</p>
+        <p data-id-html="Tor menyembunyikan rutenya. Apa yang tidak dapat dilakukannya adalah hal berikutnya.">Tor hides the route. What it cannot do comes next.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="boundaries">
       <div class="card">
-        <p>Like all current low-latency anonymity networks, Tor cannot protect against monitoring at the <b>boundaries</b> of the network — traffic entering and exiting.</p>
-        <p>It guards against traffic analysis, but not against traffic confirmation, also called end-to-end correlation: an observer watching both ends at once.</p>
+        <p data-id-html="Seperti semua jaringan anonimitas latensi rendah saat ini, Tor tidak dapat melindungi terhadap pemantauan di &lt;b&gt;batasan&lt;/b&gt; jaringan — lalu lintas masuk dan keluar.">Like all current low-latency anonymity networks, Tor cannot protect against monitoring at the <b>boundaries</b> of the network — traffic entering and exiting.</p>
+        <p data-id-html="Hal ini melindungi terhadap analisis lalu lintas, namun tidak terhadap konfirmasi lalu lintas, yang juga disebut korelasi ujung ke ujung: seorang pengamat mengawasi kedua ujung secara bersamaan.">It guards against traffic analysis, but not against traffic confirmation, also called end-to-end correlation: an observer watching both ends at once.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="exit">
       <div class="card">
-        <p>Tor does not, and by design cannot, encrypt traffic between an <b>exit node</b> and the target server. Any exit node can capture traffic that does not use end-to-end encryption such as TLS.</p>
-        <p class="src">The book's image: if your postman is corrupt, he might still open the envelope and read the content. Your location stays hidden; your content may not.</p>
+        <p data-id-html="Tor tidak, dan secara desain tidak bisa, mengenkripsi lalu lintas antara sebuah &lt;b&gt;simpul keluar&lt;/b&gt; dan server target. Setiap node keluar dapat menangkap lalu lintas yang tidak menggunakan enkripsi ujung ke ujung seperti TLS.">Tor does not, and by design cannot, encrypt traffic between an <b>exit node</b> and the target server. Any exit node can capture traffic that does not use end-to-end encryption such as TLS.</p>
+        <p class="src" data-id-html="Gambaran bukunya: jika tukang pos Anda korup, dia mungkin masih membuka amplop dan membaca isinya. Lokasi Anda tetap tersembunyi; konten Anda mungkin tidak.">The book's image: if your postman is corrupt, he might still open the envelope and read the content. Your location stays hidden; your content may not.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="bundle">
       <div class="card">
-        <p>The <b>Tor Browser Bundle</b> runs on Windows, OS X and Linux without configuring a browser yourself.</p>
-        <p>It is also portable: run it from a USB flash drive on any PC, without installing it on each hard drive.</p>
+        <p data-id-html="Itu &lt;b&gt;Paket Peramban Tor&lt;/b&gt; berjalan di Windows, OS X dan Linux tanpa mengkonfigurasi browser sendiri.">The <b>Tor Browser Bundle</b> runs on Windows, OS X and Linux without configuring a browser yourself.</p>
+        <p data-id-html="Ini juga portabel: jalankan dari USB flash drive di PC mana pun, tanpa menginstalnya di setiap hard drive.">It is also portable: run it from a USB flash drive on any PC, without installing it on each hard drive.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="download">
       <div class="card">
-        <p>Download the bundle from torproject.org: one file of about 13 MB, or a split version of 1.4 MB files that may be easier on slow connections.</p>
-        <p>Choose the single file when you can; choose the split files when the connection demands it.</p>
+        <p data-id-html="Unduh bundel dari torproject.org: satu file berukuran sekitar 13 MB, atau versi terpisah dari file 1,4 MB yang mungkin lebih mudah pada koneksi lambat.">Download the bundle from torproject.org: one file of about 13 MB, or a split version of 1.4 MB files that may be easier on slow connections.</p>
+        <p data-id-html="Pilih satu file bila Anda bisa; pilih file terpisah ketika koneksi memintanya.">Choose the single file when you can; choose the split files when the connection demands it.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="mirrors">
       <div class="card">
-        <p>If torproject.org is filtered where you are, search for <b>“tor mirrors”</b> — the results probably include alternative download addresses.</p>
-        <p>A blocked front door does not mean the building is gone.</p>
+        <p data-id-html="Jika torproject.org difilter di tempat Anda berada, cari &lt;b&gt;“cermin”&lt;/b&gt; — hasilnya mungkin menyertakan alamat unduhan alternatif.">If torproject.org is filtered where you are, search for <b>“tor mirrors”</b> — the results probably include alternative download addresses.</p>
+        <p data-id-html="Pintu depan yang tertutup bukan berarti bangunan tersebut hilang.">A blocked front door does not mean the building is gone.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="signatures">
       <div class="card">
-        <p>Whichever source you use, <b>check the signatures</b> of the files — especially from a mirror. The check ensures the files have not been tampered with.</p>
-        <p>An anonymity tool from an untrusted copy is no protection at all.</p>
+        <p data-id-html="Sumber mana pun yang Anda gunakan, &lt;b&gt;periksa tanda tangannya&lt;/b&gt; file — terutama dari mirror. Pemeriksaan memastikan file belum dirusak.">Whichever source you use, <b>check the signatures</b> of the files — especially from a mirror. The check ensures the files have not been tampered with.</p>
+        <p data-id-html="Alat anonimitas dari salinan yang tidak tepercaya tidak memberikan perlindungan sama sekali.">An anonymity tool from an untrusted copy is no protection at all.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="install">
       <div class="card">
-        <p>On Windows, double-click the downloaded .EXE: a 7-Zip self-extracting window appears. Choose a folder — or extract directly onto a <b>USB key</b> for use on other computers, such as internet café machines — and click Extract.</p>
-        <p>When extraction finishes, check the folder contents, then delete the .EXE you downloaded.</p>
+        <p data-id-html="Di Windows, klik dua kali .EXE yang diunduh: jendela self-extracting 7-Zip akan muncul. Pilih folder — atau ekstrak langsung ke a &lt;b&gt;kunci USB&lt;/b&gt; untuk digunakan di komputer lain, seperti mesin warnet — dan klik Ekstrak.">On Windows, double-click the downloaded .EXE: a 7-Zip self-extracting window appears. Choose a folder — or extract directly onto a <b>USB key</b> for use on other computers, such as internet café machines — and click Extract.</p>
+        <p data-id-html="Setelah ekstraksi selesai, periksa isi folder, lalu hapus .EXE yang Anda unduh.">When extraction finishes, check the folder contents, then delete the .EXE you downloaded.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="split">
       <div class="card">
-        <p>The split version works in parts: download every file — one .exe and nine .rar — into a single folder, then run the first part to gather them together.</p>
-        <p>Choose the install folder, let it finish, check the contents, and delete the original downloads.</p>
+        <p data-id-html="Versi terpisah berfungsi dalam beberapa bagian: unduh setiap file — satu .exe dan sembilan .rar — ke dalam satu folder, lalu jalankan bagian pertama untuk mengumpulkannya.">The split version works in parts: download every file — one .exe and nine .rar — into a single folder, then run the first part to gather them together.</p>
+        <p data-id-html="Pilih folder instalasi, biarkan selesai, periksa isinya, dan hapus unduhan asli.">Choose the install folder, let it finish, check the contents, and delete the original downloads.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="launch">
       <div class="card">
-        <p>Before starting: close Firefox, and close Tor if it is already running. Then double-click “Start Tor Browser” — the <b>Vidalia</b> control panel connects, and Firefox opens the TorCheck page to confirm you are on the network.</p>
-        <p>A green onion in the system tray means connected. Pages load more slowly than usual, because your connection passes through several relays.</p>
+        <p data-id-html="Sebelum memulai: tutup Firefox, dan tutup Tor jika sudah berjalan. Kemudian klik dua kali “Mulai Tor Browser” — itu &lt;b&gt;Vidalia&lt;/b&gt; panel kontrol terhubung, dan Firefox membuka halaman TorCheck untuk mengonfirmasi bahwa Anda berada di jaringan.">Before starting: close Firefox, and close Tor if it is already running. Then double-click “Start Tor Browser” — the <b>Vidalia</b> control panel connects, and Firefox opens the TorCheck page to confirm you are on the network.</p>
+        <p data-id-html="Bawang hijau di system tray berarti terhubung. Halaman dimuat lebih lambat dari biasanya, karena koneksi Anda melewati beberapa relay.">A green onion in the system tray means connected. Pages load more slowly than usual, because your connection passes through several relays.</p>
       </div>
     </section>
     <section class="step" id="step-13" data-key="check">
       <div class="card">
-        <p>If the onion never turns green, or the page says “Sorry. You are not using Tor”, you are not protected: close Firefox and Tor Browser and repeat the steps. You can re-check any time with the TorCheck bookmark.</p>
-        <p>If the browser will not launch, end the firefox.exe process in Task Manager and try again. Still failing after two or three tries? Your provider may partly block Tor — try the <b>bridge</b> feature.</p>
+        <p data-id-html="Jika bawang bombay tidak berubah warna menjadi hijau, atau halaman bertuliskan &quot;Maaf. Anda tidak menggunakan Tor&quot;, Anda tidak terlindungi: tutup Firefox dan Tor Browser dan ulangi langkah-langkahnya. Anda dapat memeriksa ulang kapan saja dengan bookmark TorCheck.">If the onion never turns green, or the page says “Sorry. You are not using Tor”, you are not protected: close Firefox and Tor Browser and repeat the steps. You can re-check any time with the TorCheck bookmark.</p>
+        <p data-id-html="Jika browser tidak dapat diluncurkan, akhiri proses firefox.exe di Task Manager dan coba lagi. Masih gagal setelah dua atau tiga kali mencoba? Penyedia Anda mungkin memblokir sebagian Tor — cobalah &lt;b&gt;menjembatani&lt;/b&gt; fitur.">If the browser will not launch, end the firefox.exe process in Task Manager and try again. Still failing after two or three tries? Your provider may partly block Tor — try the <b>bridge</b> feature.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 17 ("What Is Tor?") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch16/">← Chapter 16: Proxy Settings and FoxyProxy</a> · <a href="../ch18/">Chapter 18: Introduction to E-Mail Safety →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 17 (&quot;Apa Itu Tor?&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 17 ("What Is Tor?") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch16/&quot;&gt;← Bab 16: Pengaturan Proxy dan FoxyProxy&lt;/a&gt; · &lt;a href=&quot;../ch18/&quot;&gt;Bab 18: Pengantar Keamanan Email →&lt;/a&gt;"><a href="../ch16/">← Chapter 16: Proxy Settings and FoxyProxy</a> · <a href="../ch18/">Chapter 18: Introduction to E-Mail Safety →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

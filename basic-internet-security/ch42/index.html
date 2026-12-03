@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 42: Vpn On Android Phones</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 42: Vpn di Ponsel Android">Basic Internet Security — Chapter 42: Vpn On Android Phones</title>
 <meta name="description" content="A Papermorph scroll story from chapter 42 of Basic Internet Security (FLOSS Manuals): setting up an L2TP/IPSec VPN on an Android phone, step by step, and the warning about losing connectivity.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch41/">← Chapter 41</a> · <a href="../ch43/">Chapter 43 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 42 — Vpn On Android Phones</p>
-  <p class="dek">Sixteen taps take your phone from Germany to the Netherlands — and one dropped signal can undo it all.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch42-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch41/" data-id-html="← Bab 41">← Chapter 41</a> · <a href="../ch43/" data-id-html="Bab 43 →">Chapter 43 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Panduan FLOSS · Bab 42 — Vpn Di Ponsel Android">FLOSS Manuals · Chapter 42 — Vpn On Android Phones</p>
+  <p class="dek" data-id-html="Enam belas ketukan akan membawa ponsel Anda dari Jerman ke Belanda — dan satu sinyal yang terputus dapat membatalkan semuanya.">Sixteen taps take your phone from Germany to the Netherlands — and one dropped signal can undo it all.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch42-narration.mp3" data-id-src="../audio-id/ch42-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,88 +26,90 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="before">
       <div class="card">
-        <p>Setting up a VPN with <b>L2TP or PPTP</b> is very simple on Android, although there are some caveats. Before starting, you need the server and login information from your VPN provider: a username, a password, and the VPN server name.</p>
-        <p>Optional extras: a <b>pre-shared key (PSK)</b> — a general shared password — and the type of VPN service, PPTP or L2TP/IPSec. This example uses L2TP with a PSK, one of the most complicated versions; all other configurations are less complicated.</p>
+        <p data-id-html="Menyiapkan VPN dengan &lt;b&gt;L2TP atau PPTP&lt;/b&gt; sangat sederhana di Android, meskipun ada beberapa peringatan. Sebelum memulai, Anda memerlukan informasi server dan login dari penyedia VPN Anda: nama pengguna, kata sandi, dan nama server VPN.">Setting up a VPN with <b>L2TP or PPTP</b> is very simple on Android, although there are some caveats. Before starting, you need the server and login information from your VPN provider: a username, a password, and the VPN server name.</p>
+        <p data-id-html="Tambahan opsional: a &lt;b&gt;kunci yang dibagikan sebelumnya (PSK)&lt;/b&gt; — kata sandi umum yang dibagikan — dan jenis layanan VPN, PPTP atau L2TP/IPSec. Contoh ini menggunakan L2TP dengan PSK, salah satu versi paling rumit; semua konfigurasi lainnya tidak terlalu rumit.">Optional extras: a <b>pre-shared key (PSK)</b> — a general shared password — and the type of VPN service, PPTP or L2TP/IPSec. This example uses L2TP with a PSK, one of the most complicated versions; all other configurations are less complicated.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="settings">
       <div class="card">
-        <p>First, check where the internet thinks you are: open <b>whatismyipaddress.com</b> in a browser to see your current external IP address and where it is registered — often at least in your own country. In the example, the IP is in Germany.</p>
-        <p>To set up the VPN, open the Android menu and choose <b>Settings</b>.</p>
+        <p data-id-html="Pertama, periksa di mana menurut internet Anda berada: terbuka &lt;b&gt;whatismyipaddress.com&lt;/b&gt; di browser untuk melihat alamat IP eksternal Anda saat ini dan di mana alamat tersebut terdaftar — paling tidak di negara Anda sendiri. Pada contoh, IP-nya berada di Jerman.">First, check where the internet thinks you are: open <b>whatismyipaddress.com</b> in a browser to see your current external IP address and where it is registered — often at least in your own country. In the example, the IP is in Germany.</p>
+        <p data-id-html="Untuk mengatur VPN, buka menu Android dan pilih &lt;b&gt;Pengaturan&lt;/b&gt;.">To set up the VPN, open the Android menu and choose <b>Settings</b>.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="networks">
       <div class="card">
-        <p>In the Settings menu, choose <b>Wireless &amp; networks</b>.</p>
-        <p>This is where the phone keeps all its connection options — Wi-Fi, mobile data, and, a little further down, the VPN.</p>
+        <p data-id-html="Di menu Pengaturan, pilih &lt;b&gt;Nirkabel &amp; jaringan&lt;/b&gt;.">In the Settings menu, choose <b>Wireless &amp; networks</b>.</p>
+        <p data-id-html="Di sinilah ponsel menyimpan semua opsi koneksinya — Wi-Fi, data seluler, dan, lebih jauh lagi, VPN.">This is where the phone keeps all its connection options — Wi-Fi, mobile data, and, a little further down, the VPN.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="vpnoptions">
       <div class="card">
-        <p>Scroll down a bit and you will find a <b>VPN settings</b> option. Choose it.</p>
-        <p>At the top you can <b>add a VPN</b> — the start of the new connection.</p>
+        <p data-id-html="Gulir ke bawah sedikit dan Anda akan menemukan a &lt;b&gt;Pengaturan VPN&lt;/b&gt; pilihan. Pilih itu.">Scroll down a bit and you will find a <b>VPN settings</b> option. Choose it.</p>
+        <p data-id-html="Di bagian atas Anda bisa &lt;b&gt;tambahkan VPN&lt;/b&gt; — awal dari koneksi baru.">At the top you can <b>add a VPN</b> — the start of the new connection.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="type">
       <div class="card">
-        <p>Next you choose the <b>correct type of VPN</b> — a vital step, because VPN types are not interchangeable. The most common are PPTP and L2TP/IPSec; the latter comes with a PSK or a certificate (CRT).</p>
-        <p>The PSK option is common in smaller company VPN networks; certificates are used by some large networks. This example uses <b>L2TP/IPSec PSK VPN</b>.</p>
+        <p data-id-html="Selanjutnya Anda memilih &lt;b&gt;jenis VPN yang benar&lt;/b&gt; — sebuah langkah penting, karena jenis VPN tidak dapat dipertukarkan. Yang paling umum adalah PPTP dan L2TP/IPSec; yang terakhir dilengkapi dengan PSK atau sertifikat (CRT).">Next you choose the <b>correct type of VPN</b> — a vital step, because VPN types are not interchangeable. The most common are PPTP and L2TP/IPSec; the latter comes with a PSK or a certificate (CRT).</p>
+        <p data-id-html="Opsi PSK umum digunakan di jaringan VPN perusahaan kecil; sertifikat digunakan oleh beberapa jaringan besar. Contoh ini menggunakan &lt;b&gt;L2TP/IPSec PSK VPN&lt;/b&gt;.">The PSK option is common in smaller company VPN networks; certificates are used by some large networks. This example uses <b>L2TP/IPSec PSK VPN</b>.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="name">
       <div class="card">
-        <p>Now set up the parameters. Choose <b>VPN name</b> and type a name for this connection.</p>
-        <p>It can be whatever you like — anything that helps you identify the connection. Confirm with OK.</p>
+        <p data-id-html="Sekarang atur parameternya. Memilih &lt;b&gt;nama VPN&lt;/b&gt; dan ketikkan nama untuk koneksi ini.">Now set up the parameters. Choose <b>VPN name</b> and type a name for this connection.</p>
+        <p data-id-html="Bisa apa pun yang Anda suka — apa pun yang membantu Anda mengidentifikasi hubungannya. Konfirmasikan dengan OK.">It can be whatever you like — anything that helps you identify the connection. Confirm with OK.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="server">
       <div class="card">
-        <p>Next choose <b>VPN Server</b> and fill in the server name your provider gave you with your connection and login information.</p>
-        <p>The example uses the Greenhost tunnel server, <b>tunnel.greenhost.nl</b>. Confirm again with OK.</p>
+        <p data-id-html="Selanjutnya pilih &lt;b&gt;Server VPN&lt;/b&gt; dan isi nama server yang diberikan penyedia Anda dengan koneksi dan informasi login Anda.">Next choose <b>VPN Server</b> and fill in the server name your provider gave you with your connection and login information.</p>
+        <p data-id-html="Contohnya menggunakan server terowongan Greenhost, &lt;b&gt;terowongan.greenhost.nl&lt;/b&gt;. Konfirmasikan lagi dengan OK.">The example uses the Greenhost tunnel server, <b>tunnel.greenhost.nl</b>. Confirm again with OK.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="psk">
       <div class="card">
-        <p>Next is the <b>pre-shared key</b>. If you use a certificate-based connection, this option does not exist.</p>
-        <p>You should have received your pre-shared key from your VPN provider — it is the shared secret that proves both ends belong together.</p>
+        <p data-id-html="Berikutnya adalah &lt;b&gt;kunci yang dibagikan sebelumnya&lt;/b&gt;. Jika Anda menggunakan koneksi berbasis sertifikat, opsi ini tidak ada.">Next is the <b>pre-shared key</b>. If you use a certificate-based connection, this option does not exist.</p>
+        <p data-id-html="Anda seharusnya sudah menerima kunci yang dibagikan sebelumnya dari penyedia VPN Anda — rahasia bersama inilah yang membuktikan bahwa kedua pihak saling memiliki.">You should have received your pre-shared key from your VPN provider — it is the shared secret that proves both ends belong together.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="save">
       <div class="card">
-        <p>The rest of the options are normally not used. Hit the <b>menu &amp; save</b> button of your phone to confirm the settings.</p>
-        <p>After saving you return to the VPN overview, where the newly created connection now waits in the list.</p>
+        <p data-id-html="Opsi lainnya biasanya tidak digunakan. Pukul &lt;b&gt;menu &amp; simpan&lt;/b&gt; tombol telepon Anda untuk mengonfirmasi pengaturan.">The rest of the options are normally not used. Hit the <b>menu &amp; save</b> button of your phone to confirm the settings.</p>
+        <p data-id-html="Setelah menyimpan, Anda kembali ke ikhtisar VPN, tempat koneksi yang baru dibuat sekarang menunggu dalam daftar.">After saving you return to the VPN overview, where the newly created connection now waits in the list.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="connect">
       <div class="card">
-        <p>Click the new connection. The system asks for your credentials — type them as you received them from your provider (the example uses <b>Bill</b> and a password) and press <b>Connect</b>.</p>
-        <p>If everything goes smoothly you get a "connected" status after a few seconds, and a new <b>key icon</b> in the top bar shows the VPN is active.</p>
+        <p data-id-html="Klik koneksi baru. Sistem meminta kredensial Anda — ketikkan kredensial tersebut saat Anda menerimanya dari penyedia Anda (contohnya menggunakan &lt;b&gt;Tagihan&lt;/b&gt; dan kata sandi) lalu tekan &lt;b&gt;Menghubungkan&lt;/b&gt;.">Click the new connection. The system asks for your credentials — type them as you received them from your provider (the example uses <b>Bill</b> and a password) and press <b>Connect</b>.</p>
+        <p data-id-html="Jika semuanya berjalan lancar, Anda akan mendapatkan status &quot;terhubung&quot; setelah beberapa detik, dan status baru &lt;b&gt;ikon kunci&lt;/b&gt; di bilah atas menunjukkan VPN aktif.">If everything goes smoothly you get a "connected" status after a few seconds, and a new <b>key icon</b> in the top bar shows the VPN is active.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="moved">
       <div class="card">
-        <p>Now return to whatismyipaddress.com: <b>we moved</b> — the phone now appears to be located in the Netherlands.</p>
-        <p>The traffic leaves through the VPN server, so the outside world sees the server's address, not yours. Fast travelling.</p>
+        <p data-id-html="Sekarang kembali ke whatismyipaddress.com: &lt;b&gt;kami pindah&lt;/b&gt; — telepon tersebut sekarang tampaknya berlokasi di Belanda.">Now return to whatismyipaddress.com: <b>we moved</b> — the phone now appears to be located in the Netherlands.</p>
+        <p data-id-html="Lalu lintas keluar melalui server VPN, sehingga dunia luar melihat alamat server, bukan alamat Anda. Perjalanan cepat.">The traffic leaves through the VPN server, so the outside world sees the server's address, not yours. Fast travelling.</p>
       </div>
     </section>
     <section class="step" id="step-12" data-key="warning">
       <div class="card">
-        <p><b>Warning: losing connectivity.</b> When you lose connectivity, your VPN disconnects automatically. When internet connectivity returns, the VPN is <b>not</b> enabled again automatically.</p>
-        <p class="src">That means your connection is unsafe until you reactivate the VPN manually. It is currently not possible to force the VPN on and disallow normal traffic while no VPN is active.</p>
+        <p data-id-html="&lt;b&gt;Peringatan: kehilangan konektivitas.&lt;/b&gt; Saat Anda kehilangan konektivitas, VPN Anda terputus secara otomatis. Ketika konektivitas internet kembali, VPN aktif &lt;b&gt;bukan&lt;/b&gt; diaktifkan kembali secara otomatis."><b>Warning: losing connectivity.</b> When you lose connectivity, your VPN disconnects automatically. When internet connectivity returns, the VPN is <b>not</b> enabled again automatically.</p>
+        <p class="src" data-id-html="Itu berarti koneksi Anda tidak aman sampai Anda mengaktifkan kembali VPN secara manual. Saat ini tidak mungkin untuk mengaktifkan VPN secara paksa dan melarang lalu lintas normal saat tidak ada VPN yang aktif.">That means your connection is unsafe until you reactivate the VPN manually. It is currently not possible to force the VPN on and disallow normal traffic while no VPN is active.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 42 ("Vpn On Android Phones") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch41/">← Chapter 41: Secure Voice Communication</a> · <a href="../ch43/">Chapter 43: Email Security On Android →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 42 (&quot;Vpn Di Ponsel Android&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 42 ("Vpn On Android Phones") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch41/&quot;&gt;← Bab 41: Komunikasi Suara yang Aman&lt;/a&gt; · &lt;a href=&quot;../ch43/&quot;&gt;Bab 43: Keamanan Email Di Android →&lt;/a&gt;"><a href="../ch41/">← Chapter 41: Secure Voice Communication</a> · <a href="../ch43/">Chapter 43: Email Security On Android →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>

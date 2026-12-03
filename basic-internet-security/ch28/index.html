@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basic Internet Security — Chapter 28: Webmail and PGP</title>
+<title data-id-html="Keamanan Internet Dasar — ​​Bab 28: Webmail dan PGP">Basic Internet Security — Chapter 28: Webmail and PGP</title>
 <meta name="description" content="A Papermorph scroll story from chapter 28 of Basic Internet Security (FLOSS Manuals): how the FireGPG plug-in brings PGP to webmail in Firefox — and why it belongs only in places you trust.">
 <link rel="stylesheet" href="../lib/scroll.css">
 <style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
@@ -12,12 +12,12 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="hero">
-  <nav class="shelf"><a href="../ch27/">← Chapter 27</a> · <a href="../ch29/">Chapter 29 →</a></nav>
-  <h1>Basic Internet Security</h1>
-  <p class="kicker">FLOSS Manuals · Chapter 28 — Webmail and PGP</p>
-  <p class="dek">Browsers cannot read PGP. A small Firefox plug-in, FireGPG, teaches them — with caveats.</p>
-  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
-  <p><audio controls preload="none" src="../audio/ch28-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <nav class="shelf"><a href="../ch27/" data-id-html="← Bab 27">← Chapter 27</a> · <a href="../ch29/" data-id-html="Bab 29 →">Chapter 29 →</a></nav>
+  <h1 data-id-html="Keamanan Internet Dasar">Basic Internet Security</h1>
+  <p class="kicker" data-id-html="Manual FLOSS · Bab 28 — Webmail dan PGP">FLOSS Manuals · Chapter 28 — Webmail and PGP</p>
+  <p class="dek" data-id-html="Browser tidak dapat membaca PGP. Sebuah plug-in Firefox kecil, FireGPG, mengajarkan mereka — dengan peringatan.">Browsers cannot read PGP. A small Firefox plug-in, FireGPG, teaches them — with caveats.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch28-narration.mp3" data-id-src="../audio-id/ch28-narration.mp3" style="width:min(420px,90%)"></audio></p>
   <p class="cue" aria-hidden="true">↓</p>
 </header>
 
@@ -26,82 +26,84 @@
   <div class="steps">
     <section class="step" id="step-1" data-key="garbled">
       <div class="card">
-        <p>Browsers do not come bundled with PGP support. Open an encrypted mail in webmail and it cannot be deciphered automatically.</p>
-        <p>You will see <b>garbled text</b> instead of a message.</p>
+        <p data-id-html="Browser tidak dibundel dengan dukungan PGP. Buka email terenkripsi di webmail dan email tersebut tidak dapat diuraikan secara otomatis.">Browsers do not come bundled with PGP support. Open an encrypted mail in webmail and it cannot be deciphered automatically.</p>
+        <p data-id-html="Anda akan melihat &lt;b&gt;teks kacau&lt;/b&gt; bukannya pesan.">You will see <b>garbled text</b> instead of a message.</p>
       </div>
     </section>
     <section class="step" id="step-2" data-key="firegpg">
       <div class="card">
-        <p>A Firefox plug-in called <b>FireGPG</b> adds PGP support to the browser, so PGP can be combined with webmail — the chapter uses a Gmail account as its example.</p>
-        <p>FireGPG can encrypt almost any plain text on the web: forum posts, blog messages and more.</p>
+        <p data-id-html="Plugin Firefox bernama &lt;b&gt;FireGPG&lt;/b&gt; menambahkan dukungan PGP ke browser, sehingga PGP dapat digabungkan dengan webmail — bab ini menggunakan akun Gmail sebagai contohnya.">A Firefox plug-in called <b>FireGPG</b> adds PGP support to the browser, so PGP can be combined with webmail — the chapter uses a Gmail account as its example.</p>
+        <p data-id-html="FireGPG dapat mengenkripsi hampir semua teks biasa di web: postingan forum, pesan blog, dan banyak lagi.">FireGPG can encrypt almost any plain text on the web: forum posts, blog messages and more.</p>
       </div>
     </section>
     <section class="step" id="step-3" data-key="caveat">
       <div class="card">
-        <p>First, the caveats. It is generally best to use a mail program like Thunderbird instead of webmail. Reading webmail from an untrusted place, like an <b>internet café</b>, is discouraged: your password or traffic may be intercepted.</p>
-        <p>Worse, the secret key and pass-phrase on your USB stick could be read by a malicious program there. Use FireGPG only in an environment you trust.</p>
+        <p data-id-html="Pertama, peringatannya. Biasanya yang terbaik adalah menggunakan program email seperti Thunderbird daripada webmail. Membaca webmail dari tempat yang tidak tepercaya, seperti &lt;b&gt;kafe internet&lt;/b&gt;, tidak disarankan: kata sandi atau lalu lintas Anda mungkin disadap.">First, the caveats. It is generally best to use a mail program like Thunderbird instead of webmail. Reading webmail from an untrusted place, like an <b>internet café</b>, is discouraged: your password or traffic may be intercepted.</p>
+        <p data-id-html="Lebih buruk lagi, kunci rahasia dan frasa sandi pada stik USB Anda dapat dibaca oleh program jahat di sana. Gunakan FireGPG hanya di lingkungan yang Anda percayai.">Worse, the secret key and pass-phrase on your USB stick could be read by a malicious program there. Use FireGPG only in an environment you trust.</p>
       </div>
     </section>
     <section class="step" id="step-4" data-key="version">
       <div class="card">
-        <p>The plug-in has limits. The latest official version supports only <b>Firefox 3.6</b>; an update for Firefox 4.0 was still being worked on when the manual was made.</p>
-        <p class="src">And Gmail with FireGPG is problematic at best: the special Gmail support is no longer up to date.</p>
+        <p data-id-html="Plug-in memiliki batasan. Versi resmi terbaru hanya mendukung &lt;b&gt;Firefox 3.6&lt;/b&gt;; pembaruan untuk Firefox 4.0 masih dikerjakan saat manual dibuat.">The plug-in has limits. The latest official version supports only <b>Firefox 3.6</b>; an update for Firefox 4.0 was still being worked on when the manual was made.</p>
+        <p class="src" data-id-html="Dan Gmail dengan FireGPG paling bermasalah: dukungan khusus Gmail sudah tidak mutakhir.">And Gmail with FireGPG is problematic at best: the special Gmail support is no longer up to date.</p>
       </div>
     </section>
     <section class="step" id="step-5" data-key="install">
       <div class="card">
-        <p>To install FireGPG, go to <b>getfiregpg.org</b> and choose Install &gt; Install FireGPG. Download the extension.</p>
-        <p>Firefox will ask whether to allow the installation — click Allow, then Install now, and begin the installer with Next.</p>
+        <p data-id-html="Untuk menginstal FireGPG, buka &lt;b&gt;getfiregpg.org&lt;/b&gt; dan pilih Instal &gt; Instal FireGPG. Unduh ekstensinya.">To install FireGPG, go to <b>getfiregpg.org</b> and choose Install &gt; Install FireGPG. Download the extension.</p>
+        <p data-id-html="Firefox akan menanyakan apakah mengizinkan penginstalan — klik Izinkan, lalu Instal sekarang, dan mulai penginstal dengan Berikutnya.">Firefox will ask whether to allow the installation — click Allow, then Install now, and begin the installer with Next.</p>
       </div>
     </section>
     <section class="step" id="step-6" data-key="wizard">
       <div class="card">
-        <p>The installer looks for GnuPG, which you installed with PGP earlier. When it finds it, click Next.</p>
-        <p>Then it offers special Gmail functions. Alas, those functions are broken — switch <b>Enable Gmail support</b> off and continue.</p>
+        <p data-id-html="Pemasang mencari GnuPG, yang Anda instal dengan PGP sebelumnya. Jika sudah ketemu, klik Next.">The installer looks for GnuPG, which you installed with PGP earlier. When it finds it, click Next.</p>
+        <p data-id-html="Kemudian ia menawarkan fungsi Gmail khusus. Sayangnya, fungsi-fungsi tersebut rusak — alihkan &lt;b&gt;Aktifkan dukungan Gmail&lt;/b&gt; mati dan lanjutkan.">Then it offers special Gmail functions. Alas, those functions are broken — switch <b>Enable Gmail support</b> off and continue.</p>
       </div>
     </section>
     <section class="step" id="step-7" data-key="secretkey">
       <div class="card">
-        <p>FireGPG asks for your default <b>secret key</b>, the one used to decrypt messages. With several addresses, pick the preferred one.</p>
-        <p>Or choose "Ask for private key", and FireGPG will ask every time you sign a message. The default components are fine; then Close.</p>
+        <p data-id-html="FireGPG menanyakan default Anda &lt;b&gt;kunci rahasia&lt;/b&gt;, yang digunakan untuk mendekripsi pesan. Dengan beberapa alamat, pilih salah satu yang diinginkan.">FireGPG asks for your default <b>secret key</b>, the one used to decrypt messages. With several addresses, pick the preferred one.</p>
+        <p data-id-html="Atau pilih &quot;Minta kunci pribadi&quot;, dan FireGPG akan menanyakannya setiap kali Anda menandatangani pesan. Komponen defaultnya baik-baik saja; lalu Tutup.">Or choose "Ask for private key", and FireGPG will ask every time you sign a message. The default components are fine; then Close.</p>
       </div>
     </section>
     <section class="step" id="step-8" data-key="keyring">
       <div class="card">
-        <p>FireGPG works by selecting blocks of plain text in text boxes and acting on them: decrypting, encrypting, signing. It can even do basic key management, like importing a public key.</p>
-        <p>The keyring it uses is the <b>same one as Thunderbird's</b> — your PGP actions stay compatible and synchronized.</p>
+        <p data-id-html="FireGPG bekerja dengan memilih blok teks biasa di kotak teks dan bertindak berdasarkan blok tersebut: mendekripsi, mengenkripsi, menandatangani. Ia bahkan dapat melakukan manajemen kunci dasar, seperti mengimpor kunci publik.">FireGPG works by selecting blocks of plain text in text boxes and acting on them: decrypting, encrypting, signing. It can even do basic key management, like importing a public key.</p>
+        <p data-id-html="Gantungan kunci yang digunakannya adalah &lt;b&gt;sama dengan milik Thunderbird&lt;/b&gt; — tindakan PGP Anda tetap kompatibel dan tersinkronisasi.">The keyring it uses is the <b>same one as Thunderbird's</b> — your PGP actions stay compatible and synchronized.</p>
       </div>
     </section>
     <section class="step" id="step-9" data-key="decrypt">
       <div class="card">
-        <p>A PGP-encrypted message addressed to you is detected automatically; you can recognize it by its icon.</p>
-        <p>Click <b>Decrypt</b>, and the message is displayed in readable text.</p>
+        <p data-id-html="Pesan terenkripsi PGP yang ditujukan kepada Anda terdeteksi secara otomatis; Anda dapat mengenalinya dari ikonnya.">A PGP-encrypted message addressed to you is detected automatically; you can recognize it by its icon.</p>
+        <p data-id-html="Klik &lt;b&gt;Dekripsi&lt;/b&gt;, dan pesan ditampilkan dalam teks yang dapat dibaca.">Click <b>Decrypt</b>, and the message is displayed in readable text.</p>
       </div>
     </section>
     <section class="step" id="step-10" data-key="encrypt">
       <div class="card">
-        <p>To encrypt, make sure the recipient's public key is on your keyring. Select the text with the mouse, right-click, and choose <b>FireGPG &gt; Encrypt</b>.</p>
-        <p>A window appears: select the recipient from the available public keys, then press OK.</p>
+        <p data-id-html="Untuk mengenkripsi, pastikan kunci publik penerima ada pada gantungan kunci Anda. Pilih teks dengan mouse, klik kanan, dan pilih &lt;b&gt;FireGPG &gt; Enkripsi&lt;/b&gt;.">To encrypt, make sure the recipient's public key is on your keyring. Select the text with the mouse, right-click, and choose <b>FireGPG &gt; Encrypt</b>.</p>
+        <p data-id-html="Sebuah jendela muncul: pilih penerima dari kunci publik yang tersedia, lalu tekan OK.">A window appears: select the recipient from the available public keys, then press OK.</p>
       </div>
     </section>
     <section class="step" id="step-11" data-key="block">
       <div class="card">
-        <p>The mail window now holds the encrypted message: a bunch of characters delimited by special lines with dashes — the <b>BEGIN</b> and <b>END</b> lines.</p>
-        <p>Select the entire block, including those lines, and the FireGPG menu lets you decrypt it manually, or take other actions.</p>
+        <p data-id-html="Jendela email sekarang menyimpan pesan terenkripsi: sekumpulan karakter yang dibatasi oleh garis khusus dengan tanda hubung — the &lt;b&gt;MULAI&lt;/b&gt; Dan &lt;b&gt;AKHIR&lt;/b&gt; garis.">The mail window now holds the encrypted message: a bunch of characters delimited by special lines with dashes — the <b>BEGIN</b> and <b>END</b> lines.</p>
+        <p data-id-html="Pilih seluruh blok, termasuk baris tersebut, dan menu FireGPG memungkinkan Anda mendekripsinya secara manual, atau melakukan tindakan lain.">Select the entire block, including those lines, and the FireGPG menu lets you decrypt it manually, or take other actions.</p>
       </div>
     </section>
   </div>
 </main>
 
 <footer class="credits">
-  <h2>Sources and credits</h2>
-  <p>Text: condensed and re-worded from chapter 28 ("Webmail and PGP") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
-  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
-  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
-  <p><a href="../ch27/">← Chapter 27: Daily PGP Usage</a> · <a href="../ch29/">Chapter 29: Introduction to Securing Personal Data →</a></p>
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari bab 28 (&quot;Webmail dan PGP&quot;) dari &lt;i&gt;Keamanan Internet Dasar&lt;/i&gt;, Sprint Buku Manual FLOSS (2011), dari salinan PDF milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku. Beberapa alat, nama bukunya berasal dari tahun 2011.">Text: condensed and re-worded from chapter 28 ("Webmail and PGP") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch27/&quot;&gt;← Bab 27: Penggunaan PGP Harian&lt;/a&gt; · &lt;a href=&quot;../ch29/&quot;&gt;Bab 29: Pengantar Mengamankan Data Pribadi →&lt;/a&gt;"><a href="../ch27/">← Chapter 27: Daily PGP Usage</a> · <a href="../ch29/">Chapter 29: Introduction to Securing Personal Data →</a></p>
 </footer>
 
 <script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
 <script src="story.js"></script>
 </body>
 </html>
