@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 15: Extending Firefox</title>
+<meta name="description" content="A Papermorph scroll story from chapter 15 of Basic Internet Security (FLOSS Manuals): add-ons from trusted sources, HTTPS Everywhere, Adblock Plus and NoScript.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch14/">← Chapter 14</a> · <a href="../ch16/">Chapter 16 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 15 — Extending Firefox</p>
+  <p class="dek">Add-ons extend Firefox's power — and can also spy on you. Choose from trusted sources, then let three extensions do the guarding.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch15-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="addons">
+      <div class="card">
+        <p>When you first install Firefox, it handles basic browser tasks immediately. You can also <b>add extra capabilities</b> or change how it behaves by installing <b>add-ons</b> — small additions that extend Firefox's power.</p>
+        <p>The variety is enormous, from dictionaries to weather in other countries. This chapter looks at the ones relevant to internet security.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="kinds">
+      <div class="card">
+        <p>There are several kinds of add-ons: <b>extensions</b> add functionality, <b>themes</b> change the appearance, and <b>plugins</b> handle things Firefox normally can't process, like Flash movies or Java applications.</p>
+        <p>For the topics in this book, we only need extensions.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="caution">
+      <div class="card">
+        <p>Extensions can pimp your browser — but they can also <b>collect and transmit information about you</b>, record the sites you visited, or even harm your computer.</p>
+        <p class="src">Caution: never install an add-on unless it is available from the Firefox add-on pages, and never install Firefox itself from an untrusted source. Using Firefox on someone else's computer or in an internet café increases your vulnerability.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="plain">
+      <div class="card">
+        <p><b>HTTP is considered unsafe</b>, because communication is transmitted in plain text. Many sites offer encryption over HTTPS but make it difficult to use.</p>
+        <p>They may connect you to HTTP by default even when HTTPS is available, or fill encrypted pages with links back to the unencrypted site.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="https">
+      <div class="card">
+        <p><b>HTTPS Everywhere</b> fixes these problems by <b>rewriting all requests to these sites to HTTPS</b>. Type an insecure HTTP address, press Enter, and you are redirected to the secure version automatically.</p>
+        <p>It also protects you from SSL-stripping attacks, in which an attacker hides the HTTPS version of a site from your computer.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="list">
+      <div class="card">
+        <p>Despite the name, it only activates HTTPS on a <b>particular list of sites</b>, and only where the site has chosen to support it. It cannot make a connection secure if the site offers no HTTPS.</p>
+        <p class="src">Some listed sites still load images or icons from third-party domains without HTTPS. If the lock icon is broken or carries an exclamation mark, you may remain vulnerable — though monitoring you should still cost more effort.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="install">
+      <div class="card">
+        <p>Download HTTPS Everywhere from the <b>official EFF website</b>, select the newest release, and click "Allow". Then restart Firefox with the "Restart Now" button.</p>
+        <p>The example in the book used version 0.9.4; a newer version may be available now.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="config">
+      <div class="card">
+        <p>Settings live in the <b>Add-ons Manager</b>: click Options and you see every supported site where redirection rules apply.</p>
+        <p>If a specific rule causes problems, uncheck it — HTTPS Everywhere will no longer modify your connections to that site. You can also add your own rules for favourite sites.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="blocked">
+      <div class="card">
+        <p>A network operator may <b>block the secure versions of sites</b> to increase its ability to spy on you — one airport Wi-Fi reportedly allowed HTTP but not HTTPS.</p>
+        <p class="src">Then HTTPS Everywhere can lock you out of those sites. The book suggests pairing it with a circumvention technology such as Tor or a VPN, or disabling it temporarily.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="adblock">
+      <div class="card">
+        <p><b>Adblock Plus</b> is mainly known for blocking advertisements, but it can also block other content that may try to <b>track you</b>, using blacklists maintained by volunteers.</p>
+        <p>Under the hood, Gecko's "content policies" let the extension decide, for everything the browser loads, whether it should be allowed.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="filters">
+      <div class="card">
+        <p>By itself Adblock Plus does nothing: it needs a <b>filter subscription</b>. <b>EasyList</b> is a good start for privacy and works with relatives like EasyPrivacy — but don't pile on overlapping lists.</p>
+        <p class="src">You can also write personal filters, for example to block Facebook interaction from other websites while allowing it on Facebook itself, and disable blocking per domain or page.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="noscript">
+      <div class="card">
+        <p><b>NoScript</b> takes protection further by <b>globally blocking all JavaScript, Java and other executable content</b> that could run on your computer.</p>
+        <p>That defends against cross-site scripting and clickjacking — at the cost of breaking some good pages. Finding the balance is up to you.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="whitelist">
+      <div class="card">
+        <p>To trust a site, add it to the <b>whitelist</b>: "Allow [domain]" for its own scripts, "Allow all this page" for third-party scripts too, or allow temporarily for one session.</p>
+        <p class="src">The NoScript icon shows the current permission level, from full protection to all scripts allowed. Sites can also be marked permanently untrusted.</p>
+      </div>
+    </section>
+    <section class="step" id="step-14" data-key="others">
+      <div class="card">
+        <p>Three more helpers get a short listing: <b>Flagfox</b> shows where a server is probably located, <b>BetterPrivacy</b> manages tracking cookies, and <b>GoogleSharing</b> hides your search history from Google.</p>
+        <p>No tool protects completely — but chosen carefully, these extensions significantly reduce your exposure and increase your chances of remaining anonymous.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 15 ("Extending Firefox") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch14/">← Chapter 14: Protecting Your Internet Passwords</a> · <a href="../ch16/">Chapter 16: Proxy Settings And Foxyproxy →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

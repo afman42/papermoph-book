@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 42: Vpn On Android Phones</title>
+<meta name="description" content="A Papermorph scroll story from chapter 42 of Basic Internet Security (FLOSS Manuals): setting up an L2TP/IPSec VPN on an Android phone, step by step, and the warning about losing connectivity.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch41/">← Chapter 41</a> · <a href="../ch43/">Chapter 43 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 42 — Vpn On Android Phones</p>
+  <p class="dek">Sixteen taps take your phone from Germany to the Netherlands — and one dropped signal can undo it all.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch42-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="before">
+      <div class="card">
+        <p>Setting up a VPN with <b>L2TP or PPTP</b> is very simple on Android, although there are some caveats. Before starting, you need the server and login information from your VPN provider: a username, a password, and the VPN server name.</p>
+        <p>Optional extras: a <b>pre-shared key (PSK)</b> — a general shared password — and the type of VPN service, PPTP or L2TP/IPSec. This example uses L2TP with a PSK, one of the most complicated versions; all other configurations are less complicated.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="settings">
+      <div class="card">
+        <p>First, check where the internet thinks you are: open <b>whatismyipaddress.com</b> in a browser to see your current external IP address and where it is registered — often at least in your own country. In the example, the IP is in Germany.</p>
+        <p>To set up the VPN, open the Android menu and choose <b>Settings</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="networks">
+      <div class="card">
+        <p>In the Settings menu, choose <b>Wireless &amp; networks</b>.</p>
+        <p>This is where the phone keeps all its connection options — Wi-Fi, mobile data, and, a little further down, the VPN.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="vpnoptions">
+      <div class="card">
+        <p>Scroll down a bit and you will find a <b>VPN settings</b> option. Choose it.</p>
+        <p>At the top you can <b>add a VPN</b> — the start of the new connection.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="type">
+      <div class="card">
+        <p>Next you choose the <b>correct type of VPN</b> — a vital step, because VPN types are not interchangeable. The most common are PPTP and L2TP/IPSec; the latter comes with a PSK or a certificate (CRT).</p>
+        <p>The PSK option is common in smaller company VPN networks; certificates are used by some large networks. This example uses <b>L2TP/IPSec PSK VPN</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="name">
+      <div class="card">
+        <p>Now set up the parameters. Choose <b>VPN name</b> and type a name for this connection.</p>
+        <p>It can be whatever you like — anything that helps you identify the connection. Confirm with OK.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="server">
+      <div class="card">
+        <p>Next choose <b>VPN Server</b> and fill in the server name your provider gave you with your connection and login information.</p>
+        <p>The example uses the Greenhost tunnel server, <b>tunnel.greenhost.nl</b>. Confirm again with OK.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="psk">
+      <div class="card">
+        <p>Next is the <b>pre-shared key</b>. If you use a certificate-based connection, this option does not exist.</p>
+        <p>You should have received your pre-shared key from your VPN provider — it is the shared secret that proves both ends belong together.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="save">
+      <div class="card">
+        <p>The rest of the options are normally not used. Hit the <b>menu &amp; save</b> button of your phone to confirm the settings.</p>
+        <p>After saving you return to the VPN overview, where the newly created connection now waits in the list.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="connect">
+      <div class="card">
+        <p>Click the new connection. The system asks for your credentials — type them as you received them from your provider (the example uses <b>Bill</b> and a password) and press <b>Connect</b>.</p>
+        <p>If everything goes smoothly you get a "connected" status after a few seconds, and a new <b>key icon</b> in the top bar shows the VPN is active.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="moved">
+      <div class="card">
+        <p>Now return to whatismyipaddress.com: <b>we moved</b> — the phone now appears to be located in the Netherlands.</p>
+        <p>The traffic leaves through the VPN server, so the outside world sees the server's address, not yours. Fast travelling.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="warning">
+      <div class="card">
+        <p><b>Warning: losing connectivity.</b> When you lose connectivity, your VPN disconnects automatically. When internet connectivity returns, the VPN is <b>not</b> enabled again automatically.</p>
+        <p class="src">That means your connection is unsafe until you reactivate the VPN manually. It is currently not possible to force the VPN on and disallow normal traffic while no VPN is active.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 42 ("Vpn On Android Phones") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch41/">← Chapter 41: Secure Voice Communication</a> · <a href="../ch43/">Chapter 43: Email Security On Android →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

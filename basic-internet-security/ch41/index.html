@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 41: Secure Voice Communication</title>
+<meta name="description" content="A Papermorph scroll story from chapter 41 of Basic Internet Security (FLOSS Manuals, 2011): encrypted voice over the data connection — SIP, Skype and RedPhone compared.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch40/">← Chapter 40</a> · <a href="../ch42/">Chapter 42 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 41 — Secure Voice Communication</p>
+  <p class="dek">Ordinary calls can be tapped at many points. Encrypted voice rides the data connection instead — with trade-offs.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch41-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="tapped">
+      <div class="card">
+        <p>When you call with your mobile phone, your communication can be monitored in <b>multiple places</b>.</p>
+        <p>Governments worldwide have regulations allowing the tapping of phone lines — including mobile phones.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="data">
+      <div class="card">
+        <p>If your phone’s hardware or firmware cannot encrypt normal voice calls, use the <b>data connection</b> to send and receive encrypted voice data instead.</p>
+        <p>Some vendors sell phones with voice encryption built in; the data route works on ordinary smartphones.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="sip">
+      <div class="card">
+        <p>The standard method is the <b>SIP</b> protocol — built into business Symbian phones and the N900, and available for Android.</p>
+        <p>SIP calls might be encrypted, but generally are not: that is mostly your SIP provider’s decision, and they must support it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="need">
+      <div class="card">
+        <p>Two convenient solutions follow — one of them only on Android phones. Both use the <b>data connection</b>.</p>
+        <p class="src">So you need a WiFi network, or a payable and reliable 3G connection ready.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="skype">
+      <div class="card">
+        <p><b>Skype</b> is a very well-known voice application that uses encryption for the <b>whole path</b> of the voice communication.</p>
+        <p>It seems safer than normal phone communication for most countries.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="closed">
+      <div class="card">
+        <p>The encryption seems reasonably good — but Skype is <b>not open</b> about the technology it uses.</p>
+        <p>It is unknown whether some governments have access to it or not.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="blocked">
+      <div class="card">
+        <p>Practical warnings: operators are losing call minutes to Skype, so <b>some of them block it</b>.</p>
+        <p>And depending on the phone, Skype can consume a lot of battery — keep that in mind when you are low on energy.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="redphone">
+      <div class="card">
+        <p><b>RedPhone</b> (Android only) connects through mediation by the vendor’s servers.</p>
+        <p>That means they are able to <b>log every call</b> you make with the software — know this before you rely on it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="upgrade">
+      <div class="card">
+        <p>RedPhone installs easily from the Android Market and uses your <b>normal phone contacts</b>.</p>
+        <p>It can even <b>upgrade a call to an encrypted one while calling</b> — its main advantage is this integration with normal phone behaviour.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="tradeoff">
+      <div class="card">
+        <p>RedPhone uses little battery in standby — but its <b>sound quality is not very good</b>.</p>
+        <p>And the limitation that really restricts its use: it is only available for Android, and needs WiFi or 3G.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="others">
+      <div class="card">
+        <p>Other methods use VoIP encryption, but most need a proper setup by a VoIP provider and are not covered by this manual.</p>
+        <p class="src">Mostly, VoIP connections are insecure if not explicitly stated otherwise.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 41 ("Secure Voice Communication") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch40/">← Chapter 40: Secure Text Messaging</a> · <a href="../ch42/">Chapter 42: Vpn On Android Phones →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

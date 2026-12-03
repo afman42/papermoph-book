@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 23: Installing PGP on Windows</title>
+<meta name="description" content="A Papermorph scroll story from chapter 23 of Basic Internet Security (FLOSS Manuals): installing GnuPG from gnupg.org and the Enigmail add-on in Thunderbird on Microsoft Windows.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch22/">← Chapter 22</a> · <a href="../ch24/">Chapter 24 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 23 — Installing PGP on Windows</p>
+  <p class="dek">On Windows, private mail needs two installs: GnuPG first, then the Enigmail add-on inside Thunderbird.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch23-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="pieces">
+      <div class="card">
+        <p>Three names, one job. <b>PGP</b> is the protocol for encrypting e-mail. <b>GPG</b> is a free software implementation of it. <b>Enigmail</b> is a Thunderbird extension that lets you use GPG.</p>
+        <p>Confused? Do not worry: all you have to know is that you need to install <b>both GPG and Enigmail</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="gnupg">
+      <div class="card">
+        <p>The <b>GNU Privacy Guard (GnuPG)</b> is required to send PGP encrypted or signed emails. It must be installed before any encryption.</p>
+        <p>Head to the official website of the GnuPG project — <b>gnupg.org</b> — and click the Download link on the left side.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="binaries">
+      <div class="card">
+        <p>You will see a lot of text. Scroll down to the section <b>Binaries</b> and find the version compiled for MS-Windows, in the 1.4 range.</p>
+        <p>Click the FTP link next to the line for GnuPG 1.4 compiled for Microsoft Windows.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="exe">
+      <div class="card">
+        <p>This downloads an <b>.exe file</b> — something like gnupg-w32cli-1.4.11.exe. Double-click it to start.</p>
+        <p>Windows will ask if you are sure you want to install this program. Answer <b>yes</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="wizard">
+      <div class="card">
+        <p>The installation window appears. Click <b>Next</b>, then Next past the license agreement.</p>
+        <p>On the components screen, keep everything selected and click Next again. Choose an interface language — English should be fine.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="defaults">
+      <div class="card">
+        <p>The installer asks where to put the application on your computer. The <b>default setting</b> should be fine in most cases.</p>
+        <p>It also asks how GnuPG should be called in the start menu. The default name is fine. Click Next when you agree.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="install">
+      <div class="card">
+        <p>Those are all the questions. Click <b>Install</b> and the installation process begins.</p>
+        <p>After it finishes, click Next in the last window to finish up. You now have GnuPG installed.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="enigmail">
+      <div class="card">
+        <p>Now for the second piece. <b>Enigmail</b> is a Thunderbird add-on that lets you protect the privacy of your email conversations.</p>
+        <p>It is simply an interface that lets you use PGP encryption from within Thunderbird — no separate program to juggle.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="keys">
+      <div class="card">
+        <p>Enigmail is based on public-key cryptography: each person generates their own <b>key pair</b>. The private key is protected by a passphrase and never shared.</p>
+        <p>The public key can be shared with any correspondent. Only the holder of the matching private key can read mail encrypted with it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="sign">
+      <div class="card">
+        <p>Enigmail also lets you attach <b>digital signatures</b> to your messages.</p>
+        <p>A recipient with a genuine copy of your public key can verify the mail came from you and was not tampered with on the way — and you can verify theirs.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="addons">
+      <div class="card">
+        <p>Open Thunderbird and select <b>Tools &gt; Add-ons</b>. The Add-ons window appears with the Get Add-ons pane enabled.</p>
+        <p>Enter <b>enigmail</b> in the search bar, click the search icon, then click the Add to Thunderbird button.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="restart">
+      <div class="card">
+        <p>Thunderbird asks if you are certain you want to install this add-on. We trust this application, so click <b>Install now</b>.</p>
+        <p>When the installation completes, click <b>Restart Thunderbird</b>. PGP on Windows is ready.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 23 ("Installing PGP on Windows") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch22/">← Chapter 22: Introducing Mail Encryption (PGP)</a> · <a href="../ch24/">Chapter 24: Installing PGP on OSX →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

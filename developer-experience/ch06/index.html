@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Developer Experience — How do we measure DX?</title>
+<meta name="description" content="A Papermorph scroll story from chapter 5 of Developer Experience by Addy Osmani: usability tests, friction audits, HEART, and team velocity as DX measures.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch05/">← How do we enable a DX Mindset?</a> · <a href="../ch07/">Implementing a DX Roadmap →</a></nav>
+  <h1>Developer Experience</h1>
+  <p class="kicker">Addy Osmani · How do we measure DX?</p>
+  <p class="dek">Watch real developers, count what can be counted, listen for the rest — and judge teams, not individuals.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch06-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="why">
+      <div class="card">
+        <p>Measuring the DX our tools offer tells us where we stand — so we can apply the DX principles with evidence, not guesses.</p>
+        <p>Since DX was defined through UX characteristics, we can measure how well our products deliver each one.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="usability">
+      <div class="card">
+        <p><b>Usability</b> is how easy the product is to install, set up, and use — and the proven methods all involve real developers.</p>
+        <p>Guerrilla tests, moderated lab tests with task times and completion rates, unmoderated remote tests, and interviews that mix feelings with numbers.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="recruit">
+      <div class="card">
+        <p>Who you test with matters. Recruit developers who truly represent your user base.</p>
+        <p>Otherwise technical competency or location — remote versus office — quietly biases every result.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="access">
+      <div class="card">
+        <p><b>Accessibility</b> asks whether different roles can use the product. Developer journey maps expose where each step hurts.</p>
+        <p>Ask the community, run friction audits at every touchpoint, then turn the findings into metrics — especially on critical journeys.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="find">
+      <div class="card">
+        <p><b>Findability</b> is how fast a developer can find what they need: the product itself, a specific feature, or the fix for an issue.</p>
+        <p>Validate it with a stopwatch — lab tests with screen recording measure time-to-find directly.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="credible">
+      <div class="card">
+        <p><b>Credibility</b> is stable, correct behavior — so measure bugs, with manual and automated functional testing.</p>
+        <p>Count process bugs too: the failures that come from developers not understanding how something works.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="useful">
+      <div class="card">
+        <p><b>Usefulness</b> checks that the use cases developers run most often actually succeed.</p>
+        <p>Critical journeys completed without accessibility or credibility problems are the proof.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="value">
+      <div class="card">
+        <p><b>Value</b> leaves easy data: how many sign up or pay, how many come back, how many recommend it to others.</p>
+        <p>Define the value proposition, then ask users whether the product delivers it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="heart">
+      <div class="card">
+        <p>Google's <b>HEART</b> framework measures UX at large scale with automated means — and it adapts directly to DX.</p>
+        <p>Already using HEART for UX? It can also reveal whether a DX strategy moved the user experience.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="velocity">
+      <div class="card">
+        <p>The immediate goal of DX is productivity — but measure <b>teams</b>. Lines of code and hours worked ignore "negative work" that adds no value.</p>
+        <p>Team velocity — the features a team ships — tells the truer story.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="improve">
+      <div class="card">
+        <p>A single snapshot says little. A trend, tied to real developer journeys, shows whether the experience is truly getting better.</p>
+        <p>Watch, count, listen — then repeat after every change. That is how DX improves.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 5 ("How do we measure DX?") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch05/">← How do we enable a DX Mindset?</a> · <a href="../ch07/">Implementing a DX Roadmap →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

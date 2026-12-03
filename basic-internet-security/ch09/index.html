@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 9: Encrypting Passwords With A Password Manager</title>
+<meta name="description" content="A Papermorph scroll story from chapter 9 of Basic Internet Security (FLOSS Manuals): one encrypted file, one master password — KeePassX, KeePass and Keychain in practice.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch08/">← Chapter 8</a> · <a href="../ch10/">Chapter 10 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 9 — Encrypting Passwords With A Password Manager</p>
+  <p class="dek">One encrypted file, one master password: every other password you own, locked behind a single key.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="master">
+      <div class="card">
+        <p>To encrypt passwords the book uses KeePass on Windows, KeePassX on Ubuntu, and Keychain on Mac OS X. The principle is the same: one file, encrypted with a single very secure <b>master password</b>.</p>
+        <p>It is the ultimate key to all your other keys — so don't think lightly about creating it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="loginlock">
+      <div class="card">
+        <p>A password manager built into the operating system unlocks automatically after you log in. For that reason, <b>disable "Automatically Login"</b>.</p>
+        <p>Always require a login at start-up — and, even better, set the computer to lock the screen or log out after a set time.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="newdb">
+      <div class="card">
+        <p>On Ubuntu, open KeePassX from Applications → Accessories. The first time, set up a <b>new database</b> to store your passwords: File → New Database.</p>
+        <p>The database is the encrypted file everything else will live in.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="setmaster">
+      <div class="card">
+        <p>You are asked to set a <b>master key</b>. Choose a strong password, press OK, then enter it again to confirm.</p>
+        <p>If the two entries match, a new, empty KeePassX database is ready to use.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="categories">
+      <div class="card">
+        <p>The database starts with two default <b>categories</b>, "Internet" and "Email". Store passwords under them, delete categories, add sub-groups, or create new ones.</p>
+        <p>Organisation is yours; the encryption underneath stays the same.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="entry">
+      <div class="card">
+        <p>To add a password, right-click a category — say Email — and choose <b>"Add New Entry..."</b>. Fill in the title and the password fields; all else is optional.</p>
+        <p>Give each entry enough detail that you can tell exactly which account it belongs to.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="strength">
+      <div class="card">
+        <p>KeePassX gives some indication whether a password is <b>strong or weak</b>.</p>
+        <p>Try to make passwords stronger — the chapter on keeping passwords safe explains how.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="reveal">
+      <div class="card">
+        <p>To see a stored password, double-click its entry. Click the <b>eye icon</b> beside the password field and the stars turn into plain text.</p>
+        <p>Reading is deliberate: one entry at a time, only while the database is unlocked.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="save">
+      <div class="card">
+        <p>One last thing before you celebrate: when you close KeePassX (File → Quit), it asks whether to <b>save</b> your changes. Press Yes.</p>
+        <p>The first time, you choose where the database file is stored; afterwards it saves to the same file.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="reopen">
+      <div class="card">
+        <p>Opening KeePassX again asks for the <b>master key</b>; type it in and all your entries are there.</p>
+        <p class="src">Don't leave it open permanently — anyone who can access your computer could read your passwords. Open it when you need it, then close it again.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="windows">
+      <div class="card">
+        <p>On <b>Windows</b>, KeePass works the same way: File → New, name the database file (the example: <b>my_password_database</b>), set the master password, and click through the configuration screen unchanged.</p>
+        <p>Then select a category such as Internet, click the add-entry icon, describe the password, enter it, and press OK.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="keychainmac">
+      <div class="card">
+        <p>Mac OS X comes with <b>Keychain</b> pre-installed and tightly integrated. Pop-ups in almost any application ask: "do you want to store this password in your keychain?"</p>
+        <p>The data sits in an encrypted file that unlocks when you log in, so mail, Wi-Fi and chat work without re-typing passwords. Keychain itself lives in the Utilities folder, inside Applications.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="notes">
+      <div class="card">
+        <p>Double-click any Keychain item and tick <b>"Show password:"</b> to reveal it — after the system asks for your master or login password.</p>
+        <p>Keychain can also store secure notes for sensitive text: File → New Secure Note Item. That's it.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 9 ("Encrypting Passwords With A Password Manager") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch08/">← Chapter 8: Installing Keepass</a> · <a href="../ch10/">Chapter 10: Introduction To Safe Browsing →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 43: Email Security On Android</title>
+<meta name="description" content="A Papermorph scroll story from chapter 43 of Basic Internet Security (FLOSS Manuals): PGP on Android with APG and K-9 Mail, and why plain text beats HTML mail.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch42/">← Chapter 42</a> · <a href="../ch44/">Chapter 44 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 43 — Email Security On Android</p>
+  <p class="dek">PGP comes to the phone: APG holds the keys, K-9 Mail carries the mail — in plain text only.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch43-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="mail">
+      <div class="card">
+        <p>With the growing use of mobile phones for e-mail, it is good to be able to use <b>PGP on your mobile</b> too.</p>
+        <p>Then you can still read the messages sent to you in PGP on your phone — and not only on your computer.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="apg">
+      <div class="card">
+        <p>PGP on mobile phones is very new: in 2011 there are <b>not many tools</b> available for Android phones to use PGP.</p>
+        <p>It is a pity there are not more options and easier software to configure and install — but if you do set it up, the same rules apply as for normal PGP usage.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="keys">
+      <div class="card">
+        <p>For Android you need at least the <b>APG</b> application: a small tool that makes PGP encryption possible on the phone.</p>
+        <p>You can use APG to manage your private and public keys. The options are quite straightforward if you are a little familiar with PGP in general.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="sdcard">
+      <div class="card">
+        <p>Management of keys is <b>not very well implemented yet</b>. The best way is to manually copy all your public keys to the SD card, in the APG folder.</p>
+        <p>Then it is easy to import your keys from the card into the application.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="import">
+      <div class="card">
+        <p>After you have imported your public and private keys, PGP <b>encrypting, signing and decrypting</b> become available for other applications.</p>
+        <p>That works as long as those applications have integrated encryption/PGP support of their own.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="k9">
+      <div class="card">
+        <p>The default mail application does not support PGP. Luckily there is an excellent alternative: <b>K-9 Mail</b>.</p>
+        <p>It is based on the original Android mail application with some improvements, and it can use APG as its PGP provider. Setting it up is straightforward, much like the default mail app.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="crypto">
+      <div class="card">
+        <p>In the K-9 Mail settings there is an option to enable <b>Cryptography</b> for PGP mail signing.</p>
+        <p>If you want to access your PGP mails on your phone, this application is a must have.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="plaintext">
+      <div class="card">
+        <p>Please note: because of some small bugs in K-9 Mail and/or APG, it is very advisable to <b>disable HTML mail and use plain text only</b>.</p>
+        <p class="src">HTML mails are not encrypted nicely and are often not readable.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="same">
+      <div class="card">
+        <p>Once PGP runs on your phone, nothing about the rules changes: <b>the same care</b> you use on your computer applies on mobile.</p>
+        <p>The phone simply stops being the weak point where encrypted mail cannot be read.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 43 ("Email Security On Android") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch42/">← Chapter 42: Vpn On Android Phones</a> · <a href="../ch44/">Chapter 44: Faq →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

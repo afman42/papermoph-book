@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 30: Installing TrueCrypt</title>
+<meta name="description" content="A Papermorph scroll story from chapter 30 of Basic Internet Security (FLOSS Manuals): installing TrueCrypt on Ubuntu, Mac OS X and Windows, from the downloads page to the Finish button.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch29/">← Chapter 29</a> · <a href="../ch31/">Chapter 31 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 30 — Installing TrueCrypt</p>
+  <p class="dek">One downloads page, three operating systems — and, on Ubuntu, one small terminal puzzle.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch30-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="download">
+      <div class="card">
+        <p>TrueCrypt can be installed on Windows, Linux or Mac OS X. All the installation files are on one page: <b>truecrypt.org/downloads</b>.</p>
+        <p>The chapter gives complete detail for each system, starting with Ubuntu.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="ubuntu">
+      <div class="card">
+        <p>TrueCrypt is <b>not in the standard Ubuntu repositories</b>. You cannot use the Ubuntu Software Center or apt-get to install it.</p>
+        <p>Instead, visit the TrueCrypt downloads page yourself.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="package">
+      <div class="card">
+        <p>Under the Linux heading, a drop-down menu offers four packages. The <b>console</b> version is for the very technical, or machines with only terminal access, like a remote server.</p>
+        <p>On a laptop, choose the easy <b>standard</b> option — then match it to your machine: 32-bit or 64-bit.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="uname">
+      <div class="card">
+        <p>Ubuntu does not make the architecture easy to find. Open a terminal from Applications &gt; Accessories and type <b>uname -a</b>.</p>
+        <p class="src">If the output says <b>x86_64</b>, choose "Standard – 64-bit (x64)". If you see <b>i686</b>, choose the other standard option.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="extract">
+      <div class="card">
+        <p>Press Download and save the file. It arrives compressed, to make downloading faster, so it must be decompressed first.</p>
+        <p>Ubuntu makes this easy: right-click the file and choose <b>Extract Here</b>. A new file appears next to it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="install">
+      <div class="card">
+        <p>Right-click the new file, choose Open, then <b>Run</b>. Press <b>Install TrueCrypt</b> and accept the licence terms — "I accept and agree to be bound by the license terms" (sounds serious).</p>
+        <p>Press OK, enter your password to install software, and the installer does the rest.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="done">
+      <div class="card">
+        <p>Believe it or not, you are done: TrueCrypt is installed, and you can open it from <b>Applications &gt; Accessories</b>.</p>
+        <p>Close the setup window and proceed to the chapter on using TrueCrypt.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="osx">
+      <div class="card">
+        <p>On Mac OS X, press the download button under the OS X section, then open the <b>.dmg</b> file to reach the installation package.</p>
+        <p>Choose the standard installation. You could customize and deselect FUSE — but you need it, so why would you? Afterwards, find the program in your Applications folder.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="windows">
+      <div class="card">
+        <p>On Windows, press the download button under the Windows section and double-click the file. A licence agreement appears.</p>
+        <p>Click "I accept and agree to be bound by the license terms", then <b>Accept</b>. Leave the next screen with its defaults and press Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="options">
+      <div class="card">
+        <p>In the Setup Options window, the defaults are fine. If TrueCrypt is just for you, consider not selecting <b>Install for all users</b>.</p>
+        <p>You may also install it in a different folder: click Browse and choose. When you are done, click Install.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="finish">
+      <div class="card">
+        <p>When the installation completes, a popup verifies that it was successful. Close it and click <b>Finish</b> — all done.</p>
+        <p>Now proceed to the chapter on using TrueCrypt.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 30 ("Installing TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch29/">← Chapter 29: Introduction to Securing Personal Data</a> · <a href="../ch31/">Chapter 31: Using TrueCrypt →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

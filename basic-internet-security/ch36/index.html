@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 36: VPN on Ubuntu</title>
+<meta name="description" content="A Papermorph scroll story from chapter 36 of Basic Internet Security (FLOSS Manuals): preparing Ubuntu's NetworkManager, then configuring a PPTP and an OpenVPN connection step by step.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch35/">← Chapter 35</a> · <a href="../ch37/">Chapter 37 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 36 — VPN on Ubuntu</p>
+  <p class="dek">Ubuntu's own NetworkManager can run the tunnel — once its VPN extensions are installed.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch36-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="networkmanager">
+      <div class="card">
+        <p>On Ubuntu, you connect to a VPN with the built-in <b>NetworkManager</b> — the same utility you use for wireless or wired networks, normally in the upper right corner next to the clock.</p>
+        <p>It can set up <b>OpenVPN</b> and <b>PPTP</b>. At the time of writing, no L2TP interface is available in Ubuntu; doing it manually goes beyond this document's scope.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="plugins">
+      <div class="card">
+        <p>First, install the extensions. Open the <b>Ubuntu Software Center</b> and search for network-manager-openvpn-gnome and network-manager-pptp-gnome.</p>
+        <p class="src">Type the full names: the packages are classified as "technical" and do not pop up earlier. Install one or both, and authenticate if asked.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="check">
+      <div class="card">
+        <p>To check the install: click NetworkManager, select <b>VPN Connections → Configure VPN</b>, then click <b>Add</b> under the VPN tab.</p>
+        <p>If a popup asks for the type of VPN and offers OpenVPN or PPTP, the extension is installed correctly. No account yet? Cancel and get one first.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="pptpcreds">
+      <div class="card">
+        <p>For PPTP, have your provider's credentials ready: a <b>username</b>, a <b>password</b>, and the <b>VPN server</b> — for example tunnel.greenhost.nl.</p>
+        <p>And remember the earlier chapter: test your connection before and after setup, so you can validate that it really works.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="pptpadd">
+      <div class="card">
+        <p>Setting up PPTP is very simple: open Configure VPN from NetworkManager and choose <b>Add</b>.</p>
+        <p>From the available options, choose <b>Point-to-Point Tunneling Protocol (PPTP)</b>, then Create.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="pptpfill">
+      <div class="card">
+        <p>Fill out the required information: a connection name, the gateway (the provider's server address), the user name and the password.</p>
+        <p>Pay special attention to <b>Connect Automatically</b> — recommended with an unlimited data plan. Then choose <b>Advanced…</b> to enable encryption.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="mppe">
+      <div class="card">
+        <p>In the advanced options, enable <b>Use Point-to-Point encryption (MPPE)</b>. A warning that some authentication methods are not possible with MPPE is expected behaviour.</p>
+        <p>Confirm with OK, then Apply. Back in the overview, your new connection — "VPN to Greenhost" in the example — is ready.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="pptpconnect">
+      <div class="card">
+        <p>Activate the VPN: open the NetworkManager menu, go to <b>VPN Connections</b>, and click your new connection.</p>
+        <p>If everything went fine, a small <b>lock icon</b> appears next to the WiFi signal.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="openvpnfiles">
+      <div class="card">
+        <p>For OpenVPN, the provider sends configuration files, usually in a zip: an <b>.ovpn</b> file, <b>ca.crt</b>, your personal <b>user.crt</b>, and <b>user.key</b>.</p>
+        <p class="src">user.key holds your private key and must be protected well: losing this file makes your connection insecure.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="unzip">
+      <div class="card">
+        <p><b>Unzip</b> the download into a folder on your hard drive — for example /home/[yourusername]/.vpn. You should now have four files.</p>
+        <p>The .ovpn file is the configuration you will import into NetworkManager.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="import">
+      <div class="card">
+        <p>Open NetworkManager, go to <b>VPN Connections → Configure VPN</b>, and under the VPN tab click <b>Import</b>. Locate the .ovpn file and click Open.</p>
+        <p>Leave everything as it is and click Apply. Congratulations — your VPN connection is ready and listed under the VPN tab.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="use">
+      <div class="card">
+        <p>To use it: select your new connection from <b>VPN Connections</b> and wait for it to be established. A small padlock appears next to the NetworkManager icon.</p>
+        <p>Move your cursor over the icon to confirm the VPN is active — then test your connection with the method from the earlier chapter.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="disconnect">
+      <div class="card">
+        <p>To disconnect, select <b>VPN Connections → Disconnect VPN</b> in the NetworkManager menu.</p>
+        <p>You are now using your normal — filtered — connection again. The tunnel is one menu click away whenever you need it.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 36 ("VPN on Ubuntu") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch35/">← Chapter 35: Getting and Testing a VPN Account</a> · <a href="../ch37/">Chapter 37: VPN on Mac OS X →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

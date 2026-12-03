@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 29: Introduction to Securing Personal Data</title>
+<meta name="description" content="A Papermorph scroll story from chapter 29 of Basic Internet Security (FLOSS Manuals): why an operating system password is not enough, and how encrypted containers, USB sticks and hidden volumes protect your data.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch28/">← Chapter 28</a> · <a href="../ch30/">Chapter 30 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 29 — Introduction to Securing Personal Data</p>
+  <p class="dek">A login password will not stop someone who takes your hard disk out. Encryption will.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch29-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="weak">
+      <div class="card">
+        <p>Hard drives are not well protected by an operating system password. It is pretty easy to <b>remove a hard disk from a laptop</b> and read it from another computer.</p>
+        <p>To the other machine it looks like any backup or storage disk — and everything on it can be opened.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="disk">
+      <div class="card">
+        <p>To avoid that possibility, encrypt the data on your hard disk — or, better still, <b>encrypt the entire hard disk</b>.</p>
+        <p>Then the disk can travel, but the data stays locked without the password.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="usb">
+      <div class="card">
+        <p>You can take the protection another level: encrypt data and store it on another device, like a <b>USB stick</b> or a small hard disk.</p>
+        <p>That makes the data portable — and very easy to physically hide.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="hidden">
+      <div class="card">
+        <p>If you want to be really sneaky, create a <b>hidden encrypted volume</b>: whoever accesses your disk must know quite a bit about computers to find it.</p>
+        <p class="src">The book's caution: having the software installed might not look so friendly to someone prepared to go to these measures.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="container">
+      <div class="card">
+        <p>Encrypting your data means locking it in a very secure <b>container</b>. Without the password, the contents look like a mess of letters, numbers and other characters.</p>
+        <p>With the password, you open and use the files as usual.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="truecrypt">
+      <div class="card">
+        <p>The tool this manual uses is <b>TrueCrypt</b> — a free, open source solution that runs on Mac OS X, Linux and Windows.</p>
+        <p>It establishes and maintains an on-the-fly-encrypted container, called a volume.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="onthefly">
+      <div class="card">
+        <p><b>On-the-fly encryption</b> means data is encrypted when you save it and decrypted when you open it — without you needing to do anything.</p>
+        <p>You can keep using the computer normally, dragging and dropping files into the encrypted volume.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="shutdown">
+      <div class="card">
+        <p>When you turn the computer off, the data is encrypted automatically — the same if the power is cut, or the disk is removed.</p>
+        <p>The only way back in: start the computer normally and enter the necessary passwords.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="sleep">
+      <div class="card">
+        <p>One catch: the data is <b>not</b> encrypted automatically if you put the machine to sleep. For this security, do a real shutdown and a real start-up, every time.</p>
+        <p>A little extra attention and a pause of a few moments — a small price to pay for good data security.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 29 ("Introduction to Securing Personal Data") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch28/">← Chapter 28: Webmail and PGP</a> · <a href="../ch30/">Chapter 30: Installing TrueCrypt →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

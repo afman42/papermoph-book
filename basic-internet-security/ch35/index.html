@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 35: Getting and Testing a VPN Account</title>
+<meta name="description" content="A Papermorph scroll story from chapter 35 of Basic Internet Security (FLOSS Manuals): where VPN accounts come from, how PPTP, L2TP/IPsec and OpenVPN compare, and how to test that the tunnel works.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch34/">← Chapter 34</a> · <a href="../ch36/">Chapter 36 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 35 — Getting and Testing a VPN Account</p>
+  <p class="dek">A tunnel needs a trusted far end, an account, and a standard protocol — then proof that it actually works.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch35-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="server">
+      <div class="card">
+        <p>In all VPN systems, one computer is set up as a <b>server</b> in an unrestricted location, and one or more clients connect to it. Setting up that server is outside this manual's scope — your company or provider covers it.</p>
+        <p>The server is one end of the tunnel, so it is crucial that the company running it can be <b>trusted</b>, and that it sits in an area you trust.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="account">
+      <div class="card">
+        <p>To run a VPN, you need an <b>account</b> at such a trusted server.</p>
+        <p class="src">Keep in mind: an account can often be used on only one device at a time. Mobile plus laptop may well mean two accounts.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="company">
+      <div class="card">
+        <p>A lot of companies run local VPN servers, and you may be able to get an account there easily.</p>
+        <p>Check with your <b>system administrator</b> whether that is possible, and ask about the technical options.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="provider">
+      <div class="card">
+        <p>Otherwise, dozens of providers offer accounts on the internet. Free accounts exist but seem to be disappearing fast; for a stable account, a <b>paid option</b> — a few euros a month — is the book's advice.</p>
+        <p>Always choose a provider offering a standard protocol: L2TP/IPsec, PPTP or OpenVPN.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="pptp">
+      <div class="card">
+        <p><b>PPTP</b> is one of the older VPN technologies, with weaker encryption than L2TP/IPsec or OpenVPN.</p>
+        <p>It can still bypass internet blocking and give some level of encryption — and its client is built into most versions of Windows, Mac and Linux, and even mobile phones. Very easy to set up.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="ipsec">
+      <div class="card">
+        <p><b>L2TP/IPsec</b> is supported out of the box by Windows, Mac OS X and Linux, and is standard on Android and iPhone.</p>
+        <p>But a good server is complicated to set up, and implementations differ, so it does not always work flawlessly — check that it works. When it runs, it is one of the best and safest options.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="openvpn">
+      <div class="card">
+        <p><b>OpenVPN</b> is a well-respected, free, open source solution. It is SSL-based: the same kind of encryption as secure websites whose address starts with https.</p>
+        <p>It works on Windows, Mac OS X and Linux, but mobile phones support it poorly, and on Windows and Mac it needs additional software, where PPTP and L2TP/IPsec come built in.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="stick">
+      <div class="card">
+        <p>There are dozens of other implementations, and under some circumstances there may be good reasons to use them.</p>
+        <p>But the advice is to <b>stick to these three</b>: they are very common and well supported.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="testbefore">
+      <div class="card">
+        <p>If you set up a VPN, check whether it is working at all — <b>before and after</b>. Before setup, the world sees you from where you really are.</p>
+        <p>A page like whatismyipaddress.com shows your external IP address and location. The location may not be exact, but at least the country should be correct.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="testafter">
+      <div class="card">
+        <p>After setup, visit the same page again. It should now show a <b>different location</b>: where your VPN provider is.</p>
+        <p class="src">In the book's example: before, Berlin, Germany — correct. After, the Netherlands — where the provider sits. People in Berlin can no longer sniff the connection.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="setup">
+      <div class="card">
+        <p>The following chapters show how to set up an account, mostly for L2TP/PPTP-style connections.</p>
+        <p>For OpenVPN on Windows or Mac OS X, the book points to dedicated interfaces: openvpn.se for Windows, and Tunnelblick for Mac OS X.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 35 ("Getting and Testing a VPN Account") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch34/">← Chapter 34: Introduction Securing Remote Connection: VPN</a> · <a href="../ch36/">Chapter 36: VPN on Ubuntu →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

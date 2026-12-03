@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 28: Webmail and PGP</title>
+<meta name="description" content="A Papermorph scroll story from chapter 28 of Basic Internet Security (FLOSS Manuals): how the FireGPG plug-in brings PGP to webmail in Firefox — and why it belongs only in places you trust.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch27/">← Chapter 27</a> · <a href="../ch29/">Chapter 29 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 28 — Webmail and PGP</p>
+  <p class="dek">Browsers cannot read PGP. A small Firefox plug-in, FireGPG, teaches them — with caveats.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch28-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="garbled">
+      <div class="card">
+        <p>Browsers do not come bundled with PGP support. Open an encrypted mail in webmail and it cannot be deciphered automatically.</p>
+        <p>You will see <b>garbled text</b> instead of a message.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="firegpg">
+      <div class="card">
+        <p>A Firefox plug-in called <b>FireGPG</b> adds PGP support to the browser, so PGP can be combined with webmail — the chapter uses a Gmail account as its example.</p>
+        <p>FireGPG can encrypt almost any plain text on the web: forum posts, blog messages and more.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="caveat">
+      <div class="card">
+        <p>First, the caveats. It is generally best to use a mail program like Thunderbird instead of webmail. Reading webmail from an untrusted place, like an <b>internet café</b>, is discouraged: your password or traffic may be intercepted.</p>
+        <p>Worse, the secret key and pass-phrase on your USB stick could be read by a malicious program there. Use FireGPG only in an environment you trust.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="version">
+      <div class="card">
+        <p>The plug-in has limits. The latest official version supports only <b>Firefox 3.6</b>; an update for Firefox 4.0 was still being worked on when the manual was made.</p>
+        <p class="src">And Gmail with FireGPG is problematic at best: the special Gmail support is no longer up to date.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="install">
+      <div class="card">
+        <p>To install FireGPG, go to <b>getfiregpg.org</b> and choose Install &gt; Install FireGPG. Download the extension.</p>
+        <p>Firefox will ask whether to allow the installation — click Allow, then Install now, and begin the installer with Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="wizard">
+      <div class="card">
+        <p>The installer looks for GnuPG, which you installed with PGP earlier. When it finds it, click Next.</p>
+        <p>Then it offers special Gmail functions. Alas, those functions are broken — switch <b>Enable Gmail support</b> off and continue.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="secretkey">
+      <div class="card">
+        <p>FireGPG asks for your default <b>secret key</b>, the one used to decrypt messages. With several addresses, pick the preferred one.</p>
+        <p>Or choose "Ask for private key", and FireGPG will ask every time you sign a message. The default components are fine; then Close.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="keyring">
+      <div class="card">
+        <p>FireGPG works by selecting blocks of plain text in text boxes and acting on them: decrypting, encrypting, signing. It can even do basic key management, like importing a public key.</p>
+        <p>The keyring it uses is the <b>same one as Thunderbird's</b> — your PGP actions stay compatible and synchronized.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="decrypt">
+      <div class="card">
+        <p>A PGP-encrypted message addressed to you is detected automatically; you can recognize it by its icon.</p>
+        <p>Click <b>Decrypt</b>, and the message is displayed in readable text.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="encrypt">
+      <div class="card">
+        <p>To encrypt, make sure the recipient's public key is on your keyring. Select the text with the mouse, right-click, and choose <b>FireGPG &gt; Encrypt</b>.</p>
+        <p>A window appears: select the recipient from the available public keys, then press OK.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="block">
+      <div class="card">
+        <p>The mail window now holds the encrypted message: a bunch of characters delimited by special lines with dashes — the <b>BEGIN</b> and <b>END</b> lines.</p>
+        <p>Select the entire block, including those lines, and the FireGPG menu lets you decrypt it manually, or take other actions.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 28 ("Webmail and PGP") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch27/">← Chapter 27: Daily PGP Usage</a> · <a href="../ch29/">Chapter 29: Introduction to Securing Personal Data →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

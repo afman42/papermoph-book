@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 33: Securely Destroying Data</title>
+<meta name="description" content="A Papermorph scroll story from chapter 33 of Basic Internet Security (FLOSS Manuals): why deleting a file only removes its index entry, and how to erase data for real on Windows, Mac and Ubuntu.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch32/">← Chapter 32</a> · <a href="../ch34/">Chapter 34 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 33 — Securely Destroying Data</p>
+  <p class="dek">Pressing delete removes only the index entry. The data itself stays — until you overwrite it.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch33-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="delete">
+      <div class="card">
+        <p>Just hit the delete button and you are done? <b>No — it is not that easy.</b></p>
+        <p>To understand how to securely delete data, we first have to understand how data is stored.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="notebook">
+      <div class="card">
+        <p>Imagine a small notebook with ten pages. You write in it, and one day the information on page five must be destroyed.</p>
+        <p>In the real world, you would simply take out the page and <b>burn it</b>. A hard disk allows no such thing: it holds thousands or millions of pages, and none can be removed.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="index">
+      <div class="card">
+        <p>So use the notebook the way a hard disk works: the first page is an <b>index</b>. A piece about WikiLeaks gets a line: "see page 2". A piece about Goldman Sachs: "see page 3".</p>
+        <p>Every document lives on its own page; the index only points to it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="reference">
+      <div class="card">
+        <p>Now wipe the Goldman Sachs piece the way a hard disk does: it removes <b>only the entry on the first page</b>.</p>
+        <p>The reference is gone — but open page 3, and the piece is still there to read. That is exactly what "deleting" a file does.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="recover">
+      <div class="card">
+        <p>With specialized software, the orphaned page can be <b>recovered</b> and read as if nothing happened.</p>
+        <p>A deleted file is not a destroyed file. It is a file whose address has been forgotten — by you, not by the disk.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="eraser">
+      <div class="card">
+        <p>To securely delete data, do it in the other order: open the page, <b>erase the article itself</b>, then delete the reference in the index.</p>
+        <p>First the content, then the pointer — never the pointer alone.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="traces">
+      <div class="card">
+        <p>Even erased, traces remain. Pencil pressure and leftover graphite let parts of an erased page be reconstructed.</p>
+        <p class="src">A hard disk is similar: with very specialized hardware, pieces of erased data can sometimes still be recovered.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="overwrite">
+      <div class="card">
+        <p>For very confidential data, software <b>overwrites</b> every piece of it with random data.</p>
+        <p>Done multiple times, this makes the original data untraceable. That is the principle behind every secure-deletion tool that follows.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="windows">
+      <div class="card">
+        <p>On Windows, the open source tool <b>File Shredder</b> does this. Its best feature: it works from within Windows itself.</p>
+        <p>Right-click a file, choose File Shredder → Secure delete files, confirm — and there your file goes.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="macfree">
+      <div class="card">
+        <p>On Mac OS X, start by erasing the <b>free space</b> where insecurely deleted data still sits: open Disk Utility, select the drive, click Erase Free Space.</p>
+        <p>Three options trade time against security. If time is no issue, take the most secure one — and get a good coffee while the Mac crunches.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="mactrash">
+      <div class="card">
+        <p>Then make every future deletion secure: in Finder Preferences, Advanced tab, tick <b>Empty trash securely</b>.</p>
+        <p class="src">Note: secure deletion takes longer. Before erasing a big movie or music collection, you may want to untick it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="linux">
+      <div class="card">
+        <p>On Ubuntu there is no graphical tool, but there are two command-line programs: <b>shred</b>, installed by default, and <b>wipe</b>, which is a little more secure and has nicer options.</p>
+        <p>Wipe can be installed through the Ubuntu Software Center or with apt-get.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="nautilus">
+      <div class="card">
+        <p>With <b>Nautilus Actions</b>, wipe becomes a right-click menu entry: create an action called "Delete file securely", set its command to wipe with parameters -rf %M, and let it appear for both files and folders.</p>
+        <p>Save, then log out and back in for the new menu entry to appear.</p>
+      </div>
+    </section>
+    <section class="step" id="step-14" data-key="quiet">
+      <div class="card">
+        <p>Right-click a file, choose Delete File Securely, and the wipe runs <b>quietly</b> — no feedback, no notice.</p>
+        <p>The bigger the file, the longer it takes. When the icon disappears, the data is really gone.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 33 ("Securely Destroying Data") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch32/">← Chapter 32: Setting Up a Hidden Volume</a> · <a href="../ch34/">Chapter 34: Introduction Securing Remote Connection: VPN →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

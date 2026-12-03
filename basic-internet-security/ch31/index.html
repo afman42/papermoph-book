@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 31: Using TrueCrypt</title>
+<meta name="description" content="A Papermorph scroll story from chapter 31 of Basic Internet Security (FLOSS Manuals): creating a TrueCrypt container step by step, mounting it as a virtual disk, and remembering to dismount.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch30/">← Chapter 30</a> · <a href="../ch32/">Chapter 32 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 31 — Using TrueCrypt</p>
+  <p class="dek">Create a container, mount it like a disk, and remember to dismount — the full TrueCrypt routine.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch31-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="launch">
+      <div class="card">
+        <p>Install TrueCrypt, then launch it: double-click <b>TrueCrypt.exe</b> on Windows, open Applications &gt; Accessories &gt; TrueCrypt on Ubuntu, or find it in the Applications folder on Mac OS X.</p>
+        <p>These are the step-by-step instructions to create, mount and use a TrueCrypt volume.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="create">
+      <div class="card">
+        <p>When the main TrueCrypt window appears, click <b>Create Volume</b>.</p>
+        <p>The TrueCrypt Volume Creation Wizard opens on screen.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="where">
+      <div class="card">
+        <p>Where do you want to create the volume? It can be <b>in a file</b> — also called a container — or on a partition or drive.</p>
+        <p>This chapter follows the first option. It is selected by default: just click Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="standard">
+      <div class="card">
+        <p>Next, choose a <b>standard</b> or a <b>hidden</b> TrueCrypt volume. This walkthrough creates a standard one.</p>
+        <p>Again the option is selected by default — click Next. Hidden volumes get their own chapter.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="place">
+      <div class="card">
+        <p>Now specify where the volume file will be created. Click <b>Select File</b>, browse to a folder, and type a name — the example uses <b>myencryptedfile</b>. It does not exist yet; TrueCrypt will create it.</p>
+        <p>A container behaves like any normal file: it can be moved or deleted. It could live on a USB stick, too.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="warning">
+      <div class="card">
+        <p><b>Important:</b> TrueCrypt will not encrypt any existing files. If an existing file is selected here, it will be overwritten and replaced by the new volume — its contents will be lost.</p>
+        <p>You encrypt existing files later, by moving them into the volume you are creating now.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="algorithm">
+      <div class="card">
+        <p>Here you choose an <b>encryption algorithm</b> and a <b>hash algorithm</b> for the volume.</p>
+        <p>If you are not sure what to select, the TrueCrypt manual suggests the default settings. Click Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="size">
+      <div class="card">
+        <p>Choose the size of your container. One megabyte would be fine, but the example enters <b>20</b>.</p>
+        <p>Type the desired size in the field, then click Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="password">
+      <div class="card">
+        <p>This step is really important: <b>choosing a password</b>. Read carefully what the wizard says about a good password.</p>
+        <p>Choose a strong one, type it in the first field, re-type it below, and click Next.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="random">
+      <div class="card">
+        <p>Choose the format of your partition — on Ubuntu, a Linux file type or FAT; the default is fine. Then TrueCrypt generates random information: <b>move your mouse as randomly as possible</b> in the wizard window for thirty seconds to a minute.</p>
+        <p>This significantly increases the cryptographic strength of the keys. Move the mouse until you are bored — then click Format.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="mount">
+      <div class="card">
+        <p>Well done — the volume is created. To use it, open TrueCrypt again, make sure a <b>slot</b> is chosen, click Select File, and pick your container.</p>
+        <p>Click <b>Mount</b>, type the password, and click OK. If the password is wrong, TrueCrypt tells you — just type it again.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="virtual">
+      <div class="card">
+        <p>The container is now mounted as a <b>virtual disk</b> on your desktop. It is completely encrypted, yet behaves like a real disk.</p>
+        <p>Files you open are decrypted to RAM as you read them. You enter the password only when mounting — not for every file.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="dismount">
+      <div class="card">
+        <p><b>Remember to dismount!</b> Right-click the drive and select unmount.</p>
+        <p>Turning the computer off does this automatically. Putting it to sleep does not.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 31 ("Using TrueCrypt") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch30/">← Chapter 30: Installing TrueCrypt</a> · <a href="../ch32/">Chapter 32: Setting Up a Hidden Volume →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 24: Installing PGP on OSX</title>
+<meta name="description" content="A Papermorph scroll story from chapter 24 of Basic Internet Security (FLOSS Manuals): installing GnuPG on Mac OS X with the GPGTools bundle and adding Enigmail to Thunderbird.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch23/">← Chapter 23</a> · <a href="../ch25/">Chapter 25 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 24 — Installing PGP on OSX</p>
+  <p class="dek">On Mac OS X, one GPGTools bundle installs almost everything — with two choices to watch for.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch24-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="need">
+      <div class="card">
+        <p>The <b>GNU Privacy Guard (GnuPG)</b> enables you to send PGP encrypted or signed emails. It is necessary to install it before any encryption.</p>
+        <p>This chapter assumes the latest versions of the day: <b>OSX 10.6.7</b> and <b>Thunderbird 3.1.10</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="mail">
+      <div class="card">
+        <p>A note on OSX Mail: PGP can be used with the built-in mail program, but the manual <b>does not recommend it</b>.</p>
+        <p>That option relies on a hack — neither open nor supported by its developer, and it breaks with every update. Use <b>Mozilla Thunderbird</b> instead.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="bundle">
+      <div class="card">
+        <p>For OSX there is a <b>bundle</b> that installs everything you need in one installation.</p>
+        <p>Go to <b>gpgtools.org</b> and click the big blue disk with "Download GPGTools Installer" written under it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="save">
+      <div class="card">
+        <p>Download the software by choosing <b>Save File</b> and clicking OK in the dialogue.</p>
+        <p>The manual uses Firefox, so your screens might look a little different in another browser — the steps are the same.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="dmg">
+      <div class="card">
+        <p>Navigate to the folder where you normally store your downloads — mostly the desktop or the downloads folder.</p>
+        <p>Double-click the <b>.DMG file</b> to open the virtual disk, then double-click the installer icon inside it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="check">
+      <div class="card">
+        <p>The program checks your computer to see if it can run the software.</p>
+        <p>A Mac bought before 2006 has no Intel processor, which this software requires — the installation will fail. The manual does not cover computers over five years old.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="license">
+      <div class="card">
+        <p>The installer guides you through the next steps, like accepting the license agreement.</p>
+        <p>But stop pressing all the OKs and Agrees as soon as you come to the <b>Installation Type</b> screen — the next choice matters.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="customize">
+      <div class="card">
+        <p>Clicking <b>Customize</b> opens a screen with several options of programs and software to install.</p>
+        <p>You can click on each one to get information on what it is, what it does and why you might need it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="gpgmail">
+      <div class="card">
+        <p>You will not be needing <b>GPGMail</b> — it enables PGP on Apple Mail, which the manual advises against. Uncheck it.</p>
+        <p><b>Enigmail</b> is very important: it enables Thunderbird to use PGP. Tick it if you can; if it is greyed out, install it from within Thunderbird instead.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="password">
+      <div class="card">
+        <p>After you have checked all the components you want, click <b>Install</b> to proceed.</p>
+        <p>The installer asks for your password. Enter it, and the installation runs and completes. Hooray!</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="addons">
+      <div class="card">
+        <p>If Enigmail still needs installing, open Thunderbird and select <b>Tools &gt; Add-ons</b>.</p>
+        <p>Search for Enigmail, click <b>Add to Thunderbird</b>, then click <b>Install Now</b> to download and install the extension.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="restart">
+      <div class="card">
+        <p>Be aware: you will have to <b>restart Thunderbird</b> to use the functionality of this extension.</p>
+        <p>With Enigmail and PGP installed, you can go on to the chapter that deals with setting up the software for use.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 24 ("Installing PGP on OSX") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch23/">← Chapter 23: Installing PGP on Windows</a> · <a href="../ch25/">Chapter 25: Installing PGP on Ubuntu →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

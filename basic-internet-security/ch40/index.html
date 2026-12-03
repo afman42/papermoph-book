@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 40: Secure Text Messaging</title>
+<meta name="description" content="A Papermorph scroll story from chapter 40 of Basic Internet Security (FLOSS Manuals, 2011): TextSecure for Android — encrypted storage, OTR sessions and verified identities.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch39/">← Chapter 39</a> · <a href="../ch41/">Chapter 41 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 40 — Secure Text Messaging</p>
+  <p class="dek">Plain SMS travels open and sits readable. TextSecure locks both ends — if both sides use it, and you verify who is who.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch40-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="plain">
+      <div class="card">
+        <p>Sending SMS messages is considered insecure: they travel <b>unencrypted</b> through the phone network.</p>
+        <p>They are also saved on your phone, where someone might see them.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="tool">
+      <div class="card">
+        <p>On an Android smartphone there is a neat free tool to fix both issues: <b>TextSecure</b>.</p>
+        <p>It saves all messages — sent and received — encrypted on your phone, and enables secure SMS with other TextSecure users.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="both">
+      <div class="card">
+        <p>Remember the limit: a message to someone <b>not using TextSecure</b> stays unencrypted.</p>
+        <p class="src">It will be open on their phone and over the network — protection needs both ends.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="otr">
+      <div class="card">
+        <p>TextSecure encrypts with the <b>Off The Record (OTR)</b> protocol, designed specifically for chat messaging.</p>
+        <p>OTR gives session-based encryption and authentication — plus <b>deniability</b>, which protocols like PGP do not provide.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="install">
+      <div class="card">
+        <p>Install from the <b>Market</b> app — search for TextSecure, or scan the book’s QR code with the Barcode Scanner.</p>
+        <p>Acknowledge the permissions, install, accept the license agreement, and acknowledge the beta-software notice.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="password">
+      <div class="card">
+        <p>TextSecure encrypts with a <b>password</b>. Choose a strong one you can easily remember, and enter it twice.</p>
+        <p>If you lose it, you will not be able to read any of your old messages.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="copy">
+      <div class="card">
+        <p>Next: choose whether messages already on the phone are <b>copied</b> into the TextSecure database.</p>
+        <p>Choose “Copy” and you can secure the old messages by deleting them from the system database later.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="exchange">
+      <div class="card">
+        <p>If the other person also uses TextSecure, it is detected automatically and you can <b>send them your key</b>.</p>
+        <p>Exchanging keys is needed for full end-to-end encryption — or start it manually via the “secure session” menu option.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="trust">
+      <div class="card">
+        <p>Now the channel is secure — but you have not yet acquired a <b>trust relation</b>. You are not entirely sure who you are talking to.</p>
+        <p class="src">A sender’s phone number can be easily forged, so you need a more secure way to check the identity.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="verify">
+      <div class="card">
+        <p>Verify: <b>Secure Session Options → Verify Recipient Identity</b> shows your fingerprint and theirs.</p>
+        <p>Call them and check the keys, or compare with the Barcode Scanner if you are together. Then mark “Verified!” and save the identity.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="locks">
+      <div class="card">
+        <p>You can see verified messaging because the <b>lock icons</b> — in the corner and next to the messages — are not red.</p>
+        <p>These messages are encrypted and authenticated.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="timeout">
+      <div class="card">
+        <p>In the settings, lower the <b>passphrase timeout interval</b> to fit your situation: when it expires, TextSecure asks for your password again.</p>
+        <p>Finally, replace the Messages link on your homescreen with TextSecure, so you do not mix the two applications.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 40 ("Secure Text Messaging") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch39/">← Chapter 39: Introduction To Mobile Phone Security</a> · <a href="../ch41/">Chapter 41: Secure Voice Communication →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 3: Understanding Basic Internet Security</title>
+<meta name="description" content="A Papermorph scroll story from chapter 3 of Basic Internet Security (FLOSS Manuals): your message travels like a letter in an open envelope — encryption decides who can read it.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch02/">← Chapter 2</a> · <a href="../ch04/">Chapter 4 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 3 — Understanding Basic Internet Security</p>
+  <p class="dek">Your message travels like a letter in an open envelope. Encryption decides which postmen can read it.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch03-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="path">
+      <div class="card">
+        <p>To understand basic internet security, start with how the internet is organised — and <b>which path your information travels</b>.</p>
+        <p>With that knowledge, you can more easily assess which measures you can take to protect yourself.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="mail">
+      <div class="card">
+        <p>Compare the internet with the normal worldwide mail network: you write to a friend, post the letter in the nearest mailbox, and it travels through an extensive network to reach her.</p>
+        <p>The internet is just like that — with one dangerous difference.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="envelope">
+      <div class="card">
+        <p>On the internet, the message is sent in an <b>open envelope</b>. Every postman on the way can read the message, alter its content, and even change the destination — without you knowing.</p>
+        <p>Every device your message passes is a postman who could read or rewrite it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="secret">
+      <div class="card">
+        <p>To counter this, people have long used <b>secret languages</b> to communicate safely. This chapter explains two methods of encryption.</p>
+        <p>The first encrypts the whole way, from sender to receiver. The second partly encrypts the route.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="endtoend">
+      <div class="card">
+        <p>If you encrypt your message so only the recipient can read it, it is meaningless to all the postmen in between — and if they alter it, you will notice directly. This is <b>end-to-end encryption</b>, the safest way of communication.</p>
+        <p class="src">Two methods covered in this book: HTTPS for browsing and PGP for e-mailing.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="trust">
+      <div class="card">
+        <p>End-to-end encryption still requires trust: be sure you are really exchanging information with your recipient, and not with someone pretending to be her.</p>
+        <p>And be sure no one is watching over your shoulder while you write your message.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="bothends">
+      <div class="card">
+        <p>Unfortunately, end-to-end encryption needs <b>both ends</b> to have the tools and agree on the secret language — the website you visit, or the people you e-mail.</p>
+        <p>That is not always the case. Still, you can considerably increase your online safety by encrypting a part of the route.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="proxy">
+      <div class="card">
+        <p>Imagine a field trip in a repressive country, where you do not trust the post offices. Before leaving, you asked your local post office at home to act as an intermediary — the <b>proxy</b> — and agreed a secret language.</p>
+        <p>Now you send your message to that office in secret, and it delivers it to your friend. You must trust that office, all postmen after it, and your friend.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="websites">
+      <div class="card">
+        <p>The mail analogy also counts for all other internet communication. Visiting a website is like sending your friend the message "please mail me your copy of the book <i>1984</i>" — after which she sends it to you.</p>
+        <p>Browsing is not passive reading. It is a conversation of requests and replies.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="routers">
+      <div class="card">
+        <p>You type an address; the request goes through a series of <b>routers</b>, each forwarding a copy closer to the destination, until the right computer sends the page back to your browser.</p>
+        <p class="src">The number of devices your message comes in contact with along the way is often between 5 and 30.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="checks">
+      <div class="card">
+        <p>By default, information travels insecurely: it can be eavesdropped on or tampered with on every device — and on wireless connections, people can just "tune in".</p>
+        <p>So check: can you trust the <b>entry point</b> (your connection)? The <b>exit point</b> (the site)? And are you really talking to the right destination — or a server pretending to be it?</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 3 ("Understanding Basic Internet Security") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch02/">← Chapter 2: Why Use a Manual on Internet Security?</a> · <a href="../ch04/">Chapter 4: Secure Your Computer →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 16: Proxy Settings And Foxyproxy</title>
+<meta name="description" content="A Papermorph scroll story from chapter 16 of Basic Internet Security (FLOSS Manuals): web, HTTP and SOCKS proxies, Firefox's manual settings, and switching with FoxyProxy.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch15/">← Chapter 15</a> · <a href="../ch17/">Chapter 17 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 16 — Proxy Settings And Foxyproxy</p>
+  <p class="dek">When the direct road to a site is blocked, a proxy takes the detour for you — and FoxyProxy makes switching proxies a single click.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch16-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="proxy">
+      <div class="card">
+        <p>A <b>proxy server</b> allows you to reach a website or other internet location even when <b>direct access is blocked</b> in your country or by your ISP.</p>
+        <p>Your browser asks the proxy to fetch the page, and the proxy goes where you cannot.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="kinds">
+      <div class="card">
+        <p>There are many kinds: <b>web proxies</b> need only a web address; <b>HTTP proxies</b> work for web content and need browser settings; <b>SOCKS proxies</b> also need settings but work for many applications, including e-mail and instant messaging.</p>
+        <p class="src">HTTP and SOCKS details arrive in the same format, like "proxy.example.com:3128" or "192.168.0.1:8080".</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="manual">
+      <div class="card">
+        <p>A web proxy works directly, with no configuration. HTTP and SOCKS proxies must be set up: in Firefox 4, open <b>Options or Preferences</b>, go to the <b>Advanced</b> section and the <b>Network</b> tab, then select <b>Settings</b>.</p>
+        <p>Choose "Manual proxy configuration" and enter the information of the proxy server you want to use.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="fields">
+      <div class="card">
+        <p>HTTP and SOCKS proxies work differently and must be entered in their <b>corresponding fields</b>. If there is a colon in your proxy information, it separates the <b>address from the port number</b>.</p>
+        <p>After you click OK, the configuration is saved and the browser connects through that proxy on all future connections.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="errors">
+      <div class="card">
+        <p>An error such as <b>"The proxy server is refusing connections"</b> or <b>"Unable to find the proxy server"</b> means there is a problem with your proxy configuration.</p>
+        <p class="src">In that case, repeat the steps and select "No proxy" in the last screen to deactivate the proxy.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="foxyproxy">
+      <div class="card">
+        <p><b>FoxyProxy</b> is a free add-on for Firefox which makes it easy to <b>manage many different proxy servers</b> and change between them.</p>
+        <p>Instead of retyping settings each time, you keep a list and pick from it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="editions">
+      <div class="card">
+        <p>Install it from the Add-ons window: search for "FoxyProxy" and you will see two versions, <b>Standard</b> and <b>Basic</b>.</p>
+        <p>The Basic edition is sufficient for basic circumvention needs. After deciding, click Install.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="addbar">
+      <div class="card">
+        <p>After installation, Firefox should restart and open the <b>Help site of FoxyProxy</b>.</p>
+        <p>Enable the quick-start button: in the Firefox menu select Options &gt; Add-on bar — a marker next to the text shows it is on.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="addproxy">
+      <div class="card">
+        <p>Open the configuration window from the icon at the bottom right and click <b>"Add New Proxy"</b>. Select manual proxy configuration, enter the host or IP address and the port, and check "SOCKS proxy?" if applicable, then click OK.</p>
+        <p>You can add more proxies by repeating the steps.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="switch">
+      <div class="card">
+        <p>You can <b>switch among your proxies</b> — or choose not to use a proxy — by <b>right-clicking the fox icon</b> at the bottom right of the Firefox window.</p>
+        <p>To select a proxy server, simply left-click on the proxy you want to use.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="done">
+      <div class="card">
+        <p>From then on, the browser connects through the <b>chosen proxy</b> — or directly, when you pick none.</p>
+        <p>Blocked road, working detour, one click to change route: that is the whole of proxy settings.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 16 ("Proxy Settings And Foxyproxy") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch15/">← Chapter 15: Extending Firefox</a> · <a href="../ch17/">Chapter 17: What Is Tor? →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

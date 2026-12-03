@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 39: Introduction To Mobile Phone Security</title>
+<meta name="description" content="A Papermorph scroll story from chapter 39 of Basic Internet Security (FLOSS Manuals, 2011): why mobile phones leak — physical theft, voice, SMS, smartphones and SIM cards.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch38/">← Chapter 38</a> · <a href="../ch40/">Chapter 40 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 39 — Introduction To Mobile Phone Security</p>
+  <p class="dek">A phone holds your whole network in your pocket — and it can be lost, tapped, read and tracked.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch39-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="everywhere">
+      <div class="card">
+        <p>Most people have mobile phones today. Once they were mainly for calls and text messages; every mobile could at least keep an <b>address book</b>.</p>
+        <p>The new generation adds Internet access, video cameras and installable software — convenient and powerful, and full of private data.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="lost">
+      <div class="card">
+        <p>These phones contain a lot of <b>private data</b> — and unfortunately, a phone can be lost easily.</p>
+        <p>That single fact drives most of what follows in this part of the book.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="physical">
+      <div class="card">
+        <p><b>Physical security:</b> a phone can be confiscated or stolen. For a journalist, the address book is of special interest.</p>
+        <p>It can reveal your whole network — or be used for further social engineering against the people in it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="password">
+      <div class="card">
+        <p>As a minimum safety measure, always enable some kind of <b>password protection on your phone</b>.</p>
+        <p class="src">Not just on your SIM card — on the phone itself, where the data lives.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="voice">
+      <div class="card">
+        <p><b>Voice:</b> GSM voice is encrypted, but that encryption was hacked some time ago and is no longer considered safe.</p>
+        <p>If you do not trust the networks you are using, it has never been safe. Normal VoIP is not encrypted at all; some services add encryption.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="sms">
+      <div class="card">
+        <p><b>SMS:</b> text messages are sent in <b>plain text</b> over the network, so they are not considered secure.</p>
+        <p>They are also not securely stored on your device — anyone with access to it can read them. Android users: see the next chapter.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="smart">
+      <div class="card">
+        <p><b>Smartphones:</b> most advanced — even some basic — protections from normal computers are not available on them.</p>
+        <p>Yet people use them for agendas and personal note-taking: more data, fewer defences.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="apps">
+      <div class="card">
+        <p>Not all applications in an app store or market are safe: a considerable number of <b>malware apps</b> pass your personal data to other companies.</p>
+        <p>Always check whether the apps you want to use can be trusted.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="wireless">
+      <div class="card">
+        <p>Internet on your mobile device is subject to the same problems as all <b>wireless communications</b>.</p>
+        <p class="src">Read the chapter on VPN for mobile devices to improve this.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="sim">
+      <div class="card">
+        <p><b>Prepaid SIM cards:</b> in some countries you can still buy one locally without identifying yourself.</p>
+        <p>Beware: your phone has a unique identifier — the <b>IMEI number</b> — so switching SIMs will not guarantee your privacy.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="guardian">
+      <div class="card">
+        <p>The following chapters deal with the methods available today to secure your mobile communications.</p>
+        <p>Mobile security develops very fast — check the current status of open source efforts like the <b>Guardian Project</b> (guardianproject.info).</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 39 ("Introduction To Mobile Phone Security") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch38/">← Chapter 38: Vpn On Windows</a> · <a href="../ch40/">Chapter 40: Secure Text Messaging →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 8: Installing Keepass</title>
+<meta name="description" content="A Papermorph scroll story from chapter 8 of Basic Internet Security (FLOSS Manuals): installing KeePassX on Ubuntu and KeePass on Windows, step by step.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch07/">← Chapter 7</a> · <a href="../ch09/">Chapter 9 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 8 — Installing Keepass</p>
+  <p class="dek">Two systems, one password manager: KeePassX from the Ubuntu Software Center, KeePass from its Windows installer.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch08-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="twoos">
+      <div class="card">
+        <p>This chapter covers installing <b>KeePass</b> on two systems: <b>Ubuntu</b> and <b>Windows</b>.</p>
+        <p>Same tool, two routes: a software centre on one side, a downloaded installer on the other.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="keychain">
+      <div class="card">
+        <p>Mac OS X already comes with an excellent built-in password manager called <b>Keychain</b>, which is just as safe.</p>
+        <p class="src">Its downsides: it isn't open source and doesn't work on other systems. If you need to take passwords from one operating system to another, stick with KeePass.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="softwarecenter">
+      <div class="card">
+        <p>On Ubuntu, installation starts in the <b>Ubuntu Software Center</b>, opened from Applications → Ubuntu Software Center.</p>
+        <p>No downloads to hunt down: the software centre is the front door.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="search">
+      <div class="card">
+        <p>Type <b>KeePass</b> in the search field at the top right, and <b>KeePassX</b> appears in the listing automatically.</p>
+        <p>Highlight the item — it may already be highlighted by default — and press <b>Install</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="authenticate">
+      <div class="card">
+        <p>Ubuntu asks you to <b>authorise</b> the installation: enter your password and press <b>Authenticate</b>.</p>
+        <p>The installation process then begins.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="verify">
+      <div class="card">
+        <p>Ubuntu gives little feedback. When the green progress indicator and the progress bar have both gone, the software is <b>installed</b>.</p>
+        <p>Check by opening it from Applications → Accessories → KeePassX.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="download">
+      <div class="card">
+        <p>On Windows, first visit the <b>KeePass download page</b> and choose the appropriate installer — this chapter uses KeePass 2.15.</p>
+        <p>Download it to your computer, then double-click the installer to begin.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="wizard">
+      <div class="card">
+        <p>The installer walks through a short <b>wizard</b>: select a language (English), press OK, then Next. You must select <b>"I accept the agreement"</b> to continue.</p>
+        <p>Leave the installation location and the components at their defaults, unless you have good reason to change them.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="install">
+      <div class="card">
+        <p>A final screen summarises your options. Press <b>Install</b>, and the installation process begins.</p>
+        <p>KeePass is now on the machine. The next chapter creates the encrypted database it will guard.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 8 ("Installing Keepass") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch07/">← Chapter 7: Keeping Passwords Safe</a> · <a href="../ch09/">Chapter 9: Encrypting Passwords With A Password Manager →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

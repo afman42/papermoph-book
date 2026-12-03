@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Developer Experience — How do we enable a DX Mindset?</title>
+<meta name="description" content="A Papermorph scroll story from chapter 4 of Developer Experience by Addy Osmani: the first five minutes, zero friction at T0, and the first principles of great DX.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch04/">← What makes for good DX?</a> · <a href="../ch06/">How do we measure DX? →</a></nav>
+  <h1>Developer Experience</h1>
+  <p class="kicker">Addy Osmani · How do we enable a DX Mindset?</p>
+  <p class="dek">Establish, measure, implement, refine — and win the first five minutes, because a developer who leaves may not return for years.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch05-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="loop">
+      <div class="card">
+        <p>Enabling a DX mindset takes four steps: <b>Establish</b> a DX vision and principles, <b>Measure</b> success qualitatively and quantitatively, <b>Implement</b> by studying real usage and pain points, and <b>Refine</b> in a feedback loop.</p>
+        <p>Journey maps make developer desires visible — and measurement keeps raising DX maturity.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="goodhart">
+      <div class="card">
+        <p>The trap is choosing metrics. Goodhart's law: <i>"When a measure becomes a target, it ceases to be a good measure."</i></p>
+        <p>Counting lines of code or bugs fixed does more harm than good. Combine quality and quantity signals — developer happiness, team velocity — and measure teams, not individuals.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="firstday">
+      <div class="card">
+        <p>A strong "100th day" experience retains developers. But the <b>1st day — the first five minutes — matters most</b> for attracting them.</p>
+        <p>If the first attempt takes hours, it is a bad first impression. A developer who decides a platform is not for them may not return for years.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="ramp">
+      <div class="card">
+        <p>The happy ramp is smooth: evaluate with a learning project, move to a toy project, then to a first real project where progress feels real.</p>
+        <p>Deliver value as quickly as possible, keep initial costs low, and spread the rest gradually — benefits always ahead of costs.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="control">
+      <div class="card">
+        <p><b>The developer should be in control</b> — of pace, of learning style, of tools and languages, unless there is a compelling reason otherwise.</p>
+        <p>Never force an unexpected or unnatural action. Prioritize progress, but do not ignore compatibility.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="fast">
+      <div class="card">
+        <p><b>Fast is better than slow.</b> Productivity is king: minimize wait times, and measure what developers feel — response times, concepts, clicks to a feature.</p>
+        <p>Bring DevRel in early, so developer needs shape the design from the start.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="zero">
+      <div class="card">
+        <p><b>Friction must be zero at T0.</b> One click should be enough to start editing and running a hello world — no terms-of-service maze, no documentation required.</p>
+        <p>The first minutes decide whether a developer continues or gives up.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="smooth">
+      <div class="card">
+        <p><b>Avoid turbulence in flight.</b> Let developers take small, incremental steps, with just enough information for the next stage.</p>
+        <p>Standards and conventions reduce friction — and remember developers spend real time maintaining existing apps, so support that stage too.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="doing">
+      <div class="card">
+        <p><b>Enable learning by doing.</b> Hands-on experimentation beats reading about how something works.</p>
+        <p>Guided flows and live examples teach faster than reference documentation alone.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="simple">
+      <div class="card">
+        <p><b>Fight complexity at all costs</b> — sensible defaults are fine, but never let easy things become complex. <b>Fight uncertainty</b> too: show the "one true way" at the start.</p>
+        <p>Developers need to know what to do next. Uncertainty is frustrating, even paralyzing.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="eighty">
+      <div class="card">
+        <p><b>It is not enough to solve 80% of the problem.</b> Scaffolds and skeleton apps help you start, then fall short of a production-ready app.</p>
+        <p>Show real API calls and real authentication — code in context, not in isolation.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="cloud">
+      <div class="card">
+        <p><b>Harness the cloud</b> where it helps: virtually limitless compute on demand, and easy collaboration and sharing for teams.</p>
+        <p>And <b>create magical moments</b> — think five to ten years ahead, and be willing to reinvent products for a truly exceptional experience.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="tools">
+      <div class="card">
+        <p>Tools and APIs should be clear, consistent, coherent, and reliable — correct results every time, no surprises on update, lean enough to avoid bloat.</p>
+        <p>Publish discoverable documentation with live examples, respect the developer's environment, and guide with built-in defaults and automation.</p>
+      </div>
+    </section>
+    <section class="step" id="step-14" data-key="devrel">
+      <div class="card">
+        <p>Developer Relations is the human component of DX: first customer, feedback bridge, educators, community builders.</p>
+        <p>But the order matters — <b>product first, then docs, then content</b>. Great DevRel cannot rescue a weak product; DX is product-led growth for developers.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 4 ("How do we enable a DX Mindset?") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch04/">← What makes for good DX?</a> · <a href="../ch06/">How do we measure DX? →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

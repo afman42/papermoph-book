@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 45: How The Net Works</title>
+<meta name="description" content="A Papermorph scroll story from chapter 45 of Basic Internet Security (FLOSS Manuals): LANs, routers, ISPs, the backbone, IP addresses, DNS, protocols, ports — and where censorship can strike.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch44/">← Chapter 44</a> · <a href="../ch46/">Chapter 46 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 45 — How The Net Works</p>
+  <p class="dek">Follow your data from your desk to a website: five to thirty hops, each one able to watch, block or tamper.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch45-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="share">
+      <div class="card">
+        <p>This chapter is included should you wish to understand a little more about <b>how the internet works</b>. Imagine people connecting their computers to share information: that is a computer network.</p>
+        <p>Connect those networks to other networks, and the simple desire to connect and share becomes today's global Internet — literally built from the interconnection of a tremendous number of networks.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="lan">
+      <div class="card">
+        <p>Local computer networks — <b>Local Area Networks, or LANs</b> — physically connect computers and other devices at the same location.</p>
+        <p>Computers in a LAN can communicate directly to share files and printers, or play networked games. A LAN is useful even without the outside world, but clearly more useful with it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="routers">
+      <div class="card">
+        <p>LANs connect to other networks via <b>routers</b>, devices that manage the information flow between networks.</p>
+        <p>The fundamental task of the Internet is facilitating the journey of digital information from its origin to its destination, using a suitable path and an appropriate mode of transportation.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="isp">
+      <div class="card">
+        <p>The organizations that arrange these interconnections are <b>Internet Service Providers, or ISPs</b>. An ISP delivers data by forwarding it to another router — "the next hop" — closer to its destination.</p>
+        <p>Often the next hop belongs to a different ISP. Providers buy access from larger national providers, which may be government-operated or competing private firms.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="backbone">
+      <div class="card">
+        <p>National providers connect to the <b>backbone</b>: major network installations linked globally by fiber-optic cables and satellites.</p>
+        <p>Providers join the backbone through routers called gateways — and gateways, like other routers, may be points where Internet traffic is monitored or controlled.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="standards">
+      <div class="card">
+        <p>The originators of the Internet believed there is <b>one Internet</b>, global, allowing any two computers anywhere to communicate directly, if both owners want it.</p>
+        <p>They created standards to make it easier for others to build networks and join them together. The most basic standard uniting all devices is the <b>Internet Protocol (IP)</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="ipaddress">
+      <div class="card">
+        <p>When your computer connects, it is assigned a numeric <b>IP address</b> — like a postal address, it uniquely identifies a single computer.</p>
+        <p>Unlike a postal address, it is not necessarily permanent: disconnect and reconnect later, and you may receive a different one. IPv4 writes it as four numbers, 0–255, separated by dots.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="dns">
+      <div class="card">
+        <p>Servers have IP addresses too — but remembering numbers is cumbersome, and they can change. The <b>Domain Name System (DNS)</b> translates human-memorable names into IP addresses.</p>
+        <p>Type www.freepressunlimited.org, and your computer asks a DNS server, which returns the address 195.190.28.213. Human-friendly for humans, computer-friendly for computers.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="ipv6">
+      <div class="card">
+        <p>IPv4 allows about <b>4.2 billion</b> addresses — and despite tricks like sharing one address between computers, the pool was more or less exhausted at the beginning of 2011.</p>
+        <p>So <b>IPv6</b> was devised, with a much larger pool and much longer addresses, like 2001:0db8:85a3:0000:0000:8a2e:0370:7334. In 2011 less than 1% of the Internet used it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="protocols">
+      <div class="card">
+        <p>The information you exchange takes many forms — an e-mail, a picture, a database, a report — and each kind travels by its own <b>protocol</b>.</p>
+        <p>E-mail via SMTP, instant messaging via XMPP, file sharing via FTP or BitTorrent, news via NNTP, voice via VoIP with SIP and RTP.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="web">
+      <div class="card">
+        <p>The <b>Web</b> is only one way of communicating using the Internet — reached with a browser such as Firefox, Chrome, Opera or Internet Explorer.</p>
+        <p>The Web runs on HTTP. Its secure version, <b>HTTPS</b>, uses Transport Layer Security (TLS) encryption to protect your communications.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="journey">
+      <div class="card">
+        <p>Follow a website visit: you type the address, a DNS server returns the IP, your browser connects, and the request passes from router to router until it finds the right computer.</p>
+        <p>Each device along the path is a <b>hop</b> — usually between 5 and 30 of them. The data to display the page travels back the same way.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="censorship">
+      <div class="card">
+        <p>Normally all this is hidden. It matters when someone interferes: <b>firewalls</b> intentionally prevent certain communication, and DNS servers can be abused as censoring mechanisms by returning the wrong address.</p>
+        <p>Censorship can occur at whole networks, domains, individual protocols, or specific content. Understanding the technique used helps you choose the right counter-measure.</p>
+      </div>
+    </section>
+    <section class="step" id="step-14" data-key="ports">
+      <div class="card">
+        <p>Protocols are <b>layered</b>: HTTPS relies on TLS for encryption, TLS relies on TCP so nothing is lost, and TCP relies on IP for delivery.</p>
+        <p>Numbered <b>ports</b> tell a computer which software handles each connection: 80 for the Web, 443 for secure Web, 53 for DNS, 25 for sending e-mail. Any data could use any port — but the defaults make the net usable.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 45 ("How The Net Works") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch44/">← Chapter 44: Faq</a> · <a href="../ch46/">Chapter 46: Glossary →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

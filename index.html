@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papermorph Book — Koleksi Buku Interaktif</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f7f3ea;
+    color: #2b2620;
+    line-height: 1.5;
+    padding: 2rem 1rem 3rem;
+  }
+  header { max-width: 960px; margin: 0 auto 2rem; text-align: center; }
+  header h1 { font-size: 2.2rem; letter-spacing: .02em; margin-bottom: .4rem; }
+  header p { color: #6b6154; font-style: italic; }
+  main {
+    max-width: 960px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+  .book {
+    background: #fffdf8; border: 1px solid #e3dac7; border-radius: 10px;
+    padding: 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .45rem;
+    box-shadow: 0 2px 6px rgba(90, 75, 50, .06);
+  }
+  .book h2 { font-size: 1.25rem; line-height: 1.25; }
+  .book .author { color: #6b6154; font-size: .95rem; }
+  .book .units {
+    align-self: flex-start; font-size: .8rem; font-family: sans-serif;
+    background: #efe7d5; border-radius: 999px; padding: .15rem .6rem; color: #5c513f;
+  }
+  .book a {
+    margin-top: auto; font-family: sans-serif; font-size: .95rem;
+    color: #8a5a1d; text-decoration: none; font-weight: bold;
+  }
+  .book a:hover { text-decoration: underline; }
+  footer { max-width: 960px; margin: 2.5rem auto 0; text-align: center; color: #8a7f6d; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1c1915; color: #e8e0d0; }
+    .book { background: #26221c; border-color: #3d372c; }
+    .book .author { color: #b3a890; }
+    .book .units { background: #3a3428; color: #d8cdb2; }
+    .book a { color: #e0a44a; }
+    header p, footer { color: #a2987f; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Papermorph Book</h1>
+  <p>Koleksi buku yang diubah menjadi pengalaman web interaktif dengan narasi suara (Papermorph).</p>
+</header>
+<main>
+  <article class="book">
+    <h2>Basic Internet Security</h2>
+    <p class="author">FLOSS Manuals</p>
+    <span class="units">46 unit</span>
+    <a href="./basic-internet-security/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/basic-internet-security/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Defying Gravity</h2>
+    <p class="author">Paul Schatzkin</p>
+    <span class="units">83 unit</span>
+    <a href="./defying-gravity/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/defying-gravity/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Electroculture</h2>
+    <p class="author">Justin Christofleau (1927)</p>
+    <span class="units">16 unit</span>
+    <a href="./electroculture/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/electroculture/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Developer Experience</h2>
+    <p class="author">Addy Osmani</p>
+    <span class="units">11 unit</span>
+    <a href="./developer-experience/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/developer-experience/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Palestine Speaks</h2>
+    <p class="author">eds. Cate Malek &amp; Mateo Hoke</p>
+    <span class="units">18 unit</span>
+    <a href="./palestine-speaks/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/palestine-speaks/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>The Palestine Laboratory</h2>
+    <p class="author">Antony Loewenstein</p>
+    <span class="units">9 unit</span>
+    <a href="./palestine-laboratory/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/palestine-laboratory/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Ten Myths About Israel</h2>
+    <p class="author">Ilan Pappe</p>
+    <span class="units">13 unit</span>
+    <a href="./ten-myths-about-israel/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/ten-myths-about-israel/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>The Case for Sanctions Against Israel</h2>
+    <p class="author">ed. Audrea Lim</p>
+    <span class="units">27 unit</span>
+    <a href="./the-case-for-sanctions-against-israel/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/the-case-for-sanctions-against-israel/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>Blaming the Victims</h2>
+    <p class="author">eds. Edward W. Said &amp; Christopher Hitchens</p>
+    <span class="units">12 unit</span>
+    <a href="./blaming-the-victims/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/blaming-the-victims/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+  <article class="book">
+    <h2>The Punishment of Gaza</h2>
+    <p class="author">Gideon Levy</p>
+    <span class="units">42 unit</span>
+    <a href="./the-punishment-of-gaza/">Baca buku →</a>
+    <a href="https://just-wrapper.my.id/the-punishment-of-gaza/" style="font-weight:normal;font-size:.85rem">Situs publik ↗</a>
+  </article>
+</main>
+<footer>
+  <p>Setiap buku adalah scroll story per bab dengan narasi Edge TTS berbahasa Inggris, dibuat dengan skill Papermorph.</p>
+</footer>
+</body>
+</html>

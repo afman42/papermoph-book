@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 22: Introducing Mail Encryption (PGP)</title>
+<meta name="description" content="A Papermorph scroll story from chapter 22 of Basic Internet Security (FLOSS Manuals): how PGP encrypts and signs mail end to end, and why public keys must be shared while secret keys stay guarded.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch21/">← Chapter 21</a> · <a href="../ch23/">Chapter 23 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 22 — Introducing Mail Encryption (PGP)</p>
+  <p class="dek">PGP locks the message itself, end to end — here is how key-pairs make private mail possible.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch22-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="pgp">
+      <div class="card">
+        <p>This chapter introduces the basic concepts behind <b>mail encryption</b> — how it works, and what its caveats and limitations are.</p>
+        <p>The protocol used throughout is <b>PGP</b> (Pretty Good Privacy). It lets you digitally sign and encrypt mail messages.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="endtoend">
+      <div class="card">
+        <p>PGP works on an <b>end-to-end</b> basis: messages are encrypted on your own computer and only decrypted by the recipient.</p>
+        <p>Nothing in between needs to be trusted with the contents — the lock is applied before the message leaves, and opened after it arrives.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="middle">
+      <div class="card">
+        <p>There is no possibility for a <b>man-in-the-middle</b> to decipher the contents of your encrypted message.</p>
+        <p>Whoever intercepts it on the way sees only scrambled text — the words stay locked until the recipient opens them.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="headers">
+      <div class="card">
+        <p>One limit to know from the start: the <b>subject lines and the from and to addresses are not encrypted</b> in this protocol.</p>
+        <p>PGP protects the body of the message, not the envelope around it. Who wrote to whom can still be seen.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="keypair">
+      <div class="card">
+        <p>A crucial concept is the <b>key-pair</b>: two separate files sitting on your hard disk or USB stick.</p>
+        <p>To encrypt or decrypt mail for an account, you need these files available. Keys left at home cannot decrypt mail at the office — a USB stick solves that.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="public">
+      <div class="card">
+        <p>The <b>public key</b> is the one you can give to other people, so they can send you encrypted mails.</p>
+        <p>This file does not have to be kept secret. Hand it out freely — that is what it is for.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="secret">
+      <div class="card">
+        <p>The <b>secret key</b> is your secret file to decrypt emails people send to you.</p>
+        <p>It should never be given to someone else. Whoever holds it can read mail meant for you.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="theirs">
+      <div class="card">
+        <p>To send encrypted mail to five colleagues, you need a <b>public key for each of their addresses</b>.</p>
+        <p>They can send the keys by ordinary mail, hand them over in person, put them on a USB stick or publish them on a website. Your software keeps them on your <b>keyring</b>.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="mine">
+      <div class="card">
+        <p>Receiving works the other way around: for your colleagues to send you encrypted mail, <b>they need your public key</b>.</p>
+        <p>So you distribute your public key to each of them — and keep the matching secret key to yourself.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="trust">
+      <div class="card">
+        <p>However a key reaches you, one thing matters: you must be able to <b>trust that it really belongs</b> to the person you want to correspond with.</p>
+        <p>A key from the wrong person means your encrypted mail is locked for someone else. Check first, then use it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="network">
+      <div class="card">
+        <p>The conclusion: <b>encryption requires public key distribution</b>. Everyone in a network must share public keys with each other.</p>
+        <p>Secret keys stay closely guarded. The next chapters install the tools — GnuPG and Enigmail — and create your own key-pair.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 22 ("Introducing Mail Encryption (PGP)") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch21/">← Chapter 21: Some Additional Security Settings</a> · <a href="../ch23/">Chapter 23: Installing PGP on Windows →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

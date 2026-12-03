@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 46: Glossary</title>
+<meta name="description" content="A Papermorph scroll story from chapter 46 of Basic Internet Security (FLOSS Manuals): the glossary — anonymity, backbone, blacklist, encryption, honeypot, man in the middle, packet, proxy, Tor bridge, VPN.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch45/">← Chapter 45</a> · <a href="../">Chapter 1: Introduction</a> · <span>The End</span></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 46 — Glossary</p>
+  <p class="dek">The words of the manual, defined: chains, layers, keys and trade-offs — the tools will change, the ideas stay.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch46-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="aggregator">
+      <div class="card">
+        <p>The glossary closes the book, defining the words the manual has used. An <b>aggregator</b> is a service that gathers syndicated information from one or many sites and makes it available at a different address.</p>
+        <p>Also called an RSS aggregator, a feed aggregator, a feed reader, or a news reader — not to be confused with a Usenet news reader.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="anonymity">
+      <div class="card">
+        <p><b>Anonymity</b> on the Internet is the ability to use services without leaving clues to one's identity — not to be confused with privacy, pseudonymity, security, or confidentiality.</p>
+        <p>The strongest techniques build a chain of communication links: the first knows your IP but not the content or destination; the last knows the site but not the source; links in between keep them from sharing what they know.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="backbone">
+      <div class="card">
+        <p>A <b>backbone</b> is one of the high-bandwidth communications links that tie together networks in different countries and organizations around the world to form the Internet.</p>
+        <p><b>Bandwidth</b> is the maximum rate of data transfer on a connection, limited by its capacity and by the computers at both ends.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="blacklist">
+      <div class="card">
+        <p>A <b>blacklist</b> is a list of forbidden persons or things. In Internet censorship, lists of forbidden websites are used as blacklists; censorware may allow all sites except those listed.</p>
+        <p>The alternative is a <b>whitelist</b>: a list of permitted things, blocking everything except what is listed. The two approaches can be combined with matching rules on URLs.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="bruteforce">
+      <div class="card">
+        <p>A <b>brute-force attack</b> consists of trying every possible code, combination, or password until you find the right one.</p>
+        <p>These are some of the most trivial hacking attacks — and the reason long, unpredictable passwords matter.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="cookie">
+      <div class="card">
+        <p>A <b>cookie</b> is a text string sent by a Web server to your browser to store on your computer, keeping continuity across pages or sessions.</p>
+        <p>Some websites cannot be used without accepting one. Some people consider cookies an invasion of privacy or a security risk.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="dns">
+      <div class="card">
+        <p>The <b>Domain Name System (DNS)</b> converts domain names — easy-to-remember combinations of letters — to IP addresses, hard-to-remember strings of numbers.</p>
+        <p>A <b>DNS leak</b> exposes you when a computer set to use a proxy still makes DNS queries outside it. A <b>DNS tunnel</b> can squeeze a very slow connection, about 3 kb/s, through port 53 alone.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="encryption">
+      <div class="card">
+        <p><b>Encryption</b> is any method for recoding and scrambling data to make it unreadable to a third party who does not know the secret key. <b>Decryption</b> recovers the plain text with the use of a key.</p>
+        <p>You can encrypt data on your local hard drive, or encrypt Internet traffic with SSL or SSH. Unencrypted e-mail, by contrast, can be read easily by a network operator or government.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="honeypot">
+      <div class="card">
+        <p>A <b>honeypot</b> is a site that pretends to offer a service in order to entice potential users to use it — and to capture information about them or their activities.</p>
+        <p>Its cousin the <b>screenlogger</b> records everything a computer displays; be aware of any screenlogger running on any computer you use, anytime.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="manmiddle">
+      <div class="card">
+        <p>A <b>man in the middle</b> is a person or computer capturing traffic on a communication channel, especially to selectively change or block content in a way that undermines cryptographic security.</p>
+        <p>Generally the attack involves impersonating a website, service, or individual to record or alter communications. Governments can run such attacks at country gateways where all traffic must pass.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="packet">
+      <div class="card">
+        <p>A <b>packet</b> is a data structure defined by a communication protocol, containing specific information in specific forms, together with arbitrary data to be communicated from one point to another.</p>
+        <p>Messages are broken into pieces that fit in a packet for transmission, and reassembled at the other end of the link. Each <b>hop</b> along the route can eavesdrop on, block, or tamper with them.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="peert">
+      <div class="card">
+        <p>A <b>peer-to-peer</b> (P2P) network is a computer network between equal peers. Unlike client-server networks there is no central server, and traffic is distributed only among the clients.</p>
+        <p>This technology is mostly applied to file sharing programs like BitTorrent, eMule and Gnutella — and even the old Usenet and Skype count as peer-to-peer systems.</p>
+      </div>
+    </section>
+    <section class="step" id="step-13" data-key="proxy">
+      <div class="card">
+        <p>A <b>proxy server</b> acts as a gateway between a client and a Web server: the client asks the proxy for a page, the proxy fetches it, and returns it. The site sees the proxy, not you.</p>
+        <p>Proxies can restrict Web access — or help users route around obstacles. A <b>SOCKS</b> proxy is a special kind, standard port 1080; a <b>web proxy</b> runs as a script on a Web server.</p>
+      </div>
+    </section>
+    <section class="step" id="step-14" data-key="torbridge">
+      <div class="card">
+        <p>A <b>Tor bridge</b> is a middleman Tor node that is not listed in the main public Tor directory — possibly useful in countries where the public relays are blocked.</p>
+        <p>An <b>exit node</b> forwards data outside the Tor network; a <b>middleman node</b> does not, and so will not show up in third parties' log files.</p>
+      </div>
+    </section>
+    <section class="step" id="step-15" data-key="vpn">
+      <div class="card">
+        <p>A <b>VPN</b> (virtual private network) is a private communication network used to connect securely over a public network: encrypted, so nobody except the endpoints can look at the data traffic.</p>
+        <p>Standards include IPSec, SSL, TLS and PPTP. With these words in hand, the manual's advice should now read plainly — the tools will change, but the ideas stay. <b>The End.</b></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 46 ("Glossary") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch45/">← Chapter 45: How the Net Works</a> · <a href="../">Chapter 1: Introduction</a> · <span>The End</span></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

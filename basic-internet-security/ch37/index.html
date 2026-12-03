@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 37: Vpn On Macosx</title>
+<meta name="description" content="A Papermorph scroll story from chapter 37 of Basic Internet Security (FLOSS Manuals, 2011): setting up an L2TP/IPSec VPN on Mac OS X, step by step.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch36/">← Chapter 36</a> · <a href="../ch38/">Chapter 38 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 37 — Vpn On Macosx</p>
+  <p class="dek">On a Mac, a VPN is a few clicks in Network preferences — if you have the four details from your provider first.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch37-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="details">
+      <div class="card">
+        <p>Setting up a VPN on Mac OS X is very easy once you have your <b>account details</b> ready. The chapter assumes credentials for an L2TP/IPSec connection from your provider.</p>
+        <p>That information should contain four things: a username, a password, the VPN server address, and a pre-shared key or a machine certificate.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="test">
+      <div class="card">
+        <p>Before getting started, be sure you have read the paragraph on <b>testing before and after</b> account setup.</p>
+        <p class="src">That way you will be able to validate whether your connection is actually working after set-up — not just that it connected.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="prefs">
+      <div class="card">
+        <p>A VPN is configured in the network settings, accessible via <b>System Preferences</b> in the Apple menu.</p>
+        <p>Open the Network preferences pane — everything for this connection lives there.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="unlock">
+      <div class="card">
+        <p>OS X locks these windows. To add a VPN you must <b>unlock</b> the screen: click the lock at the bottom left.</p>
+        <p>Enter your user credentials, and the settings become editable.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="add">
+      <div class="card">
+        <p>Now add a new network with the <b>+</b> sign. In the pop-up, choose a VPN interface with <b>L2TP over IPSec</b> — the most common system.</p>
+        <p>Do not forget to give the connection a nice, recognisable name.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="server">
+      <div class="card">
+        <p>Next, the connection data: fill in the provided <b>server name</b> and username — here called the <b>Account Name</b>.</p>
+        <p>Then click the <b>Authentication Settings…</b> button to say how you and your machine prove who you are.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="auth">
+      <div class="card">
+        <p>In the pop-up: the user is very commonly authenticated by <b>password</b>; the machine often by a <b>Shared Secret</b> (pre-shared key) or a certificate.</p>
+        <p>This example uses the Shared Secret method. When it is done, click OK.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="route">
+      <div class="card">
+        <p>Back on the network screen, click <b>Advanced…</b> — the chapter calls this step very important.</p>
+        <p class="src">Enable the option to route <b>all traffic</b> through the VPN connection, so all of it is encrypted.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="connect">
+      <div class="card">
+        <p>All is done: hit <b>Connect</b>, and confirm the changes with <b>Apply</b>. After a few seconds the connection on the left should turn green — you are connected.</p>
+        <p>Last step, as at the start: test your connection.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 37 ("Vpn On Macosx") of <i>Basic Internet Security</i> (FLOSS Manuals Book Sprint, 2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools named here date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch36/">← Chapter 36: Vpn On Ubuntu</a> · <a href="../ch38/">Chapter 38: Vpn On Windows →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

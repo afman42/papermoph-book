@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 7: Keeping Passwords Safe</title>
+<meta name="description" content="A Papermorph scroll story from chapter 7 of Basic Internet Security (FLOSS Manuals): passwords are keys — make them long, mixed, unique per site, and guarded against shoulders and key loggers.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch06/">← Chapter 6</a> · <a href="../ch08/">Chapter 8 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 7 — Keeping Passwords Safe</p>
+  <p class="dek">Passwords are the keys of the computer world. Keep them long, mixed, different for every site — and out of other people's sight.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch07-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="keys">
+      <div class="card">
+        <p>Passwords are for the computer world what <b>keys</b> are in the physical world. Lose one, and you cannot get in; if others copy or steal it, they can enter as you.</p>
+        <p>At minimum, a good password is not easy for people to guess and not easy for computers to crack — while still easy enough for you to remember.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="guessable">
+      <div class="card">
+        <p>Some passwords are <b>guessable</b> on sight: the name of your pet, a birth date, any word that appears in a dictionary, or a string of numbers only.</p>
+        <p>Computers try exactly those first. A password a person can guess is a password a machine can crack.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="length">
+      <div class="card">
+        <p>The key factors are <b>length and complexity</b>. Use a combination of lowercase letters, capitals, numbers and special characters.</p>
+        <p class="src">The book's floor for basic security: a minimum length of 8 characters.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="damage">
+      <div class="card">
+        <p>If a password leaks, <b>minimise the damage</b>: keep different passwords for different sites, so one compromised account does not open all the others.</p>
+        <p>One way: choose a few basic passwords and add a unique suffix per site.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="rotate">
+      <div class="card">
+        <p>Change your passwords <b>from time to time</b>, at least for things you consider sensitive.</p>
+        <p>If an attacker has been inside your account without you noticing, a new password effectively blocks them out.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="shoulder">
+      <div class="card">
+        <p>Passwords can also be taken physically. In internet cafes and on other untrusted computers, <b>"over the shoulder" surveillance</b> — a person, or a camera — may watch what you type and where you browse.</p>
+        <p>Be very careful what you do in those places, and which sites you visit there.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="keylogger">
+      <div class="card">
+        <p>The second threat is the <b>key logger</b>: software or hardware that records keystrokes, hidden inside a computer or keyboard and totally invisible to you.</p>
+        <p>If you really have to use such a place, change your passwords as soon as possible afterwards.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="sentence">
+      <div class="card">
+        <p>Strong can still be memorable. Start with a <b>sentence</b> you easily remember, take the first letter of every word, then add substitutions, capitals and special characters.</p>
+        <p class="src">"this book really helps for securing my digital life!" → tbrhfsmdl → <b>TbRh4$mdL!</b> — secure, and easy to reconstruct.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="manager">
+      <div class="card">
+        <p>Or remember one strong password and let a <b>password manager</b> hold the rest. The book discusses KeePass, a free and open manager — secure given a sane master password.</p>
+        <p>For website passwords, Firefox's built-in manager is probably safe enough — but only with a master password set. Without one, saved passwords are easily retrieved.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="caveats">
+      <div class="card">
+        <p>Three <b>caveats</b>. If a program never asks for its password after reopening, that password can often be retrieved from your computer by someone with access to it.</p>
+        <p>Logins sent over an insecure connection can fall into the wrong hands — and over-the-shoulder surveillance or key logging can compromise your passwords outright.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 7 ("Keeping Passwords Safe") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch06/">← Chapter 6: Software On Usb Or Cd</a> · <a href="../ch08/">Chapter 8: Installing Keepass →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

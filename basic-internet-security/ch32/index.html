@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic Internet Security — Chapter 32: Setting Up a Hidden Volume</title>
+<meta name="description" content="A Papermorph scroll story from chapter 32 of Basic Internet Security (FLOSS Manuals): how a TrueCrypt hidden volume hides inside an ordinary encrypted volume, opened by its own password.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #1f7a6d; --night: #0a1016; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch31/">← Chapter 31</a> · <a href="../ch33/">Chapter 33 →</a></nav>
+  <h1>Basic Internet Security</h1>
+  <p class="kicker">FLOSS Manuals · Chapter 32 — Setting Up a Hidden Volume</p>
+  <p class="dek">One encrypted file, two volumes, two passwords — and from outside, no way to tell the second one exists.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch32-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="hidden">
+      <div class="card">
+        <p>A TrueCrypt <b>hidden volume</b> exists within the free space of a typical TrueCrypt volume. The ordinary volume around it is called the outer volume.</p>
+        <p>Opened from the outside, the outer volume gives no sign that a second volume is living inside it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="random">
+      <div class="card">
+        <p>It is <b>almost impossible</b> to determine whether a hidden volume is inside, because TrueCrypt always fills the empty space of an encrypted volume with random data.</p>
+        <p class="src">So a hidden volume looks exactly the same as an empty TrueCrypt volume.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="passwords">
+      <div class="card">
+        <p>To create and use one you need <b>two passwords</b> — one for the outer volume and one for the inner, hidden volume.</p>
+        <p>When you mount the volume, the password you enter decides which of the two is opened.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="create">
+      <div class="card">
+        <p>To create a hidden volume, open TrueCrypt and press the <b>Create Volume</b> button.</p>
+        <p>The first half of the process is almost the same as setting up a standard TrueCrypt volume; the hidden-volume steps follow after.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="choice">
+      <div class="card">
+        <p>Keep the default first setting, <b>Create an encrypted file container</b>, then choose the second option on the next screen: <b>Hidden TrueCrypt Volume</b>.</p>
+        <p>That choice is what turns an ordinary container into one with a volume hidden inside it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="outer">
+      <div class="card">
+        <p>Choose the location and name of the outer volume file, leave the technical encryption choices at their defaults, and set the <b>outer size</b> — 20 MB in the book's example.</p>
+        <p>That size also determines the maximum hidden volume that can fit. Unsure about the ratio? Do a dummy run first; the test volume can simply be trashed.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="outerformat">
+      <div class="card">
+        <p>Set a <b>strong password</b> for the outer volume, then help TrueCrypt create its random data: wave the mouse around for as long as you can.</p>
+        <p>Press <b>Format</b>, watch the progress bar, and the outer volume is ready. The wizard then works out the maximum possible hidden size.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="innersize">
+      <div class="card">
+        <p>Leave the hidden volume's encryption type at the defaults, then choose its <b>size</b> — 10 MB in the book's example.</p>
+        <p>The hidden volume must fit inside the free space of the outer one, so it is always smaller than the container around it.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="innerpass">
+      <div class="card">
+        <p>Make the hidden password <b>substantially different</b> from the outer password — the two must not be alike.</p>
+        <p class="src">If someone learns the outer password, they might try variations of it to see whether a hidden volume exists.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="innerformat">
+      <div class="card">
+        <p>Generate random data for the hidden volume the same way, then click <b>Format</b> one more time.</p>
+        <p>When it finishes, click OK and exit TrueCrypt. The container now holds both volumes.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="mount">
+      <div class="card">
+        <p>You can now <b>mount</b> the volume as usual. One password opens the outer volume; the other opens only the hidden one.</p>
+        <p>Same file, same appearance — what it reveals depends entirely on which password is typed.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 32 ("Setting Up a Hidden Volume") of <i>Basic Internet Security</i>, a FLOSS Manuals Book Sprint (2011), from the reader's own PDF copy. Short quotations only; the full chapter is in the book. Some tools the book names date from 2011.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch31/">← Chapter 31: Using TrueCrypt</a> · <a href="../ch33/">Chapter 33: Securely Destroying Data →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Developer Experience — Implementing a DX Roadmap</title>
+<meta name="description" content="A Papermorph scroll story from chapter 6 of Developer Experience by Addy Osmani: map the product, chart developer journeys, and plug the cognitive leaks.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch06/">← Chapter 5</a> · <a href="../ch08/">Chapter 7 →</a></nav>
+  <h1>Developer Experience</h1>
+  <p class="kicker">Addy Osmani · Implementing a DX Roadmap</p>
+  <p class="dek">A roadmap starts with a shared map of the product — then follows the journeys developers actually take through it.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch07-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="map">
+      <div class="card">
+        <p>To implement a DX roadmap, you first need to <b>map the product</b>. Everyone in the DX organization should share the same mental map of the product or service on offer.</p>
+        <p>Only with that shared picture can the team design the complete developer experience, instead of patching it together piece by piece.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="toothbrush">
+      <div class="card">
+        <p>With a general product map in hand, the team can design for specific journeys. Some are <b>toothbrush journeys</b>: frequent and important, repeated every day.</p>
+        <p>These are the daily paths — build, run, test, deploy — where small friction, repeated often, quietly adds up.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="pivotal">
+      <div class="card">
+        <p>Others are <b>pivotal journeys</b>: infrequent but important. Discovery, registration, and installation may happen only once.</p>
+        <p>Yet a single bad pivotal moment can end the relationship before the daily journeys even begin.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="journey">
+      <div class="card">
+        <p>A <b>journey map</b> visualizes the process a person goes through to accomplish a goal. The developer version combines a goal, a role, and a context.</p>
+        <p class="src">Goal: build, learn, optimize. Role: full-stack developer, UI designer, accessibility engineer. Context: new user or existing user.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="discover">
+      <div class="card">
+        <p>The journey begins with <b>Discover</b>: developers come across the product while looking for solutions, or otherwise.</p>
+        <p>Interaction is still shallow here, but first impressions already shape whether they keep going.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="evaluate">
+      <div class="card">
+        <p>Next comes <b>Evaluate</b>: developers analyze whether the product fulfills the specific use cases relevant to them.</p>
+        <p>Honest, findable information decides this stage — unclear claims send people elsewhere.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="learn">
+      <div class="card">
+        <p>In <b>Learn</b>, developers sign up and try the product by creating a basic app or following a tutorial.</p>
+        <p>This is where the first success must arrive quickly, before patience runs out.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="build">
+      <div class="card">
+        <p>In <b>Build</b>, developers use the product for a real-world use case. The stakes are no longer a tutorial — it is their own work.</p>
+        <p>Every touchpoint here either builds confidence or adds friction to the overall experience.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="scale">
+      <div class="card">
+        <p>In <b>Scale</b>, developers grow with the product and become part of the community.</p>
+        <p>The map also surfaces accessibility issues at each stage, so every target user can take part in their own role.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="critical">
+      <div class="card">
+        <p><b>Critical journeys</b> are the frequent or very important ones the team has to get right. Any real product has far too many possible journeys to fix them all at once.</p>
+        <p>Evidence makes the choice: task completion and abandonment rates, plus customer and support feedback.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="findability">
+      <div class="card">
+        <p><b>Findability</b> is a crucial characteristic of DX. Discovery and comprehension are just as important as product functionality.</p>
+        <p>So the journey of finding information about a product is itself critical — docs are part of the product.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="leaks">
+      <div class="card">
+        <p>Finally, plug the <b>cognitive leaks</b>. Bad DX slows iteration, distracts, and drains focus — Kathy Sierra has written extensively on this cognitive drain.</p>
+        <p>The fix: name everything that could confuse, reduce choice through defaults, automate routine tasks, and make it easier to stay focused.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 6 ("Implementing a DX Roadmap") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch06/">← Chapter 5: How do we measure DX?</a> · <a href="../ch08/">Chapter 7: DX Maturity Levels →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

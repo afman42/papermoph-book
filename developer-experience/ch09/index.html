@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Developer Experience — Developer Experience and AI</title>
+<meta name="description" content="A Papermorph scroll story from chapter 8 of Developer Experience by Addy Osmani: trust, familiarity, and control turn AI into a trusted partner.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #3b82f6; --night: #0a0f14; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch08/">← Chapter 7</a> · <a href="../ch10/">Chapter 9 →</a></nav>
+  <h1>Developer Experience</h1>
+  <p class="kicker">Addy Osmani · Developer Experience and AI</p>
+  <p class="dek">AI should feel like a pair programmer, not an autocomplete bot — and that takes trust, familiarity, and control.</p>
+  <p class="more">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch09-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="partner">
+      <div class="card">
+        <p>AI and generative AI are transforming how developers build applications. Code completion, bug finding, testing, and documentation keep improving, and workflows accelerate.</p>
+        <p>But developers want AI to act as a <b>collaborator</b> — think a pair programmer — not just an autocomplete bot.</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="trust">
+      <div class="card">
+        <p><b>Trust</b> is the foundation. It is earned over multiple successful interactions, and lost much faster.</p>
+        <p>If AI-generated code behaves unpredictably or suggests inappropriate solutions too often, developers will dismiss or disable the feature.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="relevant">
+      <div class="card">
+        <p>Trustworthy suggestions are <b>contextually relevant</b> to the code being written.</p>
+        <p>Generic or overly complex recommendations erode trust quickly — relevance beats cleverness.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="small">
+      <div class="card">
+        <p>The system should avoid unprompted major changes, like rewriting code wholesale.</p>
+        <p><b>Incremental assists</b> feel more trustworthy than sudden shifts — small steps, easy to review.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="explain">
+      <div class="card">
+        <p>Explain relevance and provide rationale when appropriate. Transparency into the AI's reasoning helps developers calibrate appropriate trust.</p>
+        <p>Start with high precision and modest recall; expand capabilities as familiarity grows.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="reliable">
+      <div class="card">
+        <p>Reliability and predictable behavior matter. Flaky or buggy features break trust.</p>
+        <p>A steady assistant developers can predict is worth more than occasional brilliance.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="familiarity">
+      <div class="card">
+        <p><b>Familiarity</b> takes time. Developers build mental models of how systems function through experience.</p>
+        <p>With sustained use, they learn the assistant's strengths and weaknesses — and how to leverage them.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="onboarding">
+      <div class="card">
+        <p>Onboarding guidance and documentation should explain how best to collaborate with AI — what it can and cannot do.</p>
+        <p>Transparency into training data, and into how feedback improves suggestions, builds that understanding.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="customize">
+      <div class="card">
+        <p>Let users configure the AI to their personal preferences and workflows. Customization builds familiarity.</p>
+        <p>Plan for <b>co-learning</b>: user and AI mutually influence each other over time.</p>
+      </div>
+    </section>
+    <section class="step" id="step-10" data-key="control">
+      <div class="card">
+        <p><b>Control</b> protects autonomy. Developers must easily accept, ignore, modify, or revert AI suggestions — mandating acceptance undermines control.</p>
+        <p>Keep manual invocation alongside automated triggers, and offer opt-in or opt-out per feature. Do not force adoption.</p>
+      </div>
+    </section>
+    <section class="step" id="step-11" data-key="equals">
+      <div class="card">
+        <p>Design interactions as collaboration between equals. Avoid framing the AI as superior.</p>
+        <p>Leverage the mental models of teamwork developers already have — the concepts underpinning human collaboration should guide AI design.</p>
+      </div>
+    </section>
+    <section class="step" id="step-12" data-key="augment">
+      <div class="card">
+        <p>By honoring trust, familiarity, and control, AI turns from uncanny automation into a trusted partner.</p>
+        <p class="src">The chapter's closing rule: focus on assisting humans, not replacing them. Augment developers — do not automate them.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2>Sources and credits</h2>
+  <p>Text: condensed and re-worded from chapter 8 ("Developer Experience and AI") of <i>Developer Experience</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p>Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p>Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p><a href="../ch08/">← Chapter 7: DX Maturity Levels</a> · <a href="../ch10/">Chapter 9: Conclusion →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
