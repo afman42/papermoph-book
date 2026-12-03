@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-id-html="Rekayasa Perangkat Lunak - Bagian Lunak — Kompleksitas Teknis">Software Engineering - The Soft Parts — Technical Complexity</title>
+<meta name="description" content="A Papermorph scroll story from Technical Complexity in Software Engineering - The Soft Parts: generic versus specific code, deep modules, legacy code, definition of done, phased rollouts, and systematic debugging.">
+<link rel="stylesheet" href="../lib/scroll.css">
+<style>:root { --accent: #e8b34b; --night: #0a0f14; }</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <nav class="shelf"><a href="../ch04/" data-id-html="← Mempelajari Hal Baru">← Learning New Things</a> · <a href="../ch06/" data-id-html="Komunikasi →">Communication →</a></nav>
+  <h1 data-id-html="Rekayasa Perangkat Lunak - Bagian Lunak">Software Engineering - The Soft Parts</h1>
+  <p class="kicker" data-id-html="Addy Osmani · Kompleksitas Teknis">Addy Osmani · Technical Complexity</p>
+  <p class="dek" data-id-html="Tulis kode spesifik, pertahankan antarmuka tetap kecil, hormati warisan, kirimkan secara bertahap, dan debug dengan sistem, bukan dengan tebakan.">Write specific code, keep interfaces small, respect legacy, ship in phases, and debug with a system, not with guesses.</p>
+  <p class="more" data-id-html="Gulir ke bawah untuk memulai; gulir kembali untuk memundurkan. Atau dengarkan babnya:">Scroll down to start; scroll back to rewind. Or listen to the chapter:</p>
+  <p><audio controls preload="none" src="../audio/ch05-narration.mp3" data-id-src="../audio-id/ch05-narration.mp3" style="width:min(420px,90%)"></audio></p>
+  <p class="cue" aria-hidden="true">↓</p>
+</header>
+
+<main class="scrolly">
+  <figure class="graphic" aria-hidden="true"><canvas></canvas><div class="grain"></div></figure>
+  <div class="steps">
+    <section class="step" id="step-1" data-key="specific">
+      <div class="card">
+        <p data-id-html="Tulis kode &lt;b&gt;khusus untuk masalah yang ada&lt;/b&gt;, tapi temukan tempat-tempat yang sedikit bersifat umum itu murah. Kode yang sepenuhnya generik sering kali berubah menjadi sup kode yang tidak menyelesaikan apa pun dengan baik.">Write code <b>specifically for the problem at hand</b>, but spot the places where a little generality is cheap. Fully generic code often turns into code soup that solves nothing well.</p>
+        <p data-id-html="Sedikit keumuman di tempat yang tepat dapat menyelamatkan refactor selanjutnya. Keterampilannya adalah penilaian: di manakah perubahan mungkin terjadi, dan di manakah yang tidak?">A dash of generality in the right place can save a later refactor. The skill is judgment: where is change likely, and where is it not?</p>
+      </div>
+    </section>
+    <section class="step" id="step-2" data-key="yagni">
+      <div class="card">
+        <p data-id-html="Ada dua prinsip yang mencegah rekayasa berlebihan: &lt;b&gt;YAGNI&lt;/b&gt;, Anda tidak akan membutuhkannya, dan lakukan hal paling sederhana yang mungkin berhasil.">Two principles guard against over-engineering: <b>YAGNI</b>, you are not gonna need it, and do the simplest thing that could possibly work.</p>
+        <p data-id-html="Di sisi ekstrim yang lain terdapat abstraksi, menghilangkan duplikasi jika memungkinkan. Buku ini lebih memilih jalan tengah, dekat dengan prinsip AHA: hindari abstraksi yang terburu-buru. Optimalkan penghapusan jika ragu.">At the other extreme sits abstraction, removing duplication wherever practical. The book prefers the middle ground, close to the AHA principle: avoid hasty abstractions. Optimize for deletability when in doubt.</p>
+      </div>
+    </section>
+    <section class="step" id="step-3" data-key="deep">
+      <div class="card">
+        <p data-id-html="&lt;b&gt;Modul yang dalam&lt;/b&gt; memecahkan masalah kompleks di balik antarmuka yang jelas. Modul terbaik memberikan manfaat terbesar dengan biaya paling sedikit, dan biaya sebuah modul adalah antarmukanya."><b>Deep modules</b> solve complex problems behind a lucid interface. The best modules give the greatest benefit for the least cost, and the cost of a module is its interface.</p>
+        <p data-id-html="Sembunyikan bagian dalam yang rumit di balik fasad sederhana. Lebih sedikit fungsi publik berarti lebih sedikit hal yang perlu dipelajari, lebih sedikit hal yang harus dipelihara, dan lebih sedikit ruang untuk mengubah keadaan di dalam tanpa melanggar kontrak.">Hide intricate internals behind a simple facade. Fewer public functions means less to learn, less to maintain, and room to change the inside without breaking the contract.</p>
+      </div>
+    </section>
+    <section class="step" id="step-4" data-key="legacy">
+      <div class="card">
+        <p data-id-html="Pada suatu &lt;b&gt;proyek pemeliharaan&lt;/b&gt;, belajar membedakan kode yang harus tetap dan kode yang harus pergi. Sistem lama membawa pengetahuan domain yang nyata, dan tidak semua baris masih relevan.">On a <b>maintenance project</b>, learn to tell code that should stay from code that should go. Old systems carry real domain knowledge, and not every line is still relevant.</p>
+        <p data-id-html="Jangan berasumsi bahwa kode lama tidak dapat disentuh, dan jangan menumpuk solusi di atas fondasi yang lemah untuk menghemat waktu saat ini. Hargai masa lalu, telaah secara kritis, dan pertahankan yang masih memiliki integritas.">Do not assume legacy code is untouchable, and do not pile workarounds on a weak foundation to save an hour today. Respect the past, examine it critically, and keep what still has integrity.</p>
+      </div>
+    </section>
+    <section class="step" id="step-5" data-key="greenfield">
+      <div class="card">
+        <p data-id-html="A &lt;b&gt;proyek lapangan hijau&lt;/b&gt; mengajar secara berbeda: bereksperimen, berinovasi, gagal dengan cepat, dan memvalidasi ide sejak dini dengan sedikit sumber daya.">A <b>green-field project</b> teaches differently: experiment, innovate, fail fast, and validate ideas early with few resources.</p>
+        <p data-id-html="Tanpa keputusan yang diwariskan, Anda mengatur ritme dan budaya, menguji apakah alat baru sesuai dengan trennya, dan terhubung langsung dengan kebutuhan pengguna. Ini adalah pengalaman teknik yang murni, dan juga merupakan pengalaman kepemimpinan.">With no inherited decisions, you set the rhythms and culture, test whether new tools live up to their hype, and connect directly to user needs. It is a purer engineering experience, and a leadership one too.</p>
+      </div>
+    </section>
+    <section class="step" id="step-6" data-key="done">
+      <div class="card">
+        <p data-id-html="Setuju pada a &lt;b&gt;definisi selesai&lt;/b&gt;. Selain memenuhi persyaratan, tindakan yang dilakukan dapat mencakup peninjauan kode, pengujian, dokumentasi, dan pemantauan.">Agree on a <b>definition of done</b>. Beyond meeting requirements, done can include code review, testing, documentation, and monitoring.</p>
+        <p data-id-html="Definisi yang jelas menyelaraskan tim dalam hal kualitas, mencegah pemolesan tanpa akhir, memperjelas penyerahan, dan membuat perkiraan jujur. Tetap fokus pada kebutuhan siap produksi, dan tinjau kembali seiring berkembangnya praktik.">A clear definition aligns the team on quality, prevents endless polishing, clarifies handoffs, and makes estimates honest. Keep it focused on what production-ready really needs, and revisit it as practices evolve.</p>
+      </div>
+    </section>
+    <section class="step" id="step-7" data-key="phased">
+      <div class="card">
+        <p data-id-html="Lebih menyukai &lt;b&gt;peluncuran bertahap&lt;/b&gt; lebih dari satu rilis big bang. Bagilah peluncuran besar menjadi beberapa bagian yang berisiko lebih rendah, verifikasi masing-masing dengan kelompok kecil, lalu perluas.">Prefer <b>phased roll-outs</b> over one big bang release. Divide a large launch into lower-risk slices, verify each with a small cohort, then widen.</p>
+        <p data-id-html="Melakukan pentahapan akan mengkarantina risiko, mempersempit proses debug menjadi satu perubahan dalam satu waktu, mengumpulkan masukan awal, dan menjaga kemungkinan rollback. Visi yang berani, langkah yang hati-hati.">Phasing quarantines risk, narrows debugging to one change at a time, gathers early feedback, and keeps rollback possible. Bold vision, careful steps.</p>
+      </div>
+    </section>
+    <section class="step" id="step-8" data-key="debug">
+      <div class="card">
+        <p data-id-html="Men-debug &lt;b&gt;secara sistematis&lt;/b&gt;. Mulailah dengan membaca pesan kesalahan dan jejak tumpukan; mereka biasanya memberi tahu Anda apa yang salah.">Debug <b>systematically</b>. Start by actually reading the error message and the stack trace; they usually tell you what is wrong.</p>
+        <p data-id-html="Asumsikan mesin mengatakan yang sebenarnya sebelum Anda mulai melakukan pengeditan kecil dan menjalankannya kembali. Bentuk hipotesis, isolasi variabel, reproduksi dengan andal, dan uji secara bertahap hingga kode berhasil.">Assume the machine is telling the truth before you start making small edits and re-running. Form a hypothesis, isolate variables, reproduce reliably, and test incrementally until the code sings.</p>
+      </div>
+    </section>
+    <section class="step" id="step-9" data-key="hypothesis">
+      <div class="card">
+        <p data-id-html="Debugger yang baik memimpin dengan hipotesis tetapi tetap terbuka terhadap kejutan. Mereka mengikuti jejak remah roti di jejak dan log, dan memperkecil tampilan untuk menemukan pola yang terlihat salah.">Good debuggers lead with hypotheses but stay open to surprises. They follow breadcrumb trails in traces and logs, and zoom out to spot patterns that look wrong.</p>
+        <p class="src" data-id-html="Lingkungan yang dapat direproduksi membantu: membuat ulang pengaturan, mengulangi kegagalan, dan mengubah satu per satu. Firasat, metrik, dan pengendalian lingkungan bersama-sama memunculkan bug yang sulit dipahami.">Reproducible environments help: recreate the setup, replay the failure, and change one thing at a time. Hunches, metrics, and environmental control together surface elusive bugs.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="credits">
+  <h2 data-id-html="Sumber dan kredit">Sources and credits</h2>
+  <p data-id-html="Teks: diringkas dan disusun ulang dari &quot;Kompleksitas Teknis&quot; di &lt;i&gt;Rekayasa Perangkat Lunak - Bagian Lunak&lt;/i&gt; oleh Addy Osmani, dari salinan EPUB milik pembaca. Hanya kutipan pendek; bab lengkapnya ada di buku.">Text: condensed and re-worded from "Technical Complexity" in <i>Software Engineering - The Soft Parts</i> by Addy Osmani, from the reader's own EPUB copy. Short quotations only; the full chapter is in the book.</p>
+  <p data-id-html="Gambar: digambar dalam kode untuk halaman ini (kanvas, tanpa foto). Narasi: Microsoft Edge TTS (en-US-GuyNeural).">Pictures: drawn in code for this page (canvas, no photographs). Narration: Microsoft Edge TTS (en-US-GuyNeural).</p>
+  <p data-id-html="Font: Oswald dan EB Garamond (Lisensi Font Terbuka SIL 1.1). Dibuat dengan kit gulir Papermorph. Kode MIT.">Fonts: Oswald and EB Garamond (SIL Open Font License 1.1). Made with the Papermorph scroll kit. Code MIT.</p>
+  <p data-id-html="&lt;a href=&quot;../ch04/&quot;&gt;← Mempelajari Hal Baru&lt;/a&gt; · &lt;a href=&quot;../ch06/&quot;&gt;Komunikasi →&lt;/a&gt;"><a href="../ch04/">← Learning New Things</a> · <a href="../ch06/">Communication →</a></p>
+</footer>
+
+<script src="../lib/scroll.js"></script>
+<script src="../lib/i18n.js"></script>
+<script src="i18n-map.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
