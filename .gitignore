@@ -1,0 +1,5 @@
+# File kerja lokal, bukan bagian situs
+*.log
+*.tmp
+.DS_Store
+__pycache__/
