@@ -201,8 +201,10 @@ function render() {
     anyVisible = true;
     var durEn = totalDur(b, 'en'), durId = totalDur(b, 'id');
     var badges = '<span class="badge">' + b.chapters.length + ' ' + (lang === 'en' ? 'units' : 'unit') + '</span>';
-    if (durEn) badges += '<span class="badge">EN ' + durEn + '</span>';
-    if (durId) badges += '<span class="badge">ID ' + durId + '</span>';
+    if (!b.coming_soon) {
+      if (durEn) badges += '<span class="badge">EN ' + durEn + '</span>';
+      if (durId) badges += '<span class="badge">ID ' + durId + '</span>';
+    }
     if (b.coming_soon) badges += '<span class="badge soon">' + (lang === 'en' ? 'Coming soon' : 'Segera hadir') + '</span>';
     htmlOut += '<article class="book" data-slug="' + b.slug + '">'
       + '<h2>' + esc(b.title) + '</h2>'
